@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-11-28T13:29:49.527Z",
+ "guncelleme": "2026-11-28T21:14:09.504Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2420,
+   "metin": "Trump Media, 16 Kasım'da 100 milyon dolarlık tahvilini nominal değerin altında bir fiyata geri aldı; kalan anapara yaklaşık 883,5 milyon dolara indi.\n\nTahvil sahipleri 30 Kasım'da nominal değerden nakit geri alım isteyebilir. Geçici CEO Kevin McGurn borcu nakit ve krediyle karşılayıp yeni hisse satışından kaçınmayı hedefliyor.\n\nEylül sonunda 2,3 milyar doları aşan finansal varlığa karşın nakit ve kısa vadeli yatırım toplamı yaklaşık 393 milyon dolardı. Bitcoin (BTC) teminata verilmiş, bir bölüm para TAE Technologies'e borç gitmişti.",
+   "tarih": "2026-11-28T20:45:58.166Z"
+  },
   {
    "id": 2419,
    "metin": "ABD'de hanehalkı tasarruf oranı ekimde yüzde 4,1'e çıkarak haziran düzeyine yaklaştı; eylülde oran yüzde 3,6'ydı. Enflasyondan arındırılmış harcanabilir gelir yüzde 0,5 artarken harcamalar neredeyse hiç değişmedi.\n\nGelir artışının bir kısmı, 20,8 milyon hak sahibine yapılan tek seferlik Medicare prim iadesinden geldi. Maaş ve temettü gelirleri de arttı.\n\nHaziran'dan bu yana harcamalar yüzde 0,88, satın alma gücüyle gelir yüzde 0,68 büyüdü; aradaki fark yaklaşık yüzde 0,2'ye indi. İadenin tasarrufa katkısı ölçülmedi.",
@@ -96,11 +101,6 @@
    "id": 2401,
    "metin": "HSBC'nin Hong Kong doları stablecoin'i RedCoin, 23 Ekim'deki lansmanından bu yana ilk ayda 100 binden fazla kullanıcıya ulaştı. HSBC'nin Hong Kong CEO'su Maggie Ng duyurdu. RedCoin, Hong Kong Para Otoritesi'nin (HKMA) onayladığı iki Hong Kong doları stablecoin'inden biri.\n\nKullanıcı sayısı ilk haftadaki 50 bini aşarak ayın sonunda 100 bini geçti. HSBC Grup CEO'su Georges Elhedery milyonlarca kullanıcıyı hedeflediğini söyledi, ancak bunu teknoloji \"sağlam ve güvenli\" çıktıktan sonra yapacak.",
    "tarih": "2026-11-26T12:27:00.044Z"
-  },
-  {
-   "id": 2400,
-   "metin": "ABD'deki spot Bitcoin (BTC) ETF'lerinden kasımda 5,39 milyar dolar net çıkış oldu; Morgan Stanley Bitcoin Trust ise 114,1 milyon dolar net girişle akıntıya karşı durdu.\n\nFarside Investors verisi çarşambaya kadarki dönemi kapsıyor. Kasımda net girişte yalnızca bu fon ile WisdomTree Bitcoin Fund var; ikincisinin girişi 300 bin dolarda kaldı.\n\nKasım çıkışı, haziranda kaydedilen 4,51 milyar dolarlık aylık rekoru şimdiden aştı. Perşembe borsalar kapalı, cuma günü erken kapanıyor; ayın tek tam işlem günü pazartesi kaldı.",
-   "tarih": "2026-11-26T10:05:54.345Z"
   }
  ]
 }
