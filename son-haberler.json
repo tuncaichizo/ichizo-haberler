@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-11-29T02:33:50.026Z",
+ "guncelleme": "2026-11-29T10:54:51.063Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2422,
+   "metin": "⚠️ Saldırgan, POTS Money'nin bir yönetim hesabını kullanarak 1 milyar IBS basıp havuzdan 5,71 milyon dolarlık USDT çekti. BNB Chain üzerindeki IBS tokenının değeri sıfıra yaklaştı.",
+   "tarih": "2026-11-29T06:43:22.944Z"
+  },
   {
    "id": 2421,
    "metin": "Washington Post'a göre İran, ABD güçlerine yönelik saldırılarda SpaceX'in uydu internet hizmeti Starlink'i kullandı.",
@@ -96,11 +101,6 @@
    "id": 2403,
    "metin": "Polygon (POL) Labs, sınır ötesi ödeme altyapısı Open Money Stack'i Coinbase'in katman-2 ağı Base'de devreye aldı. Şirketler tek entegrasyonla alıcılara USDC ya da yerel para birimiyle ödeme yapabilecek.\n\nBase, Polygon Chain, Ethereum (ETH), Solana (SOL) ve Tron'un (TRX) yanına eklendi. DefiLlama'ya göre ağda yaklaşık 5 milyar dolarlık stablecoin var.\n\nŞirketler Base'de USDC tutan satıcılara ödeme için şimdiye kadar genelde ayrı sağlayıcıları bir araya getiriyordu. Yeni yapıda para doğrudan alıcının cüzdanına iniyor.",
    "tarih": "2026-11-26T14:04:17.747Z"
-  },
-  {
-   "id": 2402,
-   "metin": "Ethena (ENA), sUSDe sahipleri için bir günlük çıkış bekleme süresini sıfıra indirdi; sUSDe artık gecikmeden USDe'ye çevrilebiliyor. Karar, protokolün Risk Komitesi'nin incelemesinin ardından geldi.\n\nKomite 23 Kasım verilerine baktı. Yaklaşık 1,25 milyar dolarlık birinci kademe likidite, yaklaşık 1,14 milyar dolarlık sUSDe arzının 1,1 katını karşılıyor.\n\nRezervler zayıflarsa Ethena bekleme süresini geri getirebilir; bu yüzden sıfır gün kalıcı olmayabilir.",
-   "tarih": "2026-11-26T12:49:36.543Z"
   }
  ]
 }
