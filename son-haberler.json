@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-11-28T21:14:09.504Z",
+ "guncelleme": "2026-11-29T02:33:50.026Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2421,
+   "metin": "Washington Post'a göre İran, ABD güçlerine yönelik saldırılarda SpaceX'in uydu internet hizmeti Starlink'i kullandı.",
+   "tarih": "2026-11-29T01:23:58.384Z"
+  },
   {
    "id": 2420,
    "metin": "Trump Media, 16 Kasım'da 100 milyon dolarlık tahvilini nominal değerin altında bir fiyata geri aldı; kalan anapara yaklaşık 883,5 milyon dolara indi.\n\nTahvil sahipleri 30 Kasım'da nominal değerden nakit geri alım isteyebilir. Geçici CEO Kevin McGurn borcu nakit ve krediyle karşılayıp yeni hisse satışından kaçınmayı hedefliyor.\n\nEylül sonunda 2,3 milyar doları aşan finansal varlığa karşın nakit ve kısa vadeli yatırım toplamı yaklaşık 393 milyon dolardı. Bitcoin (BTC) teminata verilmiş, bir bölüm para TAE Technologies'e borç gitmişti.",
@@ -96,11 +101,6 @@
    "id": 2402,
    "metin": "Ethena (ENA), sUSDe sahipleri için bir günlük çıkış bekleme süresini sıfıra indirdi; sUSDe artık gecikmeden USDe'ye çevrilebiliyor. Karar, protokolün Risk Komitesi'nin incelemesinin ardından geldi.\n\nKomite 23 Kasım verilerine baktı. Yaklaşık 1,25 milyar dolarlık birinci kademe likidite, yaklaşık 1,14 milyar dolarlık sUSDe arzının 1,1 katını karşılıyor.\n\nRezervler zayıflarsa Ethena bekleme süresini geri getirebilir; bu yüzden sıfır gün kalıcı olmayabilir.",
    "tarih": "2026-11-26T12:49:36.543Z"
-  },
-  {
-   "id": 2401,
-   "metin": "HSBC'nin Hong Kong doları stablecoin'i RedCoin, 23 Ekim'deki lansmanından bu yana ilk ayda 100 binden fazla kullanıcıya ulaştı. HSBC'nin Hong Kong CEO'su Maggie Ng duyurdu. RedCoin, Hong Kong Para Otoritesi'nin (HKMA) onayladığı iki Hong Kong doları stablecoin'inden biri.\n\nKullanıcı sayısı ilk haftadaki 50 bini aşarak ayın sonunda 100 bini geçti. HSBC Grup CEO'su Georges Elhedery milyonlarca kullanıcıyı hedeflediğini söyledi, ancak bunu teknoloji \"sağlam ve güvenli\" çıktıktan sonra yapacak.",
-   "tarih": "2026-11-26T12:27:00.044Z"
   }
  ]
 }
