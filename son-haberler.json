@@ -1,7 +1,42 @@
 {
- "guncelleme": "2026-11-29T19:07:12.663Z",
+ "guncelleme": "2026-11-30T10:30:31.162Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2436,
+   "metin": "API3 DAO'su 4 Kasım'da yürüttüğü teklifle token basma yetkisini kalıcı olarak kaldırdı. Token sözleşmesinin sahipliği, anahtarı kimsede olmayan bir adrese devredildi; artık yeni API3 basılamıyor.\n\nBilgiler API3'ün ücretli basın bildiriminden geliyor. Bitcoin (BTC)-com News bunları bağımsız doğrulamadı. API3 yönetimi, bir token bir oy esasına geçti.\n\nYönetim saldırısında oy gücünü ele geçiren biri, basım yetkisine ulaşan bir teklifi geçirip yeni arz basabiliyordu. API3 bu yolu kapattı.",
+   "tarih": "2026-11-30T10:29:33.144Z"
+  },
+  {
+   "id": 2435,
+   "metin": "Solana'da (SOL) Agave 4.4.2 ve ona denk Jito sürümüne geçen veri sağlayıcıları tam RPC ayarını açmazsa, uygulamalar ve paneller dolaşımdaki arz verisine erişimi kaybedebilir.\n\nAgave'yi geliştiren Anza, 27 Kasım'da tüm ana ağ düğüm işletmecilerine hemen güncelleme çağrısı yaptı. Bildirim sırasında ağın güvenli ve normal çalıştığını söyledi.\n\nGenel sağlık kontrolü geçse bile arz yolu kapalı kalabilir. getSupply yöntemi de aynı ayarı istediği için kısıtlı sunucuda ona geçmek erişimi geri getirmez.",
+   "tarih": "2026-11-30T09:22:52.645Z"
+  },
+  {
+   "id": 2434,
+   "metin": "XRPScan verilerine göre Ripple'ın önerdiği XRP Ledger borç verme protokolü, 35 doğrulayıcıdan 30'unun onayıyla gereken yüzde 80 eşiğine ulaştı. Destek eşiğin üstünde kalırsa protokol en erken 11 Aralık'ta devreye girebilir.\n\nOylama 2 Şubat 2026'da başlamıştı; iki haftalık geri sayım sürüyor.\n\nDevreye girerse XRP ve RLUSD sahipleri varlıklarını yatırıp borçluların ödediği faizden getiri kazanabilecek. Borç verme zincir üzerinde yürüyecek, kredi değerlendirmesi zincir dışında yapılacak.",
+   "tarih": "2026-11-30T08:04:23.344Z"
+  },
+  {
+   "id": 2433,
+   "metin": "Binance'in kullanıcı koruma fonu SAFU, 28 Kasım'da 500 milyon USDC aldı. Aynı gün fonun açıklanan Bitcoin adresinden 7.500 BTC başka bir adrese çıktı.\n\nBinance işlemi iç yeniden dağılım olarak tanımladı. Bitcoin hazineye dönecek, USDC'yi de hazine verecek. Binance bir düzenleyici şartı gerekçe gösterdi ama kuralı belirtmedi.\n\nEthereum (ETH) adresindeki yaklaşık 500 milyon dolarlık USDC, fon için konan yaklaşık 1 milyar dolarlık hedefin kabaca yarısı; Binance bunun için tarih vermedi. BTC'nin gittiği adresin sahibi doğrulanmadı.",
+   "tarih": "2026-11-30T06:45:22.244Z"
+  },
+  {
+   "id": 2432,
+   "metin": "Çin'de imalat sektörü kasımda art arda ikinci ay daraldı. Ulusal İstatistik Bürosu'nun pazartesi günü açıkladığı resmî imalat satın alma yöneticileri endeksi (PMI) ekimdeki 49,3'ten 49,4'e çıktı ve beklentiyle aynı geldi.\n\n50'nin üstündeki değerler genişlemeye, altındakiler daralmaya işaret ediyor. İmalat dışı PMI kasımda 49,7'de kaldı; beklenti 49,6'ydı.",
+   "tarih": "2026-11-30T06:03:11.744Z"
+  },
+  {
+   "id": 2431,
+   "metin": "Güney Kore'nin Upbit ve Bithumb borsaları BLUR'u listeden çıkarmaya hazırlanıyor. İki borsa işlem durunca açık emirleri iptal edecek, standart BLUR çekimlerini ise aralık ayı sonuna kadar açık tutmayı planlıyor.",
+   "tarih": "2026-11-30T05:41:33.744Z"
+  },
+  {
+   "id": 2430,
+   "metin": "Binance, Spot/Convert'te yeni bStocks işlem çiftini eklediğini ve sıfır maker ücreti kampanyasını uzattığını duyurdu.",
+   "tarih": "2026-11-30T05:02:04.632Z"
+  },
   {
    "id": 2429,
    "metin": "S&P Global Ratings, Fransa'nın kredi notunu A+ olarak korurken görünümünü durağandan negatife çevirdi. Fransa Maliye Bakanlığı kararı cuma günü, 27 Kasım'da açıkladı.\n\nKarardan önce Fransa'nın 10 yıllık tahvil getirisi yüzde 4,74, Almanya'nınki yüzde 3,29'du; aradaki fark 145 baz puandı.\n\nPazartesi Avrupa tahvilleri açıldığında Fransa-Almanya farkının açılması tek başına yetmez; kaldıraçlı Bitcoin (BTC) işlemlerinin finansman baskısını kripto borçlanma faizleri ve teminat şartları daha doğrudan gösterir.",
@@ -66,41 +101,6 @@
    "id": 2417,
    "metin": "Tron (TRX) kurucusu Justin Sun, Trump destekli World Liberty Financial ekibini dolandırıcılıkla suçlayıp borsaları WLFI ve USD1'i listeden çıkarmaya çağırdı. USD1 stablecoin'i bu sırada dolar bağının altına indi.\n\nWLFI 24 saatte yaklaşık yüzde 60 düştü. Zincir verisine göre World Liberty bağlantılı bir cüzdan yaklaşık 20 milyon dolarlık ETH ve stake edilmiş ETH sattı.\n\nZincir verisine göre Jump Crypto, borsalardan indirimli aldığı USD1'i BitGo üzerinden tam değerinden bozduruyor. Son bir saatte borsalardan 43,26 milyon USD1 çekti.",
    "tarih": "2026-11-28T08:27:56.545Z"
-  },
-  {
-   "id": 2416,
-   "metin": "Galaxy Research verilerine göre Bitcoin'in (BTC) altınla 90 işlem günlük korelasyonu 0,56 ile 2011'den bu yana en yüksek seviyeye çıktı, sonra 0,54'e indi. Önceki zirve 2020'deki 0,50'ydi.\n\nGalaxy Digital'in firma geneli araştırma başkanı Alex Thorn veriyi 27 Kasım'da paylaştı. 23 Kasım'da 30 günlük korelasyon 0,59, 60 günlük korelasyon 0,52'ydi.\n\nArk Invest CEO'su Cathie Wood'un andığı 2019'dan beri 0,10'luk rakam yıllarca süren zayıf ilişkiyi de içerir; 90 günlük rakam yalnız yakın dönemi ölçer.",
-   "tarih": "2026-11-28T05:43:24.044Z"
-  },
-  {
-   "id": 2415,
-   "metin": "Anza, Solana (SOL) ana ağında Agave'nin hemen güncellenmesini istedi. Anza, Solana kümelerinin şu an normal çalıştığını söyledi.\n\nJito-Solana ve Harmonic, Agave'nin güncel sürümüne dayanan yeni sürümlerini yayımladı.",
-   "tarih": "2026-11-27T23:43:48.444Z"
-  },
-  {
-   "id": 2414,
-   "metin": "Bitcoin (BTC) 62.000 doların üzerine çıkma denemesinde sert biçimde reddedilip dakikalar içinde 3.000 dolar düşerek 59.000 dolara indi. Son bir saatte 190 milyon dolarlık kaldıraçlı pozisyon tasfiye edildi.\n\nBitcoin cumartesi sabahı 55.000 dolarla iki yılı aşkın sürenin en düşük seviyesini görmüştü.\n\nTasfiyenin 182 milyon doları yükseliş yönlü (long) pozisyonlardan geldi. CoinGlass'a göre 24 saatte 90.000'den fazla yatırımcı tasfiye oldu; Ethereum (ETH) bir saatte yüzde 4 düşüp 1.660 dolara indi.",
-   "tarih": "2026-11-27T18:04:40.443Z"
-  },
-  {
-   "id": 2413,
-   "metin": "Monero (XMR), Kraken'de 24 saatte yüzde 10'dan fazla değer kaybetti; Bitcoin (BTC) ve Ether neredeyse hiç kıpırdamadı. KuCoin da Pazartesi günü Monero'nun dört spot piyasasını kapatacak.\n\nRakip gizlilik coini Zcash (ZEC) aynı sürede yükselişteydi.",
-   "tarih": "2026-11-27T17:05:14.947Z"
-  },
-  {
-   "id": 2412,
-   "metin": "LayerZero, Zero'nun açılışı için 40'tan fazla doğrulayıcı belirledi. Listede Kakao Pay, Broadridge ve ZAN yer alıyor.\n\nLayerZero'nun resmî stake sitesi başlangıçta her ZRO yatırımını açılıştaki doğrulayıcılar arasında eşit paylara bölüyor.",
-   "tarih": "2026-11-27T16:23:20.443Z"
-  },
-  {
-   "id": 2411,
-   "metin": "Bitcoin (BTC) ağında 26 Kasım'da yeni blok 98 dakika 19 saniye boyunca üretilmedi; hedef süre 10 dakika. Galaxy Digital araştırma başkanı Alex Thorn'a göre bu aralık Temmuz'dan beri en uzunu.\n\nGlassnode verisine göre ağın madencilik gücü 24 Kasım'da bir yıl öncesinin yüzde 8 altındaydı. Çin'in 2021'deki madencilik yasağından beri ilk yıllık düşüş bu.\n\nGalaxy'nin hesabına göre bu uzunlukta bir ara yaklaşık dört ayda bir yaşanır. Madencilik gücündeki düşüş sürerse ve bloklar uzun gecikmeye devam ederse madencilerin zorlandığına işaret edebilir.",
-   "tarih": "2026-11-27T15:45:33.543Z"
-  },
-  {
-   "id": 2410,
-   "metin": "Halogen'in şeriata uygun spot Bitcoin (BTC) ETF'i 2 Aralık'ta Bursa'da işlem görmeye başlayacak.\n\nFon listelenince bireysel yatırımcılar bir aracı kurum üzerinden fonu ringgit ya da ABD doları ile alıp satabilecek.",
-   "tarih": "2026-11-27T14:46:22.344Z"
   }
  ]
 }
