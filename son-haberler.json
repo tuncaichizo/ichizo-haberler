@@ -1,7 +1,62 @@
 {
- "guncelleme": "2026-11-30T10:30:31.162Z",
+ "guncelleme": "2026-11-30T23:37:30.376Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2447,
+   "metin": "Cardano (ADA) Foundation, kripto projelerinin AB'nin MiCA kurallarına uygun whitepaper (proje belgesi) hazırlaması için ücretsiz, açık kaynaklı bir web editörü yayımladı.\n\nAraç, Vakfın Kasım 2024'te yayımladığı şablonun devamı. AB düzenleyicileri makine tarafından okunabilen iXBRL biçimini istiyor; editör bu çıktıyı üretmeye yardım edecek.\n\nVakıf, editörün hukuki danışmanlığın yerini tutmadığını ve uyumu garanti etmediğini söyledi. Belgedeki bilgilerin doğruluğu kullanıcıda kalıyor.",
+   "tarih": "2026-11-30T19:47:41.843Z"
+  },
+  {
+   "id": 2446,
+   "metin": "Tether, Nasdaq'ta işlem gören Bitcoin madencisi Bitdeer'in 3,72 milyon A sınıfı hissesini yaklaşık 10 milyon dolara daha aldı. Payı 41,45 milyon hisseye, yani A sınıfı hisselerin yüzde 17,9'una ulaştı.\n\nBitdeer 27 Kasım'da biten haftada çıkardığı 293 BTC'nin tamamını sattı; şirketin kendi bitcoin stoku sıfır.\n\nÜçüncü çeyrekte yatırım harcamasının yaklaşık yüzde 46'sı olan 221,5 milyon dolar dijital varlık satışından geldi. Bitdeer ürettiği BTC'yi biriktirmek yerine nakde çeviriyor.",
+   "tarih": "2026-11-30T18:05:58.649Z"
+  },
+  {
+   "id": 2445,
+   "metin": "Galaxy Digital, Sky'ın stUSDS borç verme havuzundaki dondurulmuş para çekmelerin açılmasına yardım etmeyi hedefleyen 103 milyon dolarlık anlaşmaya öncülük ediyor.\n\nTutarın yaklaşık 69 milyon doları kurucu Rune Christensen'ın stUSDS borcunu ödeyecek. Bu borç, para çekmelerin donmasına katkıda bulundu. 34 milyon dolar ise Sky Foundation'a ait ayrı bir krediyi kapatacak.",
+   "tarih": "2026-11-30T17:18:12.945Z"
+  },
+  {
+   "id": 2444,
+   "metin": "LayerZero, Zero'nun açılışı için 10 işlem platformu belirledi. İlk ATLAS platformlarının 30 Kasım'da yaklaşık 18.00'de (ET) devreye girmesi bekleniyor.\n\nBased erişimin davetiyeyle başlayacağını söyledi. Tether ise USDT'nin Zero'da ilk günden kullanılabilir olduğunu açıkladı.",
+   "tarih": "2026-11-30T16:48:13.245Z"
+  },
+  {
+   "id": 2443,
+   "metin": "Rusya Merkez Bankası, dost olmayan ülkelerden gelen yerleşik olmayan kişi ve şirketlerin Rus aracılar üzerinden kripto para almasını 1 Aralık 2026'dan itibaren altı ay askıya aldı.\n\nBazı dijital hakların yurt dışına aktarımı da kapsamda. Rusya'da çalışan yabancılar, Rus kredi kuruluşlarındaki hesaplarına yatan maaşı aşmamak kaydıyla alım yapabilecek.\n\nKarar Rusya genelinde kripto yasağı getirmiyor; yalnız belirlenen ülkelerin yerleşik olmayanlarının işlemlerini kapsıyor. Altı ay sonrası için uzatma kararı açıklanmadı.",
+   "tarih": "2026-11-30T16:30:26.871Z"
+  },
+  {
+   "id": 2442,
+   "metin": "Başkanı Tom Lee olan BitMine geçen hafta 7.640 Ethereum daha aldı. Şirketin elindeki ETH 6,09 milyona, bildirilen toplam arzın yüzde 4,98'ine ulaştı.\n\nÖnceki haftaki alım 7.819 ETH'ydi. Lee, 30 Haziran 2025'te ETH hazine stratejisine geçtiklerinden beri her hafta alım yaptıklarını söyledi.\n\nStake edilen ETH miktarı değişmezken tahmini yıllık staking geliri 245 milyon dolardan 225 milyon dolara indi. Staking, şirketin son mali yıl gelirinin yaklaşık yüzde 97'sini oluşturdu.",
+   "tarih": "2026-11-30T15:05:53.445Z"
+  },
+  {
+   "id": 2441,
+   "metin": "Binance Wallet, Bitwise'ın kaldıraçlı kredi kasası PPLUS'ı ekledi. Bitwise'a göre PPLUS borçlanarak tokenize edilmiş kredi üzerinden yıllık net yüzde 10'un üzerinde getiri hedefliyor.\n\nYalnızca uygun nitelikteki ABD dışı kişiler yatırım yapabiliyor.",
+   "tarih": "2026-11-30T14:24:40.045Z"
+  },
+  {
+   "id": 2440,
+   "metin": "Michael Saylor'ın Strategy şirketi geçen hafta 71,5 milyon dolara 1.195 Bitcoin aldı. Şirketin toplam Bitcoin varlığı 852.500 BTC'ye ulaştı.\n\nAlımın 22,8 milyon dolarlık kısmı 254.144 MSTR hissesinin satışından geldi, kalanı USD Cash Pool adlı nakit havuzundan karşılandı. Alım, MSCI'nin Strategy'yi küresel endekslerinden çıkaracağı güne denk geldi.\n\nMSCI endekslerini izleyen fonlar MSTR arzının yaklaşık yüzde 3,1'ini elinde tutuyor. Endeksten çıkarılma hisseden önemli fon çıkışına yol açabilir.",
+   "tarih": "2026-11-30T14:03:11.144Z"
+  },
+  {
+   "id": 2439,
+   "metin": "Çin, yurt dışı kumarla bağlantılı kripto transferlerini 1 Ocak 2027'den itibaren daha sıkı denetleyecek. Bankalar ve ödeme kuruluşları şüpheli işlemleri bildirmek zorunda olacak.\n\nBaşbakan Li Qiang düzenlemeyi 23 Kasım'da imzaladı. Çin Merkez Bankası ile yedi kurum ise 6 Şubat'ta finans kuruluşlarının kripto faaliyetlerine hizmet vermesini yasaklamıştı.\n\nRiskli görülen müşteriden kimlik doğrulaması yeniden istenebilecek, bazı bankacılık hizmetleri kısıtlanabilecek. Müşteri itiraz edebilecek, inceleme kısıtlamayı haksız bulursa kısıtlama kalkacak.",
+   "tarih": "2026-11-30T13:49:18.452Z"
+  },
+  {
+   "id": 2438,
+   "metin": "Binance, uygun yatırımcılar için Hong Kong'da işlem gören 1.000'den fazla hisse senedi ve ETF'yi salı gününden itibaren sunacak. Alımlar mevcut Binance hesaplarından USDC stablecoin'i ile yapılacak.\n\nSeçili hisseler, blokzincirdeki dijital karşılıkları olan bStocks olarak da sunulacak; bunlarda 7/24 işlem ve dayanak hisseye dönüşüm olacak. Binance Eş CEO'su Yi He cuma günü, düzenleyici onay gelirse tokenize halka arz programı başlatmayı planladıklarını söyledi.",
+   "tarih": "2026-11-30T13:23:52.844Z"
+  },
+  {
+   "id": 2437,
+   "metin": "Japonya'daki SBI Group'un blokzincir altyapı şirketi SBI DigiTrust, Chiliz Chain'de doğrulayıcı (validator) olarak çalışmaya başladı. Chiliz'in (CHZ) duyurusuna göre şirket, ağın temel altyapısının işletilmesine katılan ilk Japon şirketi oldu.\n\nSBI Group ve Chiliz Mayıs 2024'te stratejik ortaklık açıklayıp ortak girişim SBI Chiliz'i kurmuştu.\n\nDoğrulayıcılar işlemleri onaylayıp blok üretiyor. SBI'ın bir şirketi böylece ortaklığın pazar geliştirme ayağından çıkıp ağın işleyişinde doğrudan görev alıyor.",
+   "tarih": "2026-11-30T11:48:05.754Z"
+  },
   {
    "id": 2436,
    "metin": "API3 DAO'su 4 Kasım'da yürüttüğü teklifle token basma yetkisini kalıcı olarak kaldırdı. Token sözleşmesinin sahipliği, anahtarı kimsede olmayan bir adrese devredildi; artık yeni API3 basılamıyor.\n\nBilgiler API3'ün ücretli basın bildiriminden geliyor. Bitcoin (BTC)-com News bunları bağımsız doğrulamadı. API3 yönetimi, bir token bir oy esasına geçti.\n\nYönetim saldırısında oy gücünü ele geçiren biri, basım yetkisine ulaşan bir teklifi geçirip yeni arz basabiliyordu. API3 bu yolu kapattı.",
@@ -46,61 +101,6 @@
    "id": 2428,
    "metin": "Senato'daki Demokratlar, Bitcoin'i (BTC) kuantum saldırılarına karşı korumayı hedefleyen planı engelledi. Kongre, kripto varlıkları kuantuma dayanıklı hale getirmeyi CLARITY Act içinde planlıyordu, ancak plan yürümedi.",
    "tarih": "2026-11-29T15:46:47.282Z"
-  },
-  {
-   "id": 2427,
-   "metin": "Spot XRP ETF'leri kasımda ilk kez haftayı artıda kapattı. Haftalık net giriş yaklaşık 7 milyon dolar oldu.\n\nFonlar üst üste üç hafta kaybetmiş, bu sürede 30 milyon doların üzerinde net çıkış yaşamıştı. Bu hafta çarşamba 4,07 milyon, cuma 5,40 milyon dolar girdi; pazartesi 2,49 milyon dolar çıkış vardı.\n\nKasım yine de büyük olasılıkla eksi kapanacak. XRP ETF'lerinin tarihinde ay yalnız ikinci kez eksi bitecek. Bunu önlemek için yalnız pazartesi günü en az 24 milyon dolarlık giriş gerekiyor.",
-   "tarih": "2026-11-29T14:41:46.744Z"
-  },
-  {
-   "id": 2426,
-   "metin": "Lightning Development Kit, çöken Bitcoin (BTC) Lightning yönlendirme düğümlerinin para kaybetmesine yol açabilen bir hatayı 23 Kasım'da düzeltti.\n\nHata, kurtarma verisini eşzamansız kaydeden yamasız düğümleri etkiliyor. Düğüm kayıt bitmeden çökerse gelen parayı tahsil edecek bilgiden yoksun açılabiliyor; kayıp için giden ödemenin yapılması ve zincir üstü talebin süresinde onaylanmaması da gerekiyor.\n\nDüzeltme 29 Kasım itibarıyla etiketli bir sürümde yok; 11 Kasım tarihli paketler birleştirmeden önce çıktı.",
-   "tarih": "2026-11-29T13:35:14.445Z"
-  },
-  {
-   "id": 2425,
-   "metin": "MSCI, Strategy'yi önemli endekslerinden pazartesi günkü kapanışta çıkaracak. Endeksleri tam kopyalamak için içindeki her hisseyi tutan fonlar, Strategy hisselerini portföylerinden çıkarmak zorunda kalacak.\n\nEndeksteki bu değişiklik Strategy'nin Bitcoin (BTC) satmasını gerektirmiyor.",
-   "tarih": "2026-11-29T12:23:41.343Z"
-  },
-  {
-   "id": 2424,
-   "metin": "Spot Bitcoin (BTC) ETF'lerinden Kasım'ın son tam haftasında 1,64 milyar dolar net çıkış oldu. Kasım'daki toplam çıkış 5,78 milyar dolara ulaştı; fonlar kuruluşlarından bu yana en kötü ayı yaşamak üzere.\n\nÖnceki aylık çıkış rekoru Haziran'daki 4,51 milyar dolardı. Toplam net giriş, son yeşil hafta olan 23 Ekim'de biten haftadan bu yana 57,18 milyar dolardan 27 Kasım'da 51,20 milyar dolara geriledi.\n\nKasım'ın rekor kırmaması için pazartesi tek günde yaklaşık 1,3 milyar dolarlık net giriş gerekiyor.",
-   "tarih": "2026-11-29T11:48:34.545Z"
-  },
-  {
-   "id": 2423,
-   "metin": "Binance, 1 Aralık'tan itibaren Hong Kong borsalarında işlem gören 1000'den fazla hisse senedi ve ETF'yi platformuna eklemeyi hedefliyor. Uygun kullanıcılar bunları USDC ile alabilecek.\n\nKurucu ortak Yi He, adımı \"All Finance on Binance\" stratejisinin ilk aşaması olarak tanıttı. Erişim yerel mevzuata göre değişecek.\n\nBloomberg'e göre geleneksel varlıklara bağlı Binance süresiz vadeli işlemlerinin aylık hacmi ocakta yaklaşık 30 milyar dolardı, temmuzda yaklaşık 445 milyar dolara çıktı.",
-   "tarih": "2026-11-29T11:22:02.044Z"
-  },
-  {
-   "id": 2422,
-   "metin": "⚠️ Saldırgan, POTS Money'nin bir yönetim hesabını kullanarak 1 milyar IBS basıp havuzdan 5,71 milyon dolarlık USDT çekti. BNB Chain üzerindeki IBS tokenının değeri sıfıra yaklaştı.",
-   "tarih": "2026-11-29T06:43:22.944Z"
-  },
-  {
-   "id": 2421,
-   "metin": "Washington Post'a göre İran, ABD güçlerine yönelik saldırılarda SpaceX'in uydu internet hizmeti Starlink'i kullandı.",
-   "tarih": "2026-11-29T01:23:58.384Z"
-  },
-  {
-   "id": 2420,
-   "metin": "Trump Media, 16 Kasım'da 100 milyon dolarlık tahvilini nominal değerin altında bir fiyata geri aldı; kalan anapara yaklaşık 883,5 milyon dolara indi.\n\nTahvil sahipleri 30 Kasım'da nominal değerden nakit geri alım isteyebilir. Geçici CEO Kevin McGurn borcu nakit ve krediyle karşılayıp yeni hisse satışından kaçınmayı hedefliyor.\n\nEylül sonunda 2,3 milyar doları aşan finansal varlığa karşın nakit ve kısa vadeli yatırım toplamı yaklaşık 393 milyon dolardı. Bitcoin (BTC) teminata verilmiş, bir bölüm para TAE Technologies'e borç gitmişti.",
-   "tarih": "2026-11-28T20:45:58.166Z"
-  },
-  {
-   "id": 2419,
-   "metin": "ABD'de hanehalkı tasarruf oranı ekimde yüzde 4,1'e çıkarak haziran düzeyine yaklaştı; eylülde oran yüzde 3,6'ydı. Enflasyondan arındırılmış harcanabilir gelir yüzde 0,5 artarken harcamalar neredeyse hiç değişmedi.\n\nGelir artışının bir kısmı, 20,8 milyon hak sahibine yapılan tek seferlik Medicare prim iadesinden geldi. Maaş ve temettü gelirleri de arttı.\n\nHaziran'dan bu yana harcamalar yüzde 0,88, satın alma gücüyle gelir yüzde 0,68 büyüdü; aradaki fark yaklaşık yüzde 0,2'ye indi. İadenin tasarrufa katkısı ölçülmedi.",
-   "tarih": "2026-11-28T13:05:04.644Z"
-  },
-  {
-   "id": 2418,
-   "metin": "⚠️ ABD'li düzenleyiciler 5,9 milyar dolarlık varlığı olan United Fidelity Bank'ı kapattı. Banka, 2024'teki Republic First Bank'tan bu yana ülkenin en büyük banka çöküşü oldu.\n\nFirst Citizens, varlıkların ve mevduatların hemen tamamını ihaleyle devraldı. FDIC'in sigorta fonuna maliyetin 1,83 milyar dolar olması bekleniyor.\n\nFonun kaybı bankanın varlıklarının yaklaşık üçte birine denk geliyor. Mevduat sahipleri otomatik olarak First Citizens müşterisi oldu, mevduat sigortası kapsamı sürüyor.",
-   "tarih": "2026-11-28T09:07:15.443Z"
-  },
-  {
-   "id": 2417,
-   "metin": "Tron (TRX) kurucusu Justin Sun, Trump destekli World Liberty Financial ekibini dolandırıcılıkla suçlayıp borsaları WLFI ve USD1'i listeden çıkarmaya çağırdı. USD1 stablecoin'i bu sırada dolar bağının altına indi.\n\nWLFI 24 saatte yaklaşık yüzde 60 düştü. Zincir verisine göre World Liberty bağlantılı bir cüzdan yaklaşık 20 milyon dolarlık ETH ve stake edilmiş ETH sattı.\n\nZincir verisine göre Jump Crypto, borsalardan indirimli aldığı USD1'i BitGo üzerinden tam değerinden bozduruyor. Son bir saatte borsalardan 43,26 milyon USD1 çekti.",
-   "tarih": "2026-11-28T08:27:56.545Z"
   }
  ]
 }
