@@ -1,7 +1,52 @@
 {
- "guncelleme": "2026-11-30T23:37:30.376Z",
+ "guncelleme": "2026-12-01T15:49:53.696Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2456,
+   "metin": "Bitcoin (BTC) madencisi Hut 8, öncü bir yapay zeka laboratuvarıyla 18 yıllık, 7,2 milyar dolarlık veri merkezi kiralama anlaşması imzaladı; hisseleri %12 yükseldi.",
+   "tarih": "2026-12-01T15:07:46.686Z"
+  },
+  {
+   "id": 2455,
+   "metin": "Tether, Bitcoin (BTC) teminatlı kredi platformu Debifi'ye yatırım yaptı. Turu mevcut yatırımcı Fulgur Ventures ile birlikte yönetti; tutar açıklanmadı. Debifi, çok imzalı (multisig) Bitcoin kredisini bankalara ve fintech şirketlerine yaymayı hedefliyor.\n\nSistemde borçlu, borç veren, Debifi ve bağımsız bir anahtar sahibi birer anahtar tutuyor. Taraflardan biri imzalamazsa bağımsız anahtar devreye girip teminatı borçlunun imzası olmadan tasfiye ettirebiliyor.",
+   "tarih": "2026-12-01T12:25:50.684Z"
+  },
+  {
+   "id": 2454,
+   "metin": "Solana'nın (SOL) Agave 4.5 sürümü, altı hesap tarama çağrısını kullanımdan kaldırılacaklar listesine aldı. Çağrılar 4.5'te hâlâ çalışıyor.\n\nAnza, RPC operatörlerine istemcilerini indeksleyicilere taşımalarını söylüyor. Çağrıların Agave 5.0'da tamamen kaldırılması planlanıyor.",
+   "tarih": "2026-12-01T10:23:51.184Z"
+  },
+  {
+   "id": 2453,
+   "metin": "Moskova Borsası ve Saint Petersburg Borsası 1 Aralık'ta Bitcoin (BTC) ve Ethereum (ETH) işlemlerini başlattı. Sberbank da müşterilerine kripto cüzdanı sunmaya başladı.\n\nSberbank, Bitcoin, Ethereum ve USDT alımını uygulamadaki yatırım bölümünden sunuyor. iPhone kullanıcıları uygulama güncellemesini bekleyecek.\n\nNitelikli olmayan yatırımcılar, sekiz sorunun yedisini doğru yanıtlayarak testi geçtikten sonra, onaylı aracı kurum üzerinden yılda en fazla 300.000 ruble alım yapabilecek.",
+   "tarih": "2026-12-01T09:46:29.584Z"
+  },
+  {
+   "id": 2452,
+   "metin": "Zilliqa, ZIL'i Ethereum'a (ETH) taşımak için hazırlığa başladı. Proje, son sert çatalını (hard fork) 18 Aralık'ta yapmayı bekliyor.\n\nAkıllı sözleşmelerde tutulan ZIL'in anlık kayda (snapshot) girmesi için çataldan önce taşınması gerekiyor. Ethereum üzerindeki hak taleplerinin 4 Ocak civarında başlaması bekleniyor.",
+   "tarih": "2026-12-01T09:02:53.389Z"
+  },
+  {
+   "id": 2451,
+   "metin": "Halogen'in Malezya'nın ilk Bitcoin (BTC) ETF'inin 2 Aralık'ta listelenmesi planlanıyor. Borsada 100 birimlik lotlarla işlem görecek; katılımcı aracı kurum üzerinden doğrudan itfa ise 50.000 birimlik bloklarla yapılacak.",
+   "tarih": "2026-12-01T08:46:24.484Z"
+  },
+  {
+   "id": 2450,
+   "metin": "Aave (AAVE), EtherFi'nin borçlanma limitini yüzde 64 artırdı. Havuzdaki likidite, limitin kullanılmayan kapasitesinin yalnızca yüzde 30'unu karşılıyor.\n\n30 Kasım ölçümünde ortak havuzdaki kullanılabilir fonlar yaklaşık 14.500 WETH karşılığındaydı.",
+   "tarih": "2026-12-01T06:44:07.684Z"
+  },
+  {
+   "id": 2449,
+   "metin": "Çin'de imalat sektörü kasımda büyümeyi sürdürdü ancak hız üç ayın en düşüğüne indi. S&P Global'in verisine göre RatingDog imalat PMI'ı (satın alma yöneticileri endeksi) 52,0'dan 51,6'ya geriledi; beklenti 51,4'tü.\n\nEndeks 50'nin üzerinde kalarak art arda on ikinci ayı tamamladı. Bu seri, 2021 ortasından bu yana imalat koşullarındaki en uzun iyileşme dönemi oldu.",
+   "tarih": "2026-12-01T06:26:39.984Z"
+  },
+  {
+   "id": 2448,
+   "metin": "Yapay zekâ ajanları XRP Ledger üzerinde 16,4 milyondan fazla ödeme yaptı; toplam değer 125 bin doları aştı. t54 Labs verilerine göre 30 Kasım itibarıyla 5.500'den fazla hizmet XRP veya Ripple'ın RLUSD stablecoin'iyle satın alınabiliyor.\n\nÖdemeler t54 Labs'in x402 altyapısından geçiyor. Şirketin dizininde 206 kayıtlı satıcı yer alıyor.\n\nOrtalama ödeme bir sentin altında kalıyor. Ajanlar hizmetlere istek başına çok küçük tutarlar ödüyor.",
+   "tarih": "2026-12-01T05:04:45.584Z"
+  },
   {
    "id": 2447,
    "metin": "Cardano (ADA) Foundation, kripto projelerinin AB'nin MiCA kurallarına uygun whitepaper (proje belgesi) hazırlaması için ücretsiz, açık kaynaklı bir web editörü yayımladı.\n\nAraç, Vakfın Kasım 2024'te yayımladığı şablonun devamı. AB düzenleyicileri makine tarafından okunabilen iXBRL biçimini istiyor; editör bu çıktıyı üretmeye yardım edecek.\n\nVakıf, editörün hukuki danışmanlığın yerini tutmadığını ve uyumu garanti etmediğini söyledi. Belgedeki bilgilerin doğruluğu kullanıcıda kalıyor.",
@@ -56,51 +101,6 @@
    "id": 2437,
    "metin": "Japonya'daki SBI Group'un blokzincir altyapı şirketi SBI DigiTrust, Chiliz Chain'de doğrulayıcı (validator) olarak çalışmaya başladı. Chiliz'in (CHZ) duyurusuna göre şirket, ağın temel altyapısının işletilmesine katılan ilk Japon şirketi oldu.\n\nSBI Group ve Chiliz Mayıs 2024'te stratejik ortaklık açıklayıp ortak girişim SBI Chiliz'i kurmuştu.\n\nDoğrulayıcılar işlemleri onaylayıp blok üretiyor. SBI'ın bir şirketi böylece ortaklığın pazar geliştirme ayağından çıkıp ağın işleyişinde doğrudan görev alıyor.",
    "tarih": "2026-11-30T11:48:05.754Z"
-  },
-  {
-   "id": 2436,
-   "metin": "API3 DAO'su 4 Kasım'da yürüttüğü teklifle token basma yetkisini kalıcı olarak kaldırdı. Token sözleşmesinin sahipliği, anahtarı kimsede olmayan bir adrese devredildi; artık yeni API3 basılamıyor.\n\nBilgiler API3'ün ücretli basın bildiriminden geliyor. Bitcoin (BTC)-com News bunları bağımsız doğrulamadı. API3 yönetimi, bir token bir oy esasına geçti.\n\nYönetim saldırısında oy gücünü ele geçiren biri, basım yetkisine ulaşan bir teklifi geçirip yeni arz basabiliyordu. API3 bu yolu kapattı.",
-   "tarih": "2026-11-30T10:29:33.144Z"
-  },
-  {
-   "id": 2435,
-   "metin": "Solana'da (SOL) Agave 4.4.2 ve ona denk Jito sürümüne geçen veri sağlayıcıları tam RPC ayarını açmazsa, uygulamalar ve paneller dolaşımdaki arz verisine erişimi kaybedebilir.\n\nAgave'yi geliştiren Anza, 27 Kasım'da tüm ana ağ düğüm işletmecilerine hemen güncelleme çağrısı yaptı. Bildirim sırasında ağın güvenli ve normal çalıştığını söyledi.\n\nGenel sağlık kontrolü geçse bile arz yolu kapalı kalabilir. getSupply yöntemi de aynı ayarı istediği için kısıtlı sunucuda ona geçmek erişimi geri getirmez.",
-   "tarih": "2026-11-30T09:22:52.645Z"
-  },
-  {
-   "id": 2434,
-   "metin": "XRPScan verilerine göre Ripple'ın önerdiği XRP Ledger borç verme protokolü, 35 doğrulayıcıdan 30'unun onayıyla gereken yüzde 80 eşiğine ulaştı. Destek eşiğin üstünde kalırsa protokol en erken 11 Aralık'ta devreye girebilir.\n\nOylama 2 Şubat 2026'da başlamıştı; iki haftalık geri sayım sürüyor.\n\nDevreye girerse XRP ve RLUSD sahipleri varlıklarını yatırıp borçluların ödediği faizden getiri kazanabilecek. Borç verme zincir üzerinde yürüyecek, kredi değerlendirmesi zincir dışında yapılacak.",
-   "tarih": "2026-11-30T08:04:23.344Z"
-  },
-  {
-   "id": 2433,
-   "metin": "Binance'in kullanıcı koruma fonu SAFU, 28 Kasım'da 500 milyon USDC aldı. Aynı gün fonun açıklanan Bitcoin adresinden 7.500 BTC başka bir adrese çıktı.\n\nBinance işlemi iç yeniden dağılım olarak tanımladı. Bitcoin hazineye dönecek, USDC'yi de hazine verecek. Binance bir düzenleyici şartı gerekçe gösterdi ama kuralı belirtmedi.\n\nEthereum (ETH) adresindeki yaklaşık 500 milyon dolarlık USDC, fon için konan yaklaşık 1 milyar dolarlık hedefin kabaca yarısı; Binance bunun için tarih vermedi. BTC'nin gittiği adresin sahibi doğrulanmadı.",
-   "tarih": "2026-11-30T06:45:22.244Z"
-  },
-  {
-   "id": 2432,
-   "metin": "Çin'de imalat sektörü kasımda art arda ikinci ay daraldı. Ulusal İstatistik Bürosu'nun pazartesi günü açıkladığı resmî imalat satın alma yöneticileri endeksi (PMI) ekimdeki 49,3'ten 49,4'e çıktı ve beklentiyle aynı geldi.\n\n50'nin üstündeki değerler genişlemeye, altındakiler daralmaya işaret ediyor. İmalat dışı PMI kasımda 49,7'de kaldı; beklenti 49,6'ydı.",
-   "tarih": "2026-11-30T06:03:11.744Z"
-  },
-  {
-   "id": 2431,
-   "metin": "Güney Kore'nin Upbit ve Bithumb borsaları BLUR'u listeden çıkarmaya hazırlanıyor. İki borsa işlem durunca açık emirleri iptal edecek, standart BLUR çekimlerini ise aralık ayı sonuna kadar açık tutmayı planlıyor.",
-   "tarih": "2026-11-30T05:41:33.744Z"
-  },
-  {
-   "id": 2430,
-   "metin": "Binance, Spot/Convert'te yeni bStocks işlem çiftini eklediğini ve sıfır maker ücreti kampanyasını uzattığını duyurdu.",
-   "tarih": "2026-11-30T05:02:04.632Z"
-  },
-  {
-   "id": 2429,
-   "metin": "S&P Global Ratings, Fransa'nın kredi notunu A+ olarak korurken görünümünü durağandan negatife çevirdi. Fransa Maliye Bakanlığı kararı cuma günü, 27 Kasım'da açıkladı.\n\nKarardan önce Fransa'nın 10 yıllık tahvil getirisi yüzde 4,74, Almanya'nınki yüzde 3,29'du; aradaki fark 145 baz puandı.\n\nPazartesi Avrupa tahvilleri açıldığında Fransa-Almanya farkının açılması tek başına yetmez; kaldıraçlı Bitcoin (BTC) işlemlerinin finansman baskısını kripto borçlanma faizleri ve teminat şartları daha doğrudan gösterir.",
-   "tarih": "2026-11-29T16:25:47.840Z"
-  },
-  {
-   "id": 2428,
-   "metin": "Senato'daki Demokratlar, Bitcoin'i (BTC) kuantum saldırılarına karşı korumayı hedefleyen planı engelledi. Kongre, kripto varlıkları kuantuma dayanıklı hale getirmeyi CLARITY Act içinde planlıyordu, ancak plan yürümedi.",
-   "tarih": "2026-11-29T15:46:47.282Z"
   }
  ]
 }
