@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-03T16:27:14.097Z",
+ "guncelleme": "2026-12-04T08:59:24.322Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2501,
+   "metin": "Solana'da (SOL) Jupiter kullanıcıları geçerli bir takas fiyatı görüp yine de işlemi tamamlayamayabilir. Uygulama v1'i kabul edebilse bile Jupiter, sponsorlu takaslarda ve Metis dışındaki yönlendiricilerin kazandığı emirlerde v0 döndürüyor.",
+   "tarih": "2026-12-04T08:43:24.913Z"
+  },
+  {
+   "id": 2500,
+   "metin": "Polygon (POL) Labs, ödeme platformu Open Money Stack'i Coinbase'in kuluçkadan çıkardığı ağ Base'e genişletti. Bankalar, fintech şirketleri ve pazar yerleri tek entegrasyonla sınır ötesi ödemeleri USDC ya da yerel para birimiyle yapabilecek.\n\nGeleneksel uluslararası havaleler birkaç iş günü sürebiliyor ve aracı banka ücreti doğurabiliyor. Base üzerindeki stablecoin ödemeleri ise günün her saatinde takas edilebiliyor.",
+   "tarih": "2026-12-04T05:25:58.027Z"
+  },
+  {
+   "id": 2499,
+   "metin": "⚠️ ApeChain, saldırının üzerinden yaklaşık 24 saat geçmesine rağmen hâlâ durmuş durumda; KuCoin de ApeCoin (APE) transferlerini askıya aldı.\n\nAğda yeni blokların görülmesi, ApeChain'in işlemleri yeniden işlemeye başladığını gösterecek. KuCoin üzerinden APE göndermek ise borsanın Ethereum (ETH) ya da KCC yolunu yeniden açmasına bağlı.",
+   "tarih": "2026-12-04T05:09:19.126Z"
+  },
+  {
+   "id": 2498,
+   "metin": "Dolar, Fed'in faiz artırımı beklentileri ve güvenli liman cazibesiyle yükseldi.",
+   "tarih": "2026-12-03T18:46:08.489Z"
+  },
+  {
+   "id": 2497,
+   "metin": "Sui (SUI), NSA'nın yayımladığı tavsiye metninin ardından kuantum sonrası güvenlik planlarını hızlandırdığını açıkladı. Kuantum bilgisayarlara dayanıklı imza yöntemi test ağında çalışıyor; ana ağ için hedef 2027'nin ilk çeyreği.\n\nVakıf, kullanıcıların şimdilik bir şey yapmasına gerek olmadığını söyledi.",
+   "tarih": "2026-12-03T18:24:34.291Z"
+  },
   {
    "id": 2496,
    "metin": "Stacks'in (STX) Bitcoin staking programında dördüncü tahvil 1.045 BTC ile doldu. 21shares ve Bullish yeniden katıldı. Tahvil 5 Aralık'ta başlıyor, BTC ile haftalık ödeme yapıyor, hedef yıllık getiri yüzde 3.\n\nDört tahvilde stake edilen toplam BTC 2.780'e ulaştı; katılımcılar şimdiye dek 5,44 BTC ödül aldı. Sonraki tahvil Ocak'ta açılacak.\n\nTahvil boyutu üçüncüden dördüncüye yalnızca 40 BTC arttı; Ekim'den Kasım'a artış 500 BTC'ydi.",
@@ -76,31 +101,6 @@
    "id": 2482,
    "metin": "Solana (SOL), V0 işlem biçimini kullanımdan kaldırmaya yönelik bir değişiklik öneriyor, ancak henüz bir tarih belirlenmedi.\n\nV1 zaten yayında. Önerilen değişiklik devreye girerse V0 arama tablolarını kullanan uygulamalar işlem oluşturma yöntemlerini değiştirmek zorunda kalacak.",
    "tarih": "2026-12-02T20:32:25.290Z"
-  },
-  {
-   "id": 2481,
-   "metin": "Ethereum (ETH) geliştiricileri, Lighthouse istemcisi için ağ bağlantılarını ve gelen verileri denetleyen iki yeni güvenlik kontrolü önerdi.\n\nBiri, belirli alt ağlara abone olduğunu yanlış beyan eden bağlantıları süre sonunda cezalandırmayı, öteki veri imzalarını iletmeden önce doğrulamayı öneriyor.\n\nÇalıntı fon ya da ağa saldırı kanıtı sunulmadı. dknopik ikinci önerinin gerçek etkisinin düşük olduğunu söyledi. Dağıtım tarihi verilmedi, öneriler Glamsterdam yükseltmesiyle de bağlantılı değil.",
-   "tarih": "2026-12-02T19:02:30.691Z"
-  },
-  {
-   "id": 2480,
-   "metin": "Citi, Fed'in Aralık'taki hamlesinin ardından Ocak'ta faiz artıracağını öngörüyor.",
-   "tarih": "2026-12-02T18:26:31.292Z"
-  },
-  {
-   "id": 2479,
-   "metin": "SBI destekli kripto işlem şirketi B2C2, New York'tan kripto lisansı onayı aldı. Şirket Wall Street'te genişliyor.\n\nB2C2, Avrupa Birliği genelinde faaliyet göstermesine imkân tanıyan MiCA lisansını Lüksemburg'dan yedi ay önce almıştı.",
-   "tarih": "2026-12-02T17:05:16.890Z"
-  },
-  {
-   "id": 2478,
-   "metin": "ABD'deki spot Bitcoin (BTC) ETF'leri 1 Aralık'ta 314,40 milyon dolar net çıkış yaşadı, kayıp serisi 10 işlem gününe uzadı. BlackRock'ın IBIT fonundan tek başına 398,40 milyon dolar çıktı.\n\nFonlardan 17 Kasım'dan bu yana yaklaşık 4,18 milyar dolar çıktı.\n\nIBIT çıkışı sektörün toplam net çıkışını yaklaşık yüzde 27 aştı. Grayscale, Fidelity ve Morgan Stanley fonlarına giren 102,05 milyon dolar, IBIT ile Bitwise'ın BITB fonundan çıkan 416,44 milyon doların yaklaşık dörtte birini karşıladı.",
-   "tarih": "2026-12-02T15:50:25.890Z"
-  },
-  {
-   "id": 2477,
-   "metin": "Binance, Monad'ın (MON) spot işlemini Seed Tag etiketiyle açtı. Üç işlem çiftinin üçü de planlanan zamanda işleme başladı.\n\nMON'da işlem yapabilecek uygun kullanıcılar, alım satıma devam etmek için her 90 günde bir risk sınavını geçmek zorunda.",
-   "tarih": "2026-12-02T15:25:25.890Z"
   }
  ]
 }
