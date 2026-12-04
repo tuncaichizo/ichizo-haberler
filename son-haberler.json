@@ -1,7 +1,42 @@
 {
- "guncelleme": "2026-12-04T08:59:24.322Z",
+ "guncelleme": "2026-12-04T17:52:10.440Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2508,
+   "metin": "Aave'nin (AAVE) tasarruf uygulaması iOS ve Android'de açıldı. Aave, mobil bekleme listesini 25 Kasım'da sonlandırdı.\n\nUygun kullanıcılar ayrı bir kripto cüzdanı kurmadan Aave'nin borç verme piyasalarından getiri elde edebiliyor.",
+   "tarih": "2026-12-04T15:23:44.712Z"
+  },
+  {
+   "id": 2507,
+   "metin": "ABD'de kasım ayında 6.000 iş kaybedildi; beklenti 92.000 artıştı. İşsizlik oranı beklenen yüzde 4,1'in altında, yüzde 4'e indi.\n\nÖnceki ayın verisi de 21.000 iş aşağı çekildi. Trump, Fed Başkanı Kevin Warsh'ın rapordan önce kendisini arayıp \"yüksek\" rakamlar beklendiğini söylediğini açıkladı.\n\nGelecek haftaki faiz artırımı zaten neredeyse kesin fiyatlanıyordu. Biz bunu göstermelik bir son adım olarak okuyoruz; ardından indirim döngüsünün geleceğini düşünüyoruz.",
+   "tarih": "2026-12-04T14:04:03.211Z"
+  },
+  {
+   "id": 2506,
+   "metin": "ABD ekonomisi kasımda beklenmedik biçimde istihdam kaybetti. İşsizlik oranı ise yüzde 4,0'a geriledi.",
+   "tarih": "2026-12-04T13:51:21.012Z"
+  },
+  {
+   "id": 2505,
+   "metin": "Rusya'nın önde gelen nükleer silah merkezlerinden birinde çıkan yangında 5 kişi öldü, yetkililer açıkladı.",
+   "tarih": "2026-12-04T12:05:35.611Z"
+  },
+  {
+   "id": 2504,
+   "metin": "Hyperliquid (HYPE), kuantum bilgisayar tehdidine karşı kuantum sonrası şifrelemeye (PQC) geçeceğini açıkladı ve bunu en öncelikli işlerden biri olarak niteledi.\n\nAğ, geçiş için teknik öneriyi 2027'nin ilk çeyreğinde paylaşmayı bekliyor. Test ağı ve ana ağ sürümleri ardından gelecek, ancak bunların takvimi verilmedi. Hedef, Ethereum (ETH) ve EVM ekosisteminin benimseyeceği standartlarla uyumlu kalmak.\n\nBugün bu şifreyi kıracak bir kuantum bilgisayar yok ve ağlar yeni imzaya geçiyor. Biz bu tabloyu kriptonun sonu olarak okumuyoruz.",
+   "tarih": "2026-12-04T11:24:30.911Z"
+  },
+  {
+   "id": 2503,
+   "metin": "Ark, Cloudflare hisselerinden 21,7 milyon dolarlık satış yaptı. Coinbase ve Circle'ın her birinden ise 13 milyon dolarlık hisse aldı.\n\nİşlemler, kuantum sonrası şifreleme uyarılarının kripto ve teknoloji piyasalarını sarsmasının ardından geldi.",
+   "tarih": "2026-12-04T11:07:25.613Z"
+  },
+  {
+   "id": 2502,
+   "metin": "Cardano (ADA) kurucusu Charles Hoskinson, bir kuantum bilgisayarın bir gün Satoshi Nakamoto'nun Bitcoin'lerini çalacağını ve bunu kimsenin durduramayacağını söyledi.\n\nBitcoin blokzincirinde on yılı aşkın süredir hareket etmeyen tahminen 1,1 milyon BTC duruyor.",
+   "tarih": "2026-12-04T10:02:46.213Z"
+  },
   {
    "id": 2501,
    "metin": "Solana'da (SOL) Jupiter kullanıcıları geçerli bir takas fiyatı görüp yine de işlemi tamamlayamayabilir. Uygulama v1'i kabul edebilse bile Jupiter, sponsorlu takaslarda ve Metis dışındaki yönlendiricilerin kazandığı emirlerde v0 döndürüyor.",
@@ -66,41 +101,6 @@
    "id": 2489,
    "metin": "ALGO, Bitcoin (BTC) gerilerken dört saatte yüzde 21 yükseldi. Algorand'ın token'ı bir ara yüzde 25'e yakın kazanç gösterdi.\n\nAlgorand ağı ağustostan beri kuantuma dayanıklı hesaplar sunuyor, ancak yükselişin nedeni belli değil.",
    "tarih": "2026-12-03T11:05:27.089Z"
-  },
-  {
-   "id": 2488,
-   "metin": "RippleX, XRP Ledger'daki Lending Protocol ve Single Asset Vault güncellemelerine verdiği doğrulayıcı oylarını geri çekti. Diğer doğrulayıcılar da aynısını yapıyor gibi görünüyor.\n\nSorunlar resmî doğrulama aşamasında çıktı ve kimse ne olduklarını açıklamadı. İki güncelleme de ana ağda yayında olmadığı için fonlar risk altında değildi.\n\nLending Protocol, resmî doğrulama sürecin parçası olmadan önce geliştirilmişti. Bundan sonra her büyük özellik, doğrulayıcılar oy vermeden önce bu aşamayı geçmek zorunda.",
-   "tarih": "2026-12-03T10:41:57.390Z"
-  },
-  {
-   "id": 2487,
-   "metin": "Altın, piyasalar kritik ABD istihdam raporunu beklerken yükselişini sürdürdü.",
-   "tarih": "2026-12-03T10:30:20.590Z"
-  },
-  {
-   "id": 2486,
-   "metin": "Ethereum'un bir sonraki büyük güncellemesi, stake edilmiş (getiri için kilitlenmiş) ETH'nin günde 305.000 ETH'ye kadar çıkmasına izin verebilir.\n\n15 Aralık'taki Hoodi testi, doğrulayıcı çıkış sınırının yükseltilmesini içeriyor. Benzer büyüklükte bir yeni talep dalgasında çıkış kuyruğu yaklaşık bir hafta kısalabilir.",
-   "tarih": "2026-12-03T08:45:13.190Z"
-  },
-  {
-   "id": 2485,
-   "metin": "Trump Media, 200 milyon dolarlık krediye teminat olan coinleri satma hakkını kredi veren Blockchain-com'a tanıdı. Blockchain-com bu coinleri Trump Media'ya sormadan satabilir ya da ödünç verebilir.\n\nBlockchain-com çökerse Trump Media, coinlerin iadesi için yalnızca teminatsız alacak hakkına sahip olur.",
-   "tarih": "2026-12-03T05:22:51.189Z"
-  },
-  {
-   "id": 2484,
-   "metin": "Glassnode verilerine göre, Bitcoin birikim adresleri son 30 günde cüzdanlarına 85.000 BTC ekledi. Bu miktar, Aralık 2022'den bu yana görülen en yüksek 30 günlük birikim oldu.",
-   "tarih": "2026-12-03T05:01:57.289Z"
-  },
-  {
-   "id": 2483,
-   "metin": "⚠️ ApeCoin'in LayerZero köprüsüne yönelik bir saldırıda 138 milyon APE çekildi. Blockaid ilk uyarısında bu tutarı yaklaşık 9,9 milyon dolar olarak değerledi.\n\nTokenlar ApeCoin Staking'den çıkıp köprünün Ethereum (ETH) üzerindeki sözleşmesinden geçti.",
-   "tarih": "2026-12-02T20:47:49.188Z"
-  },
-  {
-   "id": 2482,
-   "metin": "Solana (SOL), V0 işlem biçimini kullanımdan kaldırmaya yönelik bir değişiklik öneriyor, ancak henüz bir tarih belirlenmedi.\n\nV1 zaten yayında. Önerilen değişiklik devreye girerse V0 arama tablolarını kullanan uygulamalar işlem oluşturma yöntemlerini değiştirmek zorunda kalacak.",
-   "tarih": "2026-12-02T20:32:25.290Z"
   }
  ]
 }
