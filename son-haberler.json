@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-04T17:52:10.440Z",
+ "guncelleme": "2026-12-05T00:50:26.776Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2509,
+   "metin": "Bitcoin (BTC) ağustos 2024'ten bu yana ilk kez 50.000 doların altına indi ve 49.350 dolara kadar geriledi. Piyasa değeri 1 trilyon doların altına düştü.\n\nGünlük tasfiyeler 1 milyar dolara yaklaştı, bunun yaklaşık 700 milyon doları long pozisyonlardan geldi. Satış, Beyaz Saray'ın siber güvenlik raporuyla başlayan endişeyle hızlandı; doğrulanmış acil tehlike yok.\n\nGeçmişte herkes \"bitti\" derken Bitcoin sert düşüşlerden sonra toparlandı. Biz bu tür anlarda kalabalık satarken sakin kalıp geçmişe bakıyoruz.",
+   "tarih": "2026-12-04T18:28:16.409Z"
+  },
   {
    "id": 2508,
    "metin": "Aave'nin (AAVE) tasarruf uygulaması iOS ve Android'de açıldı. Aave, mobil bekleme listesini 25 Kasım'da sonlandırdı.\n\nUygun kullanıcılar ayrı bir kripto cüzdanı kurmadan Aave'nin borç verme piyasalarından getiri elde edebiliyor.",
@@ -96,11 +101,6 @@
    "id": 2490,
    "metin": "Bitcoin perşembe günü Wall Street açılışında 52.000 dolara indi. BTC/USD, Bitstamp'ta Ağustos 2024 başından bu yana ilk kez bu seviyeyi gördü; gün içindeki kayıp yüzde 12,7'ye ulaştı.\n\nABD Ulusal Güvenlik Ajansı (NSA) çarşamba günü ulusal güvenlik sistemleri işleten kurumlara kuantum dirençli şifrelemeye hemen geçmelerini önerdi.\n\nCoinGlass verilerine göre 24 saatte 1,82 milyar dolarlık pozisyon tasfiye edildi; bunun 1,65 milyar doları long pozisyonlardan geldi.",
    "tarih": "2026-12-03T12:25:14.989Z"
-  },
-  {
-   "id": 2489,
-   "metin": "ALGO, Bitcoin (BTC) gerilerken dört saatte yüzde 21 yükseldi. Algorand'ın token'ı bir ara yüzde 25'e yakın kazanç gösterdi.\n\nAlgorand ağı ağustostan beri kuantuma dayanıklı hesaplar sunuyor, ancak yükselişin nedeni belli değil.",
-   "tarih": "2026-12-03T11:05:27.089Z"
   }
  ]
 }
