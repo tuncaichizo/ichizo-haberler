@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-05T00:50:26.776Z",
+ "guncelleme": "2026-12-05T08:55:52.254Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2511,
+   "metin": "Cronos (CRO) sahipleri, Stratejik Rezerv'deki 50 milyar CRO'nun yakılmasını öneren plan için oy kullanıyor. Yakım piyasadan alımla değil, doğrudan bu rezervden yapılacak.\n\nOylamada erken katılım yüzde 1,18'de kaldı. Teklifin geçerli olması için gereken yeter sayı yüzde 33,4.",
+   "tarih": "2026-12-05T06:21:46.314Z"
+  },
+  {
+   "id": 2510,
+   "metin": "Bitcoin Cuma akşamı 41.666 dolara kadar indi; 24 saatte 3,62 milyar dolarlık türev pozisyonu zorla kapandı, 497.530 yatırımcı etkilendi. Kapananların yaklaşık 3,15 milyar doları long pozisyondu.\n\n2 Aralık'ta üç ABD kurumu, yapay zekâ şirketlerinin kullanımdaki bazı şifreleme sistemlerini etkileyen bulgular bildirdiğini açıkladı.\n\nBitcoin'in (BTC) imzalarında kanıtlanmış bir ihlal yok. Bizim okumamızda tehdit yaklaşırsa Bitcoin ve Ethereum (ETH), bankalar gibi yeni imza sistemine geçer.",
+   "tarih": "2026-12-05T05:31:16.914Z"
+  },
   {
    "id": 2509,
    "metin": "Bitcoin (BTC) ağustos 2024'ten bu yana ilk kez 50.000 doların altına indi ve 49.350 dolara kadar geriledi. Piyasa değeri 1 trilyon doların altına düştü.\n\nGünlük tasfiyeler 1 milyar dolara yaklaştı, bunun yaklaşık 700 milyon doları long pozisyonlardan geldi. Satış, Beyaz Saray'ın siber güvenlik raporuyla başlayan endişeyle hızlandı; doğrulanmış acil tehlike yok.\n\nGeçmişte herkes \"bitti\" derken Bitcoin sert düşüşlerden sonra toparlandı. Biz bu tür anlarda kalabalık satarken sakin kalıp geçmişe bakıyoruz.",
@@ -91,16 +101,6 @@
    "id": 2492,
    "metin": "Sky'ın kurucu ortağı Rune Christensen, Sky Frontier Foundation yönetim kurulundan ayrıldığını ve danışmanlık rolünü kabul ettiğini söyledi.\n\nstUSDS borç verme havuzundaki likidite perşembe günü yaklaşık 113 milyon dolar görünüyordu. Havuzda pazartesi sabahı likidite sıfırdı.",
    "tarih": "2026-12-03T13:44:15.191Z"
-  },
-  {
-   "id": 2491,
-   "metin": "Bitcoin (BTC) yüzde 15 değer kaybetti; kaldıraçlı pozisyonların zorla kapatılması anlamına gelen likidasyonlar 2 milyar doları aştı.\n\nDüşüş, kriptografiyle ilgili uyarıların yeniden gündeme geldiği bir dönemde yaşandı. Analistler Bitcoin geliştiricilerini, ağı gelecekteki kuantum saldırılarına karşı nasıl güçlendireceklerine hızla karar vermeye çağırdı.",
-   "tarih": "2026-12-03T12:46:57.192Z"
-  },
-  {
-   "id": 2490,
-   "metin": "Bitcoin perşembe günü Wall Street açılışında 52.000 dolara indi. BTC/USD, Bitstamp'ta Ağustos 2024 başından bu yana ilk kez bu seviyeyi gördü; gün içindeki kayıp yüzde 12,7'ye ulaştı.\n\nABD Ulusal Güvenlik Ajansı (NSA) çarşamba günü ulusal güvenlik sistemleri işleten kurumlara kuantum dirençli şifrelemeye hemen geçmelerini önerdi.\n\nCoinGlass verilerine göre 24 saatte 1,82 milyar dolarlık pozisyon tasfiye edildi; bunun 1,65 milyar doları long pozisyonlardan geldi.",
-   "tarih": "2026-12-03T12:25:14.989Z"
   }
  ]
 }
