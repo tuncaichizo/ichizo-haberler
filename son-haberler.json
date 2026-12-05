@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-05T17:53:34.897Z",
+ "guncelleme": "2026-12-05T23:57:36.740Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2516,
+   "metin": "Beyaz Saray, yapay zekâ laboratuvarlarının şifreleme risklerine dair güncellemesini paylaştı. OpenAI ve Anthropic, bulguların ABD'nin kuantum sonrası şifreleme standartlarını etkilemediğini söyledi.\n\nİki laboratuvar kendi şifreleme yükseltmelerini 2027'nin ilk yarısına çekti.\n\nStandartların etkilenmemesi, bizim okumamızda Bitcoin (BTC) ve Ethereum (ETH) için de tabloyu değiştirmiyor. Tehdit yaklaşırsa iki ağ yeni imza sistemine geçebilir, tıpkı bankaların geçtiği gibi.",
+   "tarih": "2026-12-05T18:03:45.214Z"
+  },
   {
    "id": 2515,
    "metin": "NEAR kullanıcıları adreslerini ve varlıklarını koruyarak hesaplarını kuantum sonrası (kuantum bilgisayarlara dayanıklı) anahtara geçirebiliyor. Destek temmuzda ana ağda devreye girdi.\n\nYeni anahtar eklemek eski anahtarı devre dışı bırakmıyor.",
@@ -96,11 +101,6 @@
    "id": 2497,
    "metin": "Sui (SUI), NSA'nın yayımladığı tavsiye metninin ardından kuantum sonrası güvenlik planlarını hızlandırdığını açıkladı. Kuantum bilgisayarlara dayanıklı imza yöntemi test ağında çalışıyor; ana ağ için hedef 2027'nin ilk çeyreği.\n\nVakıf, kullanıcıların şimdilik bir şey yapmasına gerek olmadığını söyledi.",
    "tarih": "2026-12-03T18:24:34.291Z"
-  },
-  {
-   "id": 2496,
-   "metin": "Stacks'in (STX) Bitcoin staking programında dördüncü tahvil 1.045 BTC ile doldu. 21shares ve Bullish yeniden katıldı. Tahvil 5 Aralık'ta başlıyor, BTC ile haftalık ödeme yapıyor, hedef yıllık getiri yüzde 3.\n\nDört tahvilde stake edilen toplam BTC 2.780'e ulaştı; katılımcılar şimdiye dek 5,44 BTC ödül aldı. Sonraki tahvil Ocak'ta açılacak.\n\nTahvil boyutu üçüncüden dördüncüye yalnızca 40 BTC arttı; Ekim'den Kasım'a artış 500 BTC'ydi.",
-   "tarih": "2026-12-03T16:04:25.689Z"
   }
  ]
 }
