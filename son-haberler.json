@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-05T08:55:52.254Z",
+ "guncelleme": "2026-12-05T17:53:34.897Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2515,
+   "metin": "NEAR kullanıcıları adreslerini ve varlıklarını koruyarak hesaplarını kuantum sonrası (kuantum bilgisayarlara dayanıklı) anahtara geçirebiliyor. Destek temmuzda ana ağda devreye girdi.\n\nYeni anahtar eklemek eski anahtarı devre dışı bırakmıyor.",
+   "tarih": "2026-12-05T16:24:55.916Z"
+  },
+  {
+   "id": 2514,
+   "metin": "İran, ABD'nin savaş hedeflerinin hiçbirine ulaşamadığını söyledi. Bir F-16'nın kendi tarafınca düşürüldüğünü de iddia etti.",
+   "tarih": "2026-12-05T15:43:32.615Z"
+  },
+  {
+   "id": 2513,
+   "metin": "Bitcoin (BTC), Fed haftasına çeyrek puanlık faiz artırımının neredeyse fiyatlandığı bir tabloyla giriyor. Vadeli işlemler aralık artırımını hâlâ öne çıkarıyor; ABD spot Bitcoin ETF'leri bir gün daha çıkış kaydetti.\n\nArtırım piyasada büyük ölçüde fiyatlandığı için bizim okumamızda bu adım göstermelik bir son artırım olabilir. Ardından indirim döngüsünün başlaması mümkün görünüyor.",
+   "tarih": "2026-12-05T15:25:28.116Z"
+  },
+  {
+   "id": 2512,
+   "metin": "Aave (AAVE) kurucusu Stani Kulechov, likidasyonlarda 511 milyon dolarlık teminata el konulduğunu açıkladı. Likidasyon yapanlar 14 ağda toplam 488 milyon dolarlık borcu geri ödedi.\n\nKulechov'un hesabı, likidasyonların Aave'de kötü borç bırakıp bırakmadığını söylemiyor.",
+   "tarih": "2026-12-05T09:43:14.989Z"
+  },
   {
    "id": 2511,
    "metin": "Cronos (CRO) sahipleri, Stratejik Rezerv'deki 50 milyar CRO'nun yakılmasını öneren plan için oy kullanıyor. Yakım piyasadan alımla değil, doğrudan bu rezervden yapılacak.\n\nOylamada erken katılım yüzde 1,18'de kaldı. Teklifin geçerli olması için gereken yeter sayı yüzde 33,4.",
@@ -81,26 +101,6 @@
    "id": 2496,
    "metin": "Stacks'in (STX) Bitcoin staking programında dördüncü tahvil 1.045 BTC ile doldu. 21shares ve Bullish yeniden katıldı. Tahvil 5 Aralık'ta başlıyor, BTC ile haftalık ödeme yapıyor, hedef yıllık getiri yüzde 3.\n\nDört tahvilde stake edilen toplam BTC 2.780'e ulaştı; katılımcılar şimdiye dek 5,44 BTC ödül aldı. Sonraki tahvil Ocak'ta açılacak.\n\nTahvil boyutu üçüncüden dördüncüye yalnızca 40 BTC arttı; Ekim'den Kasım'a artış 500 BTC'ydi.",
    "tarih": "2026-12-03T16:04:25.689Z"
-  },
-  {
-   "id": 2495,
-   "metin": "Lido, kullanıcıların çalıntı kripto varlıkları teminat gösterip borç almasını engellemeyi ve likidite risklerini ele almayı hedefleyen bir borç verme platformu başlattı.",
-   "tarih": "2026-12-03T15:01:54.600Z"
-  },
-  {
-   "id": 2494,
-   "metin": "Ethereum (ETH), Glamsterdam güncellemesinin ana ağda devreye girmesi için 26 Ocak tarihini hedefliyor.\n\nHoodi test ağındaki deneme 15 Aralık'ta, hedef tarihten altı hafta önce yapılacak. Yeni gas (işlem ücreti) kurallarından etkilenen uygulama ekipleri düzeltmelerini bu testte deneyebilecek.",
-   "tarih": "2026-12-03T14:48:41.688Z"
-  },
-  {
-   "id": 2493,
-   "metin": "ABD'de ilk kez işsizlik maaşı başvurusu yapanların sayısı, 28 Kasım'da biten haftada beklentilerin aksine 10.000 azalarak 181.000'e indi. Ekonomistler başvuruların 195.000'e çıkmasını bekliyordu.\n\nÇalışma Bakanlığı'nın verisine göre önceki haftanın revize edilen rakamı 191.000'di. Daha yakından izlenen aylık istihdam raporu bir gün sonra yayımlanacak.",
-   "tarih": "2026-12-03T14:13:06.488Z"
-  },
-  {
-   "id": 2492,
-   "metin": "Sky'ın kurucu ortağı Rune Christensen, Sky Frontier Foundation yönetim kurulundan ayrıldığını ve danışmanlık rolünü kabul ettiğini söyledi.\n\nstUSDS borç verme havuzundaki likidite perşembe günü yaklaşık 113 milyon dolar görünüyordu. Havuzda pazartesi sabahı likidite sıfırdı.",
-   "tarih": "2026-12-03T13:44:15.191Z"
   }
  ]
 }
