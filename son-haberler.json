@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-05T23:57:36.740Z",
+ "guncelleme": "2026-12-06T16:33:02.007Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2521,
+   "metin": "Binance'in güvenlik yenilemesi için adını verdiği soğuk cüzdan adreslerine 273.500'den fazla BTC aktarıldı. Bitcoin kayıtları, bu adreslere yapılan altı büyük transferle eşleşiyor.\n\nBinance, müşterilerin fonlarını taşımasına gerek olmadığını söyledi.",
+   "tarih": "2026-12-06T16:24:22.583Z"
+  },
+  {
+   "id": 2520,
+   "metin": "Espresso Systems, Bitcoin'in (BTC) kurallarını değiştirmeden kuantuma dayanıklı bitcoin işlemlerini ana ağda denedi. Korumalı işlemlerden birinin bulmacası sıradan bir Apple dizüstü bilgisayarda 17 saniyede çözüldü.\n\nYöntem deneysel ve denetlenmemiş. Yazılımcı Albert Renshaw, yöntemin kuantum saldırgana karşı işlemeyeceğini savundu.\n\nBizim okumamıza göre şu an bu şifreyi kıracak bir kuantum bilgisayar yok; tehdit yaklaşırsa Bitcoin yeni imza sistemine geçer. Deney, bu geçişin ağ kuralı değişmeden de denenebildiğini gösteriyor.",
+   "tarih": "2026-12-06T15:44:04.368Z"
+  },
+  {
+   "id": 2519,
+   "metin": "Bittensor'da kuantum bilgisayarlara dayanıklı cüzdanlar, ağ yükseltmesinden önce kullanıma açıldı. TAO sahipleri yerel işlemleri için üç imza yönteminden birini isteğe bağlı seçebiliyor.\n\nOpenTensor'ın 5 Aralık'taki paylaşımı, ağ genelindeki geçiş için tarih vermedi.",
+   "tarih": "2026-12-06T10:23:35.130Z"
+  },
+  {
+   "id": 2518,
+   "metin": "Japonya Merkez Bankası (BOJ), politika faizini gelecek hafta yüzde 1,5'e çıkarmayı planladığını hükümete bildirdi. Kyodo haber ajansı bildirdi.\n\nJaponya, carry trade'in ana ülkesi. Kyodo'nun haberi gerçekleşirse bizim okumamızda ABD'nin göstermelik artırımının önemi azalır, Bitcoin (BTC) ve Ethereum (ETH) için asıl bakılacak yer Tokyo olur.",
+   "tarih": "2026-12-06T08:45:48.214Z"
+  },
+  {
+   "id": 2517,
+   "metin": "Reuters'a göre Truth Social'ın ana şirketi Trump Media, Bitcoin (BTC) teminatlı kredisindeki teminat tamamlama çağrısını karşılamak için 25 milyon dolar gönderdi.\n\nBlockchain-com ile yapılan anlaşma, bildirimden sonra kredinin teminata oranını yüzde 74 veya altına indirmek için 12 saat tanıyor.",
+   "tarih": "2026-12-06T07:47:09.814Z"
+  },
   {
    "id": 2516,
    "metin": "Beyaz Saray, yapay zekâ laboratuvarlarının şifreleme risklerine dair güncellemesini paylaştı. OpenAI ve Anthropic, bulguların ABD'nin kuantum sonrası şifreleme standartlarını etkilemediğini söyledi.\n\nİki laboratuvar kendi şifreleme yükseltmelerini 2027'nin ilk yarısına çekti.\n\nStandartların etkilenmemesi, bizim okumamızda Bitcoin (BTC) ve Ethereum (ETH) için de tabloyu değiştirmiyor. Tehdit yaklaşırsa iki ağ yeni imza sistemine geçebilir, tıpkı bankaların geçtiği gibi.",
@@ -76,31 +101,6 @@
    "id": 2502,
    "metin": "Cardano (ADA) kurucusu Charles Hoskinson, bir kuantum bilgisayarın bir gün Satoshi Nakamoto'nun Bitcoin'lerini çalacağını ve bunu kimsenin durduramayacağını söyledi.\n\nBitcoin blokzincirinde on yılı aşkın süredir hareket etmeyen tahminen 1,1 milyon BTC duruyor.",
    "tarih": "2026-12-04T10:02:46.213Z"
-  },
-  {
-   "id": 2501,
-   "metin": "Solana'da (SOL) Jupiter kullanıcıları geçerli bir takas fiyatı görüp yine de işlemi tamamlayamayabilir. Uygulama v1'i kabul edebilse bile Jupiter, sponsorlu takaslarda ve Metis dışındaki yönlendiricilerin kazandığı emirlerde v0 döndürüyor.",
-   "tarih": "2026-12-04T08:43:24.913Z"
-  },
-  {
-   "id": 2500,
-   "metin": "Polygon (POL) Labs, ödeme platformu Open Money Stack'i Coinbase'in kuluçkadan çıkardığı ağ Base'e genişletti. Bankalar, fintech şirketleri ve pazar yerleri tek entegrasyonla sınır ötesi ödemeleri USDC ya da yerel para birimiyle yapabilecek.\n\nGeleneksel uluslararası havaleler birkaç iş günü sürebiliyor ve aracı banka ücreti doğurabiliyor. Base üzerindeki stablecoin ödemeleri ise günün her saatinde takas edilebiliyor.",
-   "tarih": "2026-12-04T05:25:58.027Z"
-  },
-  {
-   "id": 2499,
-   "metin": "⚠️ ApeChain, saldırının üzerinden yaklaşık 24 saat geçmesine rağmen hâlâ durmuş durumda; KuCoin de ApeCoin (APE) transferlerini askıya aldı.\n\nAğda yeni blokların görülmesi, ApeChain'in işlemleri yeniden işlemeye başladığını gösterecek. KuCoin üzerinden APE göndermek ise borsanın Ethereum (ETH) ya da KCC yolunu yeniden açmasına bağlı.",
-   "tarih": "2026-12-04T05:09:19.126Z"
-  },
-  {
-   "id": 2498,
-   "metin": "Dolar, Fed'in faiz artırımı beklentileri ve güvenli liman cazibesiyle yükseldi.",
-   "tarih": "2026-12-03T18:46:08.489Z"
-  },
-  {
-   "id": 2497,
-   "metin": "Sui (SUI), NSA'nın yayımladığı tavsiye metninin ardından kuantum sonrası güvenlik planlarını hızlandırdığını açıkladı. Kuantum bilgisayarlara dayanıklı imza yöntemi test ağında çalışıyor; ana ağ için hedef 2027'nin ilk çeyreği.\n\nVakıf, kullanıcıların şimdilik bir şey yapmasına gerek olmadığını söyledi.",
-   "tarih": "2026-12-03T18:24:34.291Z"
   }
  ]
 }
