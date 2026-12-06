@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-06T16:33:02.007Z",
+ "guncelleme": "2026-12-06T22:53:39.967Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2525,
+   "metin": "Vitalik Buterin, Ethereum (ETH) doğrulayıcılarının dayandığı şifrelemenin \"artık rahatça güvenli olmadığını\" söyledi.\n\nButerin'e göre \"fısıltı ağları\", çoğu kripto imzasının arkasındaki matematik olan eliptik eğrilerin \"önemli ölçüde zayıflatıldığına\" işaret ediyor.",
+   "tarih": "2026-12-06T20:23:24.968Z"
+  },
+  {
+   "id": 2524,
+   "metin": "TON Core, kuantum bilgisayarlara dayanıklı cüzdan anahtarları için iki haftalık bir süre hedefliyor. İsteğe bağlı sistemde kullanıcılar TON'un çalışan ağına yedek anahtar kaydedebilecek, blokzincir yeni bir şifrelemeye geçmeyecek.",
+   "tarih": "2026-12-06T19:02:31.468Z"
+  },
+  {
+   "id": 2523,
+   "metin": "Stargate'in resmî STG-ZRO takas programı 15 Aralık'ta sona eriyor. STG sahipleri bu tarihe kadar her STG karşılığında 0,08634 ZRO alabiliyor.\n\nKöprünün V1 havuzlarında likidite sağlayanların da 15 Aralık'tan önce bu havuzlardan çıkması gerekiyor.",
+   "tarih": "2026-12-06T17:41:56.870Z"
+  },
+  {
+   "id": 2522,
+   "metin": "Fidelity, Hyperliquid (HYPE) ve NEAR için ABD'de spot fon başvurusu yaptı. Nasdaq'ta işlem görmesi planlanan fonlar HYPE ve NEAR'ı doğrudan tutacak, stake ödülü (coin kilitleyerek alınan getiri) elde etmeyi de hedefliyor.\n\nİki kayıt da henüz yürürlüğe girmedi, fonlar da işlem görmeye başlamadı.",
+   "tarih": "2026-12-06T17:33:22.419Z"
+  },
   {
    "id": 2521,
    "metin": "Binance'in güvenlik yenilemesi için adını verdiği soğuk cüzdan adreslerine 273.500'den fazla BTC aktarıldı. Bitcoin kayıtları, bu adreslere yapılan altı büyük transferle eşleşiyor.\n\nBinance, müşterilerin fonlarını taşımasına gerek olmadığını söyledi.",
@@ -81,26 +101,6 @@
    "id": 2506,
    "metin": "ABD ekonomisi kasımda beklenmedik biçimde istihdam kaybetti. İşsizlik oranı ise yüzde 4,0'a geriledi.",
    "tarih": "2026-12-04T13:51:21.012Z"
-  },
-  {
-   "id": 2505,
-   "metin": "Rusya'nın önde gelen nükleer silah merkezlerinden birinde çıkan yangında 5 kişi öldü, yetkililer açıkladı.",
-   "tarih": "2026-12-04T12:05:35.611Z"
-  },
-  {
-   "id": 2504,
-   "metin": "Hyperliquid (HYPE), kuantum bilgisayar tehdidine karşı kuantum sonrası şifrelemeye (PQC) geçeceğini açıkladı ve bunu en öncelikli işlerden biri olarak niteledi.\n\nAğ, geçiş için teknik öneriyi 2027'nin ilk çeyreğinde paylaşmayı bekliyor. Test ağı ve ana ağ sürümleri ardından gelecek, ancak bunların takvimi verilmedi. Hedef, Ethereum (ETH) ve EVM ekosisteminin benimseyeceği standartlarla uyumlu kalmak.\n\nBugün bu şifreyi kıracak bir kuantum bilgisayar yok ve ağlar yeni imzaya geçiyor. Biz bu tabloyu kriptonun sonu olarak okumuyoruz.",
-   "tarih": "2026-12-04T11:24:30.911Z"
-  },
-  {
-   "id": 2503,
-   "metin": "Ark, Cloudflare hisselerinden 21,7 milyon dolarlık satış yaptı. Coinbase ve Circle'ın her birinden ise 13 milyon dolarlık hisse aldı.\n\nİşlemler, kuantum sonrası şifreleme uyarılarının kripto ve teknoloji piyasalarını sarsmasının ardından geldi.",
-   "tarih": "2026-12-04T11:07:25.613Z"
-  },
-  {
-   "id": 2502,
-   "metin": "Cardano (ADA) kurucusu Charles Hoskinson, bir kuantum bilgisayarın bir gün Satoshi Nakamoto'nun Bitcoin'lerini çalacağını ve bunu kimsenin durduramayacağını söyledi.\n\nBitcoin blokzincirinde on yılı aşkın süredir hareket etmeyen tahminen 1,1 milyon BTC duruyor.",
-   "tarih": "2026-12-04T10:02:46.213Z"
   }
  ]
 }
