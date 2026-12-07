@@ -1,7 +1,47 @@
 {
- "guncelleme": "2026-12-06T22:53:39.967Z",
+ "guncelleme": "2026-12-07T16:03:45.162Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2533,
+   "metin": "Tom Lee, AI ve kuantum korkuları nedeniyle yaşanan kripto satış dalgasını 'ateş, hazır, nişan al' tepkisi olarak nitelendirirken, Bitmine 8,623 ETH ekledi.",
+   "tarih": "2026-12-07T15:05:20.103Z"
+  },
+  {
+   "id": 2532,
+   "metin": "Michael Saylor'ın Strategy şirketi, yapay zeka endişelerinin gölgesinde 24 milyar dolarlık gerçekleşmemiş bitcoin zararına rağmen 500 BTC daha aldı.",
+   "tarih": "2026-12-07T13:24:55.403Z"
+  },
+  {
+   "id": 2531,
+   "metin": "Ethereum'un (ETH) kurucu ortağı Vitalik Buterin, yapay zekânın şifreleme açısından çoğunlukla umut verici olduğunu söyledi. Bugünkü algoritmaların çok azının tamamen kırılmasını bekliyor; eliptik eğri konusunda ise bir çekince var.\n\nPazartesi günkü blog yazısı, hafta sonu yükselen yapay zekâ kaynaklı şifreleme korkularının ardından geldi.\n\nBizim okumamıza göre yapay zekâ haberleri kriptoyu tek başına bitirmez. Tehdit yaklaşırsa Bitcoin (BTC) ve Ethereum, bankaların geçtiği gibi yeni bir imza sistemine geçebilir.",
+   "tarih": "2026-12-07T12:24:08.905Z"
+  },
+  {
+   "id": 2530,
+   "metin": "Euro Bölgesi ekonomisi üçüncü çeyrekte bir önceki çeyreğe göre yüzde 0,4 büyüdü. Eurostat ön tahmini doğruladı. Büyümeyi hane halkı ve devlet harcamaları destekledi.\n\nİkinci çeyrekteki büyüme yüzde 0,7 olmuştu. Yıllık büyüme yüzde 1,2'den yüzde 1,3'e çıktı ve tahminle uyumlu geldi.",
+   "tarih": "2026-12-07T12:06:51.503Z"
+  },
+  {
+   "id": 2529,
+   "metin": "Abu Dhabi merkezli ticaret platformu Droplinked, Avalanche (AVAX) ağında sınır ötesi ticaret finansmanı altyapısını başlattı. Kredi verenler, tüccarın stokunu ve teminatını zincir kayıtlarından doğrulayabilecek.\n\nHassas belgeler yerel sistemlerde kalıyor. Şirkete göre ağ, finanse edilebilecek 250.000'den fazla tüccarı kapsıyor.\n\nAvalanche'taki gerçek dünya varlığı tokenizasyonu BlackRock, Apollo ve NYSE örneklerindeki gibi kâğıt varlıklara odaklanmıştı. Droplinked ağı günlük ticarete açıyor.",
+   "tarih": "2026-12-07T11:03:51.330Z"
+  },
+  {
+   "id": 2528,
+   "metin": "Japonya'nın SBI'ı, Avrupa'da tokenize takas platformu geliştiren Seturion'un Nasdaq Ventures liderliğindeki finansman turuna katıldı.\n\nSeturion, zincir üstü paraya ve merkez bankası parasına karşı takası destekleyecek, Avrupa çapında blockchain tabanlı bir platform kurmayı hedefliyor.",
+   "tarih": "2026-12-07T10:49:17.128Z"
+  },
+  {
+   "id": 2527,
+   "metin": "Spot Bitcoin (BTC) ETF'lerinden bir haftada 1,8 milyar dolar çıkış oldu; bu, kayıtlardaki ikinci büyük haftalık çıkış.\n\nBundan büyük haftalık çıkış yalnızca Şubat 2025'in son haftasında görüldü: 2,6 milyar dolar net çıkış.\n\nÇıkış büyük olsa da biz bunu tek başına düşüş işareti saymıyoruz. Geçmişte benzer çıkış serilerinden sonra bir anda sert girişler de görüldü.",
+   "tarih": "2026-12-07T06:28:50.700Z"
+  },
+  {
+   "id": 2526,
+   "metin": "Binance 340.525 BTC'yi yeni adreslere taşıyor. Galaxy'ye göre kuantum bilgisayarlara açık Bitcoin arzı 7 milyon coinin altına indi.",
+   "tarih": "2026-12-07T05:06:34.501Z"
+  },
   {
    "id": 2525,
    "metin": "Vitalik Buterin, Ethereum (ETH) doğrulayıcılarının dayandığı şifrelemenin \"artık rahatça güvenli olmadığını\" söyledi.\n\nButerin'e göre \"fısıltı ağları\", çoğu kripto imzasının arkasındaki matematik olan eliptik eğrilerin \"önemli ölçüde zayıflatıldığına\" işaret ediyor.",
@@ -61,46 +101,6 @@
    "id": 2514,
    "metin": "İran, ABD'nin savaş hedeflerinin hiçbirine ulaşamadığını söyledi. Bir F-16'nın kendi tarafınca düşürüldüğünü de iddia etti.",
    "tarih": "2026-12-05T15:43:32.615Z"
-  },
-  {
-   "id": 2513,
-   "metin": "Bitcoin (BTC), Fed haftasına çeyrek puanlık faiz artırımının neredeyse fiyatlandığı bir tabloyla giriyor. Vadeli işlemler aralık artırımını hâlâ öne çıkarıyor; ABD spot Bitcoin ETF'leri bir gün daha çıkış kaydetti.\n\nArtırım piyasada büyük ölçüde fiyatlandığı için bizim okumamızda bu adım göstermelik bir son artırım olabilir. Ardından indirim döngüsünün başlaması mümkün görünüyor.",
-   "tarih": "2026-12-05T15:25:28.116Z"
-  },
-  {
-   "id": 2512,
-   "metin": "Aave (AAVE) kurucusu Stani Kulechov, likidasyonlarda 511 milyon dolarlık teminata el konulduğunu açıkladı. Likidasyon yapanlar 14 ağda toplam 488 milyon dolarlık borcu geri ödedi.\n\nKulechov'un hesabı, likidasyonların Aave'de kötü borç bırakıp bırakmadığını söylemiyor.",
-   "tarih": "2026-12-05T09:43:14.989Z"
-  },
-  {
-   "id": 2511,
-   "metin": "Cronos (CRO) sahipleri, Stratejik Rezerv'deki 50 milyar CRO'nun yakılmasını öneren plan için oy kullanıyor. Yakım piyasadan alımla değil, doğrudan bu rezervden yapılacak.\n\nOylamada erken katılım yüzde 1,18'de kaldı. Teklifin geçerli olması için gereken yeter sayı yüzde 33,4.",
-   "tarih": "2026-12-05T06:21:46.314Z"
-  },
-  {
-   "id": 2510,
-   "metin": "Bitcoin Cuma akşamı 41.666 dolara kadar indi; 24 saatte 3,62 milyar dolarlık türev pozisyonu zorla kapandı, 497.530 yatırımcı etkilendi. Kapananların yaklaşık 3,15 milyar doları long pozisyondu.\n\n2 Aralık'ta üç ABD kurumu, yapay zekâ şirketlerinin kullanımdaki bazı şifreleme sistemlerini etkileyen bulgular bildirdiğini açıkladı.\n\nBitcoin'in (BTC) imzalarında kanıtlanmış bir ihlal yok. Bizim okumamızda tehdit yaklaşırsa Bitcoin ve Ethereum (ETH), bankalar gibi yeni imza sistemine geçer.",
-   "tarih": "2026-12-05T05:31:16.914Z"
-  },
-  {
-   "id": 2509,
-   "metin": "Bitcoin (BTC) ağustos 2024'ten bu yana ilk kez 50.000 doların altına indi ve 49.350 dolara kadar geriledi. Piyasa değeri 1 trilyon doların altına düştü.\n\nGünlük tasfiyeler 1 milyar dolara yaklaştı, bunun yaklaşık 700 milyon doları long pozisyonlardan geldi. Satış, Beyaz Saray'ın siber güvenlik raporuyla başlayan endişeyle hızlandı; doğrulanmış acil tehlike yok.\n\nGeçmişte herkes \"bitti\" derken Bitcoin sert düşüşlerden sonra toparlandı. Biz bu tür anlarda kalabalık satarken sakin kalıp geçmişe bakıyoruz.",
-   "tarih": "2026-12-04T18:28:16.409Z"
-  },
-  {
-   "id": 2508,
-   "metin": "Aave'nin (AAVE) tasarruf uygulaması iOS ve Android'de açıldı. Aave, mobil bekleme listesini 25 Kasım'da sonlandırdı.\n\nUygun kullanıcılar ayrı bir kripto cüzdanı kurmadan Aave'nin borç verme piyasalarından getiri elde edebiliyor.",
-   "tarih": "2026-12-04T15:23:44.712Z"
-  },
-  {
-   "id": 2507,
-   "metin": "ABD'de kasım ayında 6.000 iş kaybedildi; beklenti 92.000 artıştı. İşsizlik oranı beklenen yüzde 4,1'in altında, yüzde 4'e indi.\n\nÖnceki ayın verisi de 21.000 iş aşağı çekildi. Trump, Fed Başkanı Kevin Warsh'ın rapordan önce kendisini arayıp \"yüksek\" rakamlar beklendiğini söylediğini açıkladı.\n\nGelecek haftaki faiz artırımı zaten neredeyse kesin fiyatlanıyordu. Biz bunu göstermelik bir son adım olarak okuyoruz; ardından indirim döngüsünün geleceğini düşünüyoruz.",
-   "tarih": "2026-12-04T14:04:03.211Z"
-  },
-  {
-   "id": 2506,
-   "metin": "ABD ekonomisi kasımda beklenmedik biçimde istihdam kaybetti. İşsizlik oranı ise yüzde 4,0'a geriledi.",
-   "tarih": "2026-12-04T13:51:21.012Z"
   }
  ]
 }
