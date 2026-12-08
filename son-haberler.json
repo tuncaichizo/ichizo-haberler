@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-07T16:03:45.162Z",
+ "guncelleme": "2026-12-08T04:56:26.016Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2537,
+   "metin": "DeFi Development, Solana alımını üst üste 13. haftaya taşıdı. Şirket yaklaşık 4.918 SOL ekleyerek elindeki toplam miktarı 2,63 milyon SOL'a çıkardı; DFDV hisseleri ise yılbaşından bu yana yüzde 60 düştü.",
+   "tarih": "2026-12-07T19:03:43.104Z"
+  },
+  {
+   "id": 2536,
+   "metin": "ABD'deki spot XRP ETF'leri geçen hafta para girişi alan tek büyük kripto fon oldu; 2,83 milyon dolar giriş aldı. Bitcoin (BTC) fonlarından 1,80 milyar, Ether fonlarından 364,61 milyon, Solana (SOL) fonlarından 5,42 milyon dolar çıktı.\n\nBitcoin fonlarında çıkış altıncı haftaya uzadı. Glassnode ve Bitfinex analistleri satışın yüzde 40'ına kadarının hedge fonların yönsüz işlemleri kapatmasından gelebileceğini söylüyor.\n\nÇıkış serisini tek başına düşüş işareti saymıyoruz; geçmişte benzer serilerden sonra bir anda sert girişler de görüldü.",
+   "tarih": "2026-12-07T18:51:21.705Z"
+  },
+  {
+   "id": 2535,
+   "metin": "⚠️ PancakeSwap üzerindeki bir havuz, MSTFinance'e yönelik bildirilen istismarın ardından neredeyse boşaldı. Zincir üstü kayıtlara göre Blockaid'in işaretlediği işlemde havuzdan net 1,37 milyon stablecoin çıktı.\n\nSonraki iki işlemde de çıkış sürdü. Havuzdaki bakiye yaklaşık 4.176'ya geriledi.",
+   "tarih": "2026-12-07T17:22:53.583Z"
+  },
+  {
+   "id": 2534,
+   "metin": "LlamaRisk, Aave (AAVE) V3'te WETH kredilerinin yeniden açılmasını önerdi. Önerilen üst sınır, Pazartesi günkü borç düzeyinde yaklaşık 90.000 WETH'lik yeni krediye yer açacak.\n\nÖneri, para yatıranların çekebileceği fon eklemiyor.",
+   "tarih": "2026-12-07T16:22:11.705Z"
+  },
   {
    "id": 2533,
    "metin": "Tom Lee, AI ve kuantum korkuları nedeniyle yaşanan kripto satış dalgasını 'ateş, hazır, nişan al' tepkisi olarak nitelendirirken, Bitmine 8,623 ETH ekledi.",
@@ -81,26 +101,6 @@
    "id": 2518,
    "metin": "Japonya Merkez Bankası (BOJ), politika faizini gelecek hafta yüzde 1,5'e çıkarmayı planladığını hükümete bildirdi. Kyodo haber ajansı bildirdi.\n\nJaponya, carry trade'in ana ülkesi. Kyodo'nun haberi gerçekleşirse bizim okumamızda ABD'nin göstermelik artırımının önemi azalır, Bitcoin (BTC) ve Ethereum (ETH) için asıl bakılacak yer Tokyo olur.",
    "tarih": "2026-12-06T08:45:48.214Z"
-  },
-  {
-   "id": 2517,
-   "metin": "Reuters'a göre Truth Social'ın ana şirketi Trump Media, Bitcoin (BTC) teminatlı kredisindeki teminat tamamlama çağrısını karşılamak için 25 milyon dolar gönderdi.\n\nBlockchain-com ile yapılan anlaşma, bildirimden sonra kredinin teminata oranını yüzde 74 veya altına indirmek için 12 saat tanıyor.",
-   "tarih": "2026-12-06T07:47:09.814Z"
-  },
-  {
-   "id": 2516,
-   "metin": "Beyaz Saray, yapay zekâ laboratuvarlarının şifreleme risklerine dair güncellemesini paylaştı. OpenAI ve Anthropic, bulguların ABD'nin kuantum sonrası şifreleme standartlarını etkilemediğini söyledi.\n\nİki laboratuvar kendi şifreleme yükseltmelerini 2027'nin ilk yarısına çekti.\n\nStandartların etkilenmemesi, bizim okumamızda Bitcoin (BTC) ve Ethereum (ETH) için de tabloyu değiştirmiyor. Tehdit yaklaşırsa iki ağ yeni imza sistemine geçebilir, tıpkı bankaların geçtiği gibi.",
-   "tarih": "2026-12-05T18:03:45.214Z"
-  },
-  {
-   "id": 2515,
-   "metin": "NEAR kullanıcıları adreslerini ve varlıklarını koruyarak hesaplarını kuantum sonrası (kuantum bilgisayarlara dayanıklı) anahtara geçirebiliyor. Destek temmuzda ana ağda devreye girdi.\n\nYeni anahtar eklemek eski anahtarı devre dışı bırakmıyor.",
-   "tarih": "2026-12-05T16:24:55.916Z"
-  },
-  {
-   "id": 2514,
-   "metin": "İran, ABD'nin savaş hedeflerinin hiçbirine ulaşamadığını söyledi. Bir F-16'nın kendi tarafınca düşürüldüğünü de iddia etti.",
-   "tarih": "2026-12-05T15:43:32.615Z"
   }
  ]
 }
