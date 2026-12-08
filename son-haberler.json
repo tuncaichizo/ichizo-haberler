@@ -1,7 +1,82 @@
 {
- "guncelleme": "2026-12-08T04:56:26.016Z",
+ "guncelleme": "2026-12-08T16:30:30.432Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2552,
+   "metin": "ABD Çalışma Bakanlığı, 401(k) planlarını yöneten sorumlulara kripto, özel sermaye ve özel kredi gibi alternatif varlıkları menüye eklerken yasal güvence veren kuralı kesinleştirdi.\n\nKural, Başkan Donald Trump'ın Ağustos 2025 kararnamesine yanıt. İşverenleri frenleyen şey yasak değil, toplu dava riskiydi.\n\nKural bitcoini adıyla anmıyor, kriptoyu altı ölçüte tabi alternatiflerden biri sayıyor. Uzmanlar girişin tek başına bitcoin (BTC) fonundan çok, küçük pay tutan hedef tarihli fonlar üzerinden olmasını bekliyor.",
+   "tarih": "2026-12-08T15:47:27.693Z"
+  },
+  {
+   "id": 2551,
+   "metin": "ABD, İran'a yönelik yeni yaptırımlar açıkladı.",
+   "tarih": "2026-12-08T14:46:23.493Z"
+  },
+  {
+   "id": 2550,
+   "metin": "UBS, kripto varlıkları ETP hissesine çevirmek için Galaxy'yi devreye aldı. Uygun ABD'li varlıklı müşteriler Bitcoin (BTC) gibi varlıkları Galaxy'ye bağlı bir kuruma ödünç verebilecek, geri ödemeyi spot kripto ETP hissesi olarak alabilecek.",
+   "tarih": "2026-12-08T13:48:58.293Z"
+  },
+  {
+   "id": 2549,
+   "metin": "Goldfish, altın tokeni GGBR'yi Chainlink'in (LINK) CCIP altyapısına bağladı; ilk rota Ethereum (ETH) ile Base arasında. GGBR iki ağ arasında gidip gelirken aynı token olarak kalıyor.\n\nAğ değiştirirken yeni sürüm çıkarıp eskisiyle takas ettirmek gerekmiyor. Ethereum'dan Base'e geçerken token CCIP havuzunda kilitleniyor, Base'de aynı miktar basılıyor.\n\nGoldfish'e göre bağlantı, kuantum sonrası güvenliğe ilk geçen ağlara taşınmayı kolaylaştırıyor. Henüz ne GGBR ne büyük bir blockchain bu güvenliğe sahip.",
+   "tarih": "2026-12-08T13:25:50.394Z"
+  },
+  {
+   "id": 2548,
+   "metin": "BNB Chain, Jenner hardfork'unu (ağın kurallarını değiştiren güncelleme) 8 Aralık'ta 02:30 UTC'de BNB Smart Chain (BSC) ana ağında devreye aldı. Güncelleme ödemelere ayrılmış blok payı, milisaniyelik zaman bilgisi ve yeni bir token standardının altyapısını getiriyor.\n\nÖdeme şeridi her bloğun kapasitesinin varsayılan olarak yüzde 5'ini ödemelere ayırıyor. Yönetişim oyuyla bu pay yüzde 10'a çıkarılacak. Başlangıçta yalnız BNB transferleri bu kapsamda sayılıyor, stablecoin'ler ayrıca yönetişim onayı alınca kapsama girecek.",
+   "tarih": "2026-12-08T12:03:29.993Z"
+  },
+  {
+   "id": 2547,
+   "metin": "Avrupa Birliği, Rusya'ya yönelik 22. yaptırım paketinde kripto borsası KuCoin'le işlem yapılmasının yasaklanmasını önerdi. Reuters'a göre Avrupa Komisyonu KuCoin'i taslak pakete aldı.\n\nAvusturya Finansal Piyasa Otoritesi de 7 Aralık'ta yaptırım uyumu gerekçesiyle KuCoin EU'nun faaliyetlerinin derhal durdurulmasına karar verdi. Paket ayrıca yaklaşık 60 Rus bankasına işlem kısıtı öneriyor.\n\nTaslak AB temsilcileri arasında hâlâ görüşülüyor, nihai metin onaylanmadı. KuCoin, 29 Ekim'de Rusya ve Belarus'taki müşterilerine hizmetlerini zaten durdurmuştu.",
+   "tarih": "2026-12-08T11:48:03.894Z"
+  },
+  {
+   "id": 2546,
+   "metin": "Yuga'nın Ethereum (ETH) cüzdanında 142 milyon ApeCoin (APE) bulunuyor. Bu miktar 2 Aralık'taki köprü kaybını karşılamaya yetiyor, ancak ApeChain hâlâ durmuş durumda.\n\nYuga'nın CEO'su salı günü yeniden başlatmayı hedefliyor. ApeChain'de NFT staking (NFT kilitleyip getiri alma) çekimleri şimdilik engelli.",
+   "tarih": "2026-12-08T11:02:53.392Z"
+  },
+  {
+   "id": 2545,
+   "metin": "Solana'daki (SOL) borç verme piyasalarında 4 Aralık satış dalgası sırasında 20,4 milyon dolarlık likidasyon yaşandı. Aynı üç adres, Kamino'da ödenen borcun yaklaşık yüzde 52'sini, Jupiter Lend'de yaklaşık yüzde 25'ini üstlendi.",
+   "tarih": "2026-12-08T09:43:05.693Z"
+  },
+  {
+   "id": 2544,
+   "metin": "Binance, 9 Aralık 2026'da Costco, Xiaomi Corp ve Zhongji Innolight Co Ltd'e ait bStocks işlem çiftlerini Spot/Convert platformuna ekledi.",
+   "tarih": "2026-12-08T09:10:49.293Z"
+  },
+  {
+   "id": 2543,
+   "metin": "Polygon, Salvador adlı ağ güncellemesinin ana ağdaki hedef tarihini 14 Aralık'a taşıdı.\n\nSalvador, beş engelli adreste bulunan yerel POL'un geri döndürülmesini herkesin başlatabilmesine izin veriyor. Beta sürümü çalıştıran ana ağ düğümleri eski güncelleme bloğunda ağdan ayrılacaktı.",
+   "tarih": "2026-12-08T08:02:13.704Z"
+  },
+  {
+   "id": 2542,
+   "metin": "FASB'nin taslağı, ödünç verilen kripto varlıkların bir bölümünün bilançoda kalmasını öngörüyor.\n\nTaslağa göre uygun krediler için gerçeğe uygun değer, borçluların yükümlülüklerini yerine getirmeme riskini yansıtacak. Taslak, gerçeğe uygun değer muhasebesini bazı sarmalanmış (wrapped) ve makbuz (receipt) tokenlere de yaymayı öneriyor.",
+   "tarih": "2026-12-08T07:27:21.802Z"
+  },
+  {
+   "id": 2541,
+   "metin": "Eski Bitcoin'lerin hareketini ölçen Coin Days Destroyed göstergesi yaklaşık 37,6 milyonla en az 2016'dan beri en yüksek düzeye çıktı. Kuantum korkusunun sürdüğü dönemde uzun vadeli sahipler hareketlendi.\n\n2009'dan beri madencilik ödüllerini tutan Satoshi dönemi bir madenci de BTC taşıyor. Bu hareket satış anlamına gelmeyebilir.\n\nKuantum tartışmasının asıl düğümü Satoshi'nin hiç hareket etmeyen coinleri: sahibi ortada olmadığı için yeni imzaya taşınamazlar. Eski cüzdanlardaki hareketi bu çerçevede okuyoruz.",
+   "tarih": "2026-12-08T06:43:17.192Z"
+  },
+  {
+   "id": 2540,
+   "metin": "DBS, Singapur'daki bireysel yatırımcılara tokenlaştırılmış altın sunmaya başladı. En düşük alım miktarı bir gram; altın DBS'nin kasasında tutuluyor.\n\nBanka, müşterilerin token karşılığında fiziki altın çekebilmesi için henüz çalışmasını sürdürüyor.",
+   "tarih": "2026-12-08T06:26:55.204Z"
+  },
+  {
+   "id": 2539,
+   "metin": "Binance, dört altcoini 22 Aralık'ta spot işlemden çıkaracak. Duyurunun ardından dördü de dakikalar içinde geriledi, satışlar seans ilerledikçe yavaşladı.\n\nKaldıraçlı ya da borçla işlem yapanlar için süre daha kısa. Binance bu pozisyonları 14 Aralık'ta kapatacak.",
+   "tarih": "2026-12-08T05:42:22.103Z"
+  },
+  {
+   "id": 2538,
+   "metin": "RBA politika faizini beklendiği gibi sabit tuttu. Banka, enflasyonun inatçı seyrini koruyacağını öngörüyor.",
+   "tarih": "2026-12-08T05:24:04.304Z"
+  },
   {
    "id": 2537,
    "metin": "DeFi Development, Solana alımını üst üste 13. haftaya taşıdı. Şirket yaklaşık 4.918 SOL ekleyerek elindeki toplam miktarı 2,63 milyon SOL'a çıkardı; DFDV hisseleri ise yılbaşından bu yana yüzde 60 düştü.",
@@ -26,81 +101,6 @@
    "id": 2533,
    "metin": "Tom Lee, AI ve kuantum korkuları nedeniyle yaşanan kripto satış dalgasını 'ateş, hazır, nişan al' tepkisi olarak nitelendirirken, Bitmine 8,623 ETH ekledi.",
    "tarih": "2026-12-07T15:05:20.103Z"
-  },
-  {
-   "id": 2532,
-   "metin": "Michael Saylor'ın Strategy şirketi, yapay zeka endişelerinin gölgesinde 24 milyar dolarlık gerçekleşmemiş bitcoin zararına rağmen 500 BTC daha aldı.",
-   "tarih": "2026-12-07T13:24:55.403Z"
-  },
-  {
-   "id": 2531,
-   "metin": "Ethereum'un (ETH) kurucu ortağı Vitalik Buterin, yapay zekânın şifreleme açısından çoğunlukla umut verici olduğunu söyledi. Bugünkü algoritmaların çok azının tamamen kırılmasını bekliyor; eliptik eğri konusunda ise bir çekince var.\n\nPazartesi günkü blog yazısı, hafta sonu yükselen yapay zekâ kaynaklı şifreleme korkularının ardından geldi.\n\nBizim okumamıza göre yapay zekâ haberleri kriptoyu tek başına bitirmez. Tehdit yaklaşırsa Bitcoin (BTC) ve Ethereum, bankaların geçtiği gibi yeni bir imza sistemine geçebilir.",
-   "tarih": "2026-12-07T12:24:08.905Z"
-  },
-  {
-   "id": 2530,
-   "metin": "Euro Bölgesi ekonomisi üçüncü çeyrekte bir önceki çeyreğe göre yüzde 0,4 büyüdü. Eurostat ön tahmini doğruladı. Büyümeyi hane halkı ve devlet harcamaları destekledi.\n\nİkinci çeyrekteki büyüme yüzde 0,7 olmuştu. Yıllık büyüme yüzde 1,2'den yüzde 1,3'e çıktı ve tahminle uyumlu geldi.",
-   "tarih": "2026-12-07T12:06:51.503Z"
-  },
-  {
-   "id": 2529,
-   "metin": "Abu Dhabi merkezli ticaret platformu Droplinked, Avalanche (AVAX) ağında sınır ötesi ticaret finansmanı altyapısını başlattı. Kredi verenler, tüccarın stokunu ve teminatını zincir kayıtlarından doğrulayabilecek.\n\nHassas belgeler yerel sistemlerde kalıyor. Şirkete göre ağ, finanse edilebilecek 250.000'den fazla tüccarı kapsıyor.\n\nAvalanche'taki gerçek dünya varlığı tokenizasyonu BlackRock, Apollo ve NYSE örneklerindeki gibi kâğıt varlıklara odaklanmıştı. Droplinked ağı günlük ticarete açıyor.",
-   "tarih": "2026-12-07T11:03:51.330Z"
-  },
-  {
-   "id": 2528,
-   "metin": "Japonya'nın SBI'ı, Avrupa'da tokenize takas platformu geliştiren Seturion'un Nasdaq Ventures liderliğindeki finansman turuna katıldı.\n\nSeturion, zincir üstü paraya ve merkez bankası parasına karşı takası destekleyecek, Avrupa çapında blockchain tabanlı bir platform kurmayı hedefliyor.",
-   "tarih": "2026-12-07T10:49:17.128Z"
-  },
-  {
-   "id": 2527,
-   "metin": "Spot Bitcoin (BTC) ETF'lerinden bir haftada 1,8 milyar dolar çıkış oldu; bu, kayıtlardaki ikinci büyük haftalık çıkış.\n\nBundan büyük haftalık çıkış yalnızca Şubat 2025'in son haftasında görüldü: 2,6 milyar dolar net çıkış.\n\nÇıkış büyük olsa da biz bunu tek başına düşüş işareti saymıyoruz. Geçmişte benzer çıkış serilerinden sonra bir anda sert girişler de görüldü.",
-   "tarih": "2026-12-07T06:28:50.700Z"
-  },
-  {
-   "id": 2526,
-   "metin": "Binance 340.525 BTC'yi yeni adreslere taşıyor. Galaxy'ye göre kuantum bilgisayarlara açık Bitcoin arzı 7 milyon coinin altına indi.",
-   "tarih": "2026-12-07T05:06:34.501Z"
-  },
-  {
-   "id": 2525,
-   "metin": "Vitalik Buterin, Ethereum (ETH) doğrulayıcılarının dayandığı şifrelemenin \"artık rahatça güvenli olmadığını\" söyledi.\n\nButerin'e göre \"fısıltı ağları\", çoğu kripto imzasının arkasındaki matematik olan eliptik eğrilerin \"önemli ölçüde zayıflatıldığına\" işaret ediyor.",
-   "tarih": "2026-12-06T20:23:24.968Z"
-  },
-  {
-   "id": 2524,
-   "metin": "TON Core, kuantum bilgisayarlara dayanıklı cüzdan anahtarları için iki haftalık bir süre hedefliyor. İsteğe bağlı sistemde kullanıcılar TON'un çalışan ağına yedek anahtar kaydedebilecek, blokzincir yeni bir şifrelemeye geçmeyecek.",
-   "tarih": "2026-12-06T19:02:31.468Z"
-  },
-  {
-   "id": 2523,
-   "metin": "Stargate'in resmî STG-ZRO takas programı 15 Aralık'ta sona eriyor. STG sahipleri bu tarihe kadar her STG karşılığında 0,08634 ZRO alabiliyor.\n\nKöprünün V1 havuzlarında likidite sağlayanların da 15 Aralık'tan önce bu havuzlardan çıkması gerekiyor.",
-   "tarih": "2026-12-06T17:41:56.870Z"
-  },
-  {
-   "id": 2522,
-   "metin": "Fidelity, Hyperliquid (HYPE) ve NEAR için ABD'de spot fon başvurusu yaptı. Nasdaq'ta işlem görmesi planlanan fonlar HYPE ve NEAR'ı doğrudan tutacak, stake ödülü (coin kilitleyerek alınan getiri) elde etmeyi de hedefliyor.\n\nİki kayıt da henüz yürürlüğe girmedi, fonlar da işlem görmeye başlamadı.",
-   "tarih": "2026-12-06T17:33:22.419Z"
-  },
-  {
-   "id": 2521,
-   "metin": "Binance'in güvenlik yenilemesi için adını verdiği soğuk cüzdan adreslerine 273.500'den fazla BTC aktarıldı. Bitcoin kayıtları, bu adreslere yapılan altı büyük transferle eşleşiyor.\n\nBinance, müşterilerin fonlarını taşımasına gerek olmadığını söyledi.",
-   "tarih": "2026-12-06T16:24:22.583Z"
-  },
-  {
-   "id": 2520,
-   "metin": "Espresso Systems, Bitcoin'in (BTC) kurallarını değiştirmeden kuantuma dayanıklı bitcoin işlemlerini ana ağda denedi. Korumalı işlemlerden birinin bulmacası sıradan bir Apple dizüstü bilgisayarda 17 saniyede çözüldü.\n\nYöntem deneysel ve denetlenmemiş. Yazılımcı Albert Renshaw, yöntemin kuantum saldırgana karşı işlemeyeceğini savundu.\n\nBizim okumamıza göre şu an bu şifreyi kıracak bir kuantum bilgisayar yok; tehdit yaklaşırsa Bitcoin yeni imza sistemine geçer. Deney, bu geçişin ağ kuralı değişmeden de denenebildiğini gösteriyor.",
-   "tarih": "2026-12-06T15:44:04.368Z"
-  },
-  {
-   "id": 2519,
-   "metin": "Bittensor'da kuantum bilgisayarlara dayanıklı cüzdanlar, ağ yükseltmesinden önce kullanıma açıldı. TAO sahipleri yerel işlemleri için üç imza yönteminden birini isteğe bağlı seçebiliyor.\n\nOpenTensor'ın 5 Aralık'taki paylaşımı, ağ genelindeki geçiş için tarih vermedi.",
-   "tarih": "2026-12-06T10:23:35.130Z"
-  },
-  {
-   "id": 2518,
-   "metin": "Japonya Merkez Bankası (BOJ), politika faizini gelecek hafta yüzde 1,5'e çıkarmayı planladığını hükümete bildirdi. Kyodo haber ajansı bildirdi.\n\nJaponya, carry trade'in ana ülkesi. Kyodo'nun haberi gerçekleşirse bizim okumamızda ABD'nin göstermelik artırımının önemi azalır, Bitcoin (BTC) ve Ethereum (ETH) için asıl bakılacak yer Tokyo olur.",
-   "tarih": "2026-12-06T08:45:48.214Z"
   }
  ]
 }
