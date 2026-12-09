@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-08T16:30:30.432Z",
+ "guncelleme": "2026-12-09T02:03:22.377Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2554,
+   "metin": "⚠️ Unlock DAO'nun ele geçirilmesi sekiz cüzdandan USD Coin (USDC) boşaltılmasına yol açtı.\n\nSandworm Labs, 7 Aralık itibarıyla 83 cüzdanın Base ağındaki Unlock üyelik sözleşmelerine hâlâ açık USDC onayı verdiğini tespit etti. Kullanıcıları bu onayları iptal etmeye çağırdı.",
+   "tarih": "2026-12-08T20:28:00.895Z"
+  },
+  {
+   "id": 2553,
+   "metin": "Avalanche'ı (AVAX) geliştiren Ava Labs, Ethereum (ETH) Sanal Makinesi'nde (EVM) kuantum sonrası imza doğrulaması için deneme amaçlı bir prototip yayımladı. Kod GitHub'da açık.\n\nPrototip, NIST'in standardı ML-DSA'yı kullanıyor. Normal EVM işlemleri değişmeyecek.\n\nP-Chain ve X-Chain'de kuantum sonrası imza başta isteğe bağlı olacak. Avalanche'a göre aşamalı geçiş, kullanıcıların bu güvenliği gerekmeden önce her işleme maliyet bindirmeden benimsemesine izin veriyor.",
+   "tarih": "2026-12-08T17:23:25.092Z"
+  },
   {
    "id": 2552,
    "metin": "ABD Çalışma Bakanlığı, 401(k) planlarını yöneten sorumlulara kripto, özel sermaye ve özel kredi gibi alternatif varlıkları menüye eklerken yasal güvence veren kuralı kesinleştirdi.\n\nKural, Başkan Donald Trump'ın Ağustos 2025 kararnamesine yanıt. İşverenleri frenleyen şey yasak değil, toplu dava riskiydi.\n\nKural bitcoini adıyla anmıyor, kriptoyu altı ölçüte tabi alternatiflerden biri sayıyor. Uzmanlar girişin tek başına bitcoin (BTC) fonundan çok, küçük pay tutan hedef tarihli fonlar üzerinden olmasını bekliyor.",
@@ -91,16 +101,6 @@
    "id": 2535,
    "metin": "⚠️ PancakeSwap üzerindeki bir havuz, MSTFinance'e yönelik bildirilen istismarın ardından neredeyse boşaldı. Zincir üstü kayıtlara göre Blockaid'in işaretlediği işlemde havuzdan net 1,37 milyon stablecoin çıktı.\n\nSonraki iki işlemde de çıkış sürdü. Havuzdaki bakiye yaklaşık 4.176'ya geriledi.",
    "tarih": "2026-12-07T17:22:53.583Z"
-  },
-  {
-   "id": 2534,
-   "metin": "LlamaRisk, Aave (AAVE) V3'te WETH kredilerinin yeniden açılmasını önerdi. Önerilen üst sınır, Pazartesi günkü borç düzeyinde yaklaşık 90.000 WETH'lik yeni krediye yer açacak.\n\nÖneri, para yatıranların çekebileceği fon eklemiyor.",
-   "tarih": "2026-12-07T16:22:11.705Z"
-  },
-  {
-   "id": 2533,
-   "metin": "Tom Lee, AI ve kuantum korkuları nedeniyle yaşanan kripto satış dalgasını 'ateş, hazır, nişan al' tepkisi olarak nitelendirirken, Bitmine 8,623 ETH ekledi.",
-   "tarih": "2026-12-07T15:05:20.103Z"
   }
  ]
 }
