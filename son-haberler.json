@@ -1,7 +1,67 @@
 {
- "guncelleme": "2026-12-09T14:40:06.956Z",
+ "guncelleme": "2026-12-10T05:37:35.304Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2578,
+   "metin": "ABD Senatörü Cynthia Lummis, Bitcoin (BTC) ağı ikiye bölünürse tek varlıklı spot ETP ihraççılarının çatallanmayla doğan varlıkları 180 gün elinde tutmasını şart koşan HOLD Yasası tasarısını 9 Aralık'ta sundu.\n\nBu varlıkları satmak ya da terk etmek için SEC onayı gerekecek. Yeni coin, ana zincirin piyasa değerinin yüzde 10'unu 30 işlem günü üst üste korursa çatallanma önemli sayılacak.\n\nLummis'in ofisine göre en büyük spot Bitcoin ETP'sinin mevcut belgeleri sponsora zinciri seçme ve rakip zincirdeki varlıkları bırakma izni veriyor.",
+   "tarih": "2026-12-10T04:45:45.595Z"
+  },
+  {
+   "id": 2577,
+   "metin": "Fed faizi artırırken Asya borsaları rahatlama yükselişi yaşadı. Nvidia de aynı süreçte 10-Q raporunu sundu.",
+   "tarih": "2026-12-10T01:44:28.493Z"
+  },
+  {
+   "id": 2576,
+   "metin": "Fed Başkanı Warsh, ABD ekonomisini şekillendiren etkenler arasında \"süper zekâyı\" gösterdi. Büyümeye ilişkin değerlendirmesinde gelişmiş yapay zekâya değindi.\n\nFed, enflasyonun yüksek seyrettiğini belirterek politika faizini çeyrek puan artırmıştı.",
+   "tarih": "2026-12-09T20:28:16.194Z"
+  },
+  {
+   "id": 2575,
+   "metin": "Solana (SOL) ağında token hesabı açmak için yatırılan iade edilebilir depozito, Anza'nın bildirdiği orana göre eskisinin neredeyse yarısına indi. Anza, üçüncü kira indiriminin ana ağda yayına girdiğini söyledi.\n\nİki indirim daha planlanıyor.",
+   "tarih": "2026-12-09T20:03:51.493Z"
+  },
+  {
+   "id": 2574,
+   "metin": "Coinbase, Ripple (XRP), a16z, Galaxy ve Chainalysis dahil 83 kripto şirketi, ürünlerini kuantum bilgisayarlara ve yapay zekâ destekli saldırılara karşı korumak için yol haritası yayımlamayı taahhüt etti.\n\nBlockchain Association'ın çarşamba günkü mektubu, NSA'nın 2 Aralık'taki kuantum sonrası şifreleme çağrısının ardından geldi.\n\nNSA, CISA ve Ulusal Siber Direktörlük Ofisi bulguları acil ve yaygın tehdit saymıyor. Bizim okumamıza göre tehdit yaklaşırsa Bitcoin (BTC) ve Ethereum (ETH) yeni imza sistemine geçer.",
+   "tarih": "2026-12-09T19:50:35.093Z"
+  },
+  {
+   "id": 2573,
+   "metin": "Fed bu yıl ikinci kez faizi artırdı ve 2027'de iki artırım daha yapabileceğine işaret etti.\n\nSinyal artırım hattını açık tutuyor. Bizim okumamıza göre Fed bu yükü uzun süre taşıyamaz, sonunda indirim döngüsüne döner.",
+   "tarih": "2026-12-09T19:27:31.193Z"
+  },
+  {
+   "id": 2572,
+   "metin": "Federal Open Market Committee (FOMC), politika faizini çeyrek puan artırarak yüzde 4 ile 4,25 aralığına çıkardı. Karar 12-0 oyla alındı.\n\nBildiride ekonomik faaliyetin güçlü hızla genişlediği, enflasyonun ise yüksek seyrettiği yazıyor. FOMC fiyat istikrarını sağlayacağını da ekledi.\n\nOybirliği ve sert dil, bizim okumamızda Fed'in karizması çizilmesin diye atılmış göstermelik bir artırımın işareti. Fed bu yükü taşıyamaz; sonrasında indirim döngüsü gelir.",
+   "tarih": "2026-12-09T19:05:11.495Z"
+  },
+  {
+   "id": 2571,
+   "metin": "Federal Reserve (Fed) bugün yılın son faiz kararını açıklayacak. Reuters anketindeki 93 ekonomistin tamamı 25 baz puanlık artırım bekliyor; gösterge faizin yüzde 4,00-4,25'e çıkması öngörülüyor.\n\nReuters'a göre piyasa 2027'de iki çeyrek puanlık artırım daha bekliyor.\n\nArtırımın kendisi büyük ölçüde fiyatlanmış durumda. Bizim okumamıza göre asıl ayrım Warsh'ın yeni artırım sinyali verip vermeyeceğinde; faiz yükü uzun süre taşınamayacağı için bu sıkılaştırmanın ardından indirim döngüsüne dönüleceğini düşünüyoruz.",
+   "tarih": "2026-12-09T18:47:21.992Z"
+  },
+  {
+   "id": 2570,
+   "metin": "Starknet (STRK), kuantum bilgisayarlara dayanıklı Layer 1 (temel katman) ağının kodunu açık kaynak olarak yayımladı. Ağı 2027'nin başında başlatmayı planlıyor.\n\nKuantuma dayanıklı temel katman, kamuya açık testlerden önce bir geliştirme ağında çalışıyor.",
+   "tarih": "2026-12-09T17:43:32.893Z"
+  },
+  {
+   "id": 2569,
+   "metin": "THORChain (RUNE), Rujira yamasını içeren güncellemeyi cuma gününe hedefliyor. Rujira'daki duraklatmayı kaldırmak ise hâlâ node işletmecilerinin yapması gereken bir adım.\n\nRujira, likidasyonlar (teminatı yetmeyen borçların zorla kapatılması) yeniden başlamadan önce işletmecilerden 24 saatlik ek süre istemeyi planlıyor. Amaç, borç alanlara teminat ekleme fırsatı vermek.",
+   "tarih": "2026-12-09T16:22:29.595Z"
+  },
+  {
+   "id": 2568,
+   "metin": "Trump yönetimi, 401(k) emeklilik planlarının özel varlıklara açılmasının yolunu açtı. Emeklilik portföyleri özel sermaye ve kriptoya yatırım imkânı kazanabilir. ABD emeklilik sektöründe yaklaşık 15 trilyon dolar var.\n\nGlassnode verisine göre 2021'den bu yana yaşanan altı büyük çöküşün hepsinde vadeli işlem açık pozisyonu dört gün içinde düşmüştü. Bu kez yaklaşık yüzde 10 yüksek. Emeklilik parası gelse bile kaldıraç ve beklenen faiz artırımları etkisini sınırlayabilir.",
+   "tarih": "2026-12-09T16:10:34.693Z"
+  },
+  {
+   "id": 2567,
+   "metin": "Ethereum Foundation ile Bitmine, merkeziyetsizlik araştırması yapan Decentralization Research Center'ın (DRC) 2027 çalışmalarını destekleyecek. DRC 3 Aralık'ta duyurdu; Ethereum ekosisteminden 20'den fazla kurum da destek verdi.\n\nAvrupa Menkul Kıymetler ve Piyasalar Otoritesi 30 Eylül'de MiCA düzenlemesi için merkeziyetsizlik ölçütlerinin netleşmesini istedi. ABD'de de aynı tartışma sürüyor.\n\nBitmine, toplam Ether (ETH) arzının yüzde 5'ini elinde tutma hedefine yaklaşırken bu desteği veriyor.",
+   "tarih": "2026-12-09T15:09:45.694Z"
+  },
   {
    "id": 2566,
    "metin": "Abu Dhabi Menkul Kıymetler Borsası (ADX), Grayscale'in Bitcoin (BTC) ve Ethereum (ETH) fonlarını 9 Aralık'ta işleme açtı. Borsanın ilk kripto fonları olan ürünlerin yıllık ücreti yüzde 1,50 ve yüzde 2,50.\n\nFonlar NYSE Arca'da da işlem görmeye devam ediyor. Grayscale, yüzde 0,15 ücretli Mini fonlarını ABD'de bıraktı.\n\nYerel alıcılar aynı ABD kayıtlı hisselere ulaşıyor, ama ücret Mini fonların en az 10 katı. İşlem para birimi ve yerel komisyon açıklanmadı.",
@@ -41,66 +101,6 @@
    "id": 2559,
    "metin": "GameStop elindeki Bitcoin'in tamamından çıktı. Şirket, 31 Ekim'de biten çeyrekte yaklaşık 3.858 BTC'yi 328,7 milyon dolara sattı; yaklaşık 864 BTC'yi de sattığı opsiyon sözleşmelerini kapatmak için teslim etti.\n\nŞirket Mayıs 2025'te 500 milyon dolara 4.710 BTC almıştı.\n\nÖteki şirketler de Bitcoin birikimini gözden geçiriyor: Smarter Web Company 805 BTC sattı, Japonya'daki Metaplanet Bitcoin'inin yaklaşık yüzde 15'ini satabileceğini söyledi. Strategy ise 500 BTC aldı.",
    "tarih": "2026-12-09T10:04:27.393Z"
-  },
-  {
-   "id": 2558,
-   "metin": "ABD'deki spot Bitcoin (BTC) ETF'leri, altı haftada 7,8 milyar dolarlık çıkışın ardından iki işlem gününde 632 milyon dolar net giriş çekti.\n\nSoSoValue verisine göre salı 418 milyon, pazartesi 214 milyon dolar girdi. BlackRock'ın IBIT fonu salı 136 milyon dolar çekti, pazartesi ise 120 milyon dolar çıkış yaşamıştı.\n\nÇıkış serisini tek başına düşüş işareti saymıyorduk; geçmişte benzer serilerden sonra sert girişler de görüldü. Girişi de yön değil, akış verisi olarak okuyoruz.",
-   "tarih": "2026-12-09T08:48:00.595Z"
-  },
-  {
-   "id": 2557,
-   "metin": "Araştırma şirketi Kairos, madencilik ödüllerinden oluşan 19.300 BTC'lik transferde borsaya giden bir hareket bulamadı. Eski madencilik ödülleri yeni adreslere ulaştıktan sonra bir daha hareket etmedi.\n\nThe Defiant bu transferlerden ikisini kontrol etti.",
-   "tarih": "2026-12-09T07:43:50.193Z"
-  },
-  {
-   "id": 2556,
-   "metin": "Japonya Merkez Bankası'ndan (BOJ) Ueda, yüzde 2 enflasyon hedefine ulaşmak için faizi artırmayı sürdüreceğine söz verdi.\n\nJaponya, carry trade'in ana ülkesi. Bizim okumamıza göre BOJ artırımları sürdürürse ABD'nin göstermelik artırımının önemi kalmıyor.",
-   "tarih": "2026-12-09T07:03:26.295Z"
-  },
-  {
-   "id": 2555,
-   "metin": "CNBC'nin haberine göre ABD Başkanı Donald Trump'ın bir yardımcısı, Fed yönetim kurulu üyelerine e-posta göndererek faiz indirimi istedi.\n\nSiyasi talebin yanında, bizim okumamıza göre ABD'nin faiz yükü faizi uzun süre yüksek tutmayı zorlaştırıyor. İndirimi sonunda getirecek olan da bu yük olur.",
-   "tarih": "2026-12-09T03:42:42.493Z"
-  },
-  {
-   "id": 2554,
-   "metin": "⚠️ Unlock DAO'nun ele geçirilmesi sekiz cüzdandan USD Coin (USDC) boşaltılmasına yol açtı.\n\nSandworm Labs, 7 Aralık itibarıyla 83 cüzdanın Base ağındaki Unlock üyelik sözleşmelerine hâlâ açık USDC onayı verdiğini tespit etti. Kullanıcıları bu onayları iptal etmeye çağırdı.",
-   "tarih": "2026-12-08T20:28:00.895Z"
-  },
-  {
-   "id": 2553,
-   "metin": "Avalanche'ı (AVAX) geliştiren Ava Labs, Ethereum (ETH) Sanal Makinesi'nde (EVM) kuantum sonrası imza doğrulaması için deneme amaçlı bir prototip yayımladı. Kod GitHub'da açık.\n\nPrototip, NIST'in standardı ML-DSA'yı kullanıyor. Normal EVM işlemleri değişmeyecek.\n\nP-Chain ve X-Chain'de kuantum sonrası imza başta isteğe bağlı olacak. Avalanche'a göre aşamalı geçiş, kullanıcıların bu güvenliği gerekmeden önce her işleme maliyet bindirmeden benimsemesine izin veriyor.",
-   "tarih": "2026-12-08T17:23:25.092Z"
-  },
-  {
-   "id": 2552,
-   "metin": "ABD Çalışma Bakanlığı, 401(k) planlarını yöneten sorumlulara kripto, özel sermaye ve özel kredi gibi alternatif varlıkları menüye eklerken yasal güvence veren kuralı kesinleştirdi.\n\nKural, Başkan Donald Trump'ın Ağustos 2025 kararnamesine yanıt. İşverenleri frenleyen şey yasak değil, toplu dava riskiydi.\n\nKural bitcoini adıyla anmıyor, kriptoyu altı ölçüte tabi alternatiflerden biri sayıyor. Uzmanlar girişin tek başına bitcoin (BTC) fonundan çok, küçük pay tutan hedef tarihli fonlar üzerinden olmasını bekliyor.",
-   "tarih": "2026-12-08T15:47:27.693Z"
-  },
-  {
-   "id": 2551,
-   "metin": "ABD, İran'a yönelik yeni yaptırımlar açıkladı.",
-   "tarih": "2026-12-08T14:46:23.493Z"
-  },
-  {
-   "id": 2550,
-   "metin": "UBS, kripto varlıkları ETP hissesine çevirmek için Galaxy'yi devreye aldı. Uygun ABD'li varlıklı müşteriler Bitcoin (BTC) gibi varlıkları Galaxy'ye bağlı bir kuruma ödünç verebilecek, geri ödemeyi spot kripto ETP hissesi olarak alabilecek.",
-   "tarih": "2026-12-08T13:48:58.293Z"
-  },
-  {
-   "id": 2549,
-   "metin": "Goldfish, altın tokeni GGBR'yi Chainlink'in (LINK) CCIP altyapısına bağladı; ilk rota Ethereum (ETH) ile Base arasında. GGBR iki ağ arasında gidip gelirken aynı token olarak kalıyor.\n\nAğ değiştirirken yeni sürüm çıkarıp eskisiyle takas ettirmek gerekmiyor. Ethereum'dan Base'e geçerken token CCIP havuzunda kilitleniyor, Base'de aynı miktar basılıyor.\n\nGoldfish'e göre bağlantı, kuantum sonrası güvenliğe ilk geçen ağlara taşınmayı kolaylaştırıyor. Henüz ne GGBR ne büyük bir blockchain bu güvenliğe sahip.",
-   "tarih": "2026-12-08T13:25:50.394Z"
-  },
-  {
-   "id": 2548,
-   "metin": "BNB Chain, Jenner hardfork'unu (ağın kurallarını değiştiren güncelleme) 8 Aralık'ta 02:30 UTC'de BNB Smart Chain (BSC) ana ağında devreye aldı. Güncelleme ödemelere ayrılmış blok payı, milisaniyelik zaman bilgisi ve yeni bir token standardının altyapısını getiriyor.\n\nÖdeme şeridi her bloğun kapasitesinin varsayılan olarak yüzde 5'ini ödemelere ayırıyor. Yönetişim oyuyla bu pay yüzde 10'a çıkarılacak. Başlangıçta yalnız BNB transferleri bu kapsamda sayılıyor, stablecoin'ler ayrıca yönetişim onayı alınca kapsama girecek.",
-   "tarih": "2026-12-08T12:03:29.993Z"
-  },
-  {
-   "id": 2547,
-   "metin": "Avrupa Birliği, Rusya'ya yönelik 22. yaptırım paketinde kripto borsası KuCoin'le işlem yapılmasının yasaklanmasını önerdi. Reuters'a göre Avrupa Komisyonu KuCoin'i taslak pakete aldı.\n\nAvusturya Finansal Piyasa Otoritesi de 7 Aralık'ta yaptırım uyumu gerekçesiyle KuCoin EU'nun faaliyetlerinin derhal durdurulmasına karar verdi. Paket ayrıca yaklaşık 60 Rus bankasına işlem kısıtı öneriyor.\n\nTaslak AB temsilcileri arasında hâlâ görüşülüyor, nihai metin onaylanmadı. KuCoin, 29 Ekim'de Rusya ve Belarus'taki müşterilerine hizmetlerini zaten durdurmuştu.",
-   "tarih": "2026-12-08T11:48:03.894Z"
   }
  ]
 }
