@@ -1,7 +1,92 @@
 {
- "guncelleme": "2026-12-10T05:37:35.304Z",
+ "guncelleme": "2026-12-10T22:23:28.996Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2595,
+   "metin": "Upbit, eski soğuk cüzdanlardan yeni Segwit adreslerine yaklaşık 186.939 Bitcoin (BTC) taşıdı; tutarı 9,07 milyar dolar. Borsa, işlemlerin kendi cüzdanları arasında olduğunu, müşteri bakiyelerinin etkilenmediğini açıkladı.\n\nBinance'in yaklaşık 340.526 BTC'lik taşımasının ardından iki borsa bu hafta dolaşımdaki arzın yüzde 2,6'sından fazlasını taşıdı.\n\nUpbit adımı, şifreleme teknolojisindeki olası değişimlere karşı önleyici güvenlik önlemi diye niteledi; Bitcoin şifrelemesinin kırıldığına dair bir bulgu yok.",
+   "tarih": "2026-12-10T18:29:30.328Z"
+  },
+  {
+   "id": 2594,
+   "metin": "ABD'de yıllık enflasyon kasımda yüzde 3,7 olarak gerçekleşti ve ekonomistlerin beklentisiyle aynı çıktı. Aylık TÜFE yüzde 0,1 düştü; ekimde yüzde 0,4 artmıştı.\n\nVeri, Fed'in faizi 25 baz puan artırıp yüzde 4-4,25 aralığına çıkarmasından bir gün sonra geldi. Benzin aylıkta yüzde 8,6 geriledi.",
+   "tarih": "2026-12-10T17:47:46.174Z"
+  },
+  {
+   "id": 2593,
+   "metin": "Binance, Optimism'den 44,23 milyon Optimism (OP) tokenını iade etmesini istedi. Tokenlar hâlâ Optimism'in bir bekletme adresinde duruyor.\n\nBorsanın geri alma önerisi oylamaya gitmeden önce önde gelen dört delegenin onay vermesi gerekiyor.",
+   "tarih": "2026-12-10T17:06:11.377Z"
+  },
+  {
+   "id": 2592,
+   "metin": "Robinhood, kendi zincirinde çıkarılan Pons (PONS) launchpad tokenını listeledi. Uygun müşteriler PONS'u ayrı bir kripto cüzdanı kullanmadan Robinhood uygulamasında alıp satabiliyor.",
+   "tarih": "2026-12-10T15:43:18.477Z"
+  },
+  {
+   "id": 2591,
+   "metin": "Société Générale'in birimi SG Forge, kurumsal müşterilerine Bitcoin (BTC), Ether (ETH), SOL ve iki CoinVertible stablecoin'de işlem yapma imkânı getirdi. İşlemler bankanın SG Markets platformu üzerinden yapılıyor.",
+   "tarih": "2026-12-10T15:27:13.776Z"
+  },
+  {
+   "id": 2590,
+   "metin": "NEAR Protocol (NEAR) kuantum güvenliği yol haritasını hızlandırdı; işlemleri onaylayan doğrulayıcılar için hibrit sistemi Şubat 2027 başında ana ağa almayı hedefliyor.\n\nHesap sahipleri Temmuz 2026'dan beri imza anahtarını kuantuma dayanıklı ML-DSA ile değiştirebiliyor; varlıkları taşımak gerekmiyor. Hibrit imzanın Mart 2027'de zorunlu olması bekleniyor.\n\nNEAR'da koruma seçeneği şimdiden açık; Bitcoin (BTC) geliştiricileri ise kuantuma dayanıklı imza tekliflerini Ocak 2027'ye kadar hazırlamayı planlıyor.",
+   "tarih": "2026-12-10T15:08:36.276Z"
+  },
+  {
+   "id": 2589,
+   "metin": "ABD'de tüketici fiyatları kasım ayında bir önceki aya göre geriledi, ancak enflasyon hâlâ çok yüksek.",
+   "tarih": "2026-12-10T14:44:58.676Z"
+  },
+  {
+   "id": 2588,
+   "metin": "Fed faizi 25 baz puan artırıp yüzde 4,00-4,25'e çıkardı. FOMC 12-0 oyla karar verdi; bu, 2026'nın ikinci artırımı ve yılın son kararı.\n\nTahmin tablosunda ortanca yetkili 2027 sonu için yüzde 4,6 görüyor; eylülde yüzde 4,1'di. Bazıları gelecek yıl üç artırım öngörüyor, indirimler 2028'de.\n\nFed Başkanı Kevin Warsh finansal koşulları sıkı saymıyor. Yine de faiz yükselirken iş sahibi yeni iş kurmak ya da işçi almak yerine parasını faize koyar; bu işsizliği büyütür, Fed'in geri adımını da o zorlar.",
+   "tarih": "2026-12-10T14:27:13.477Z"
+  },
+  {
+   "id": 2587,
+   "metin": "Dolar, ABD enflasyon verisinin ardından 21 ayın en yüksek seviyelerine yaklaştı.\n\nBu bağ her gün işlemese de yön olarak geçerli, baskının ne kadar süreceğini ise ABD'nin faiz yükü belirler.",
+   "tarih": "2026-12-10T14:16:08.476Z"
+  },
+  {
+   "id": 2586,
+   "metin": "Aracı kurumlar, Fed'in şahin (sıkılaştırmacı) duruşu üzerine faiz artırımı tahminlerini yukarı yönlü revize etti.",
+   "tarih": "2026-12-10T12:45:43.377Z"
+  },
+  {
+   "id": 2585,
+   "metin": "CryptoSlate'e göre Japonya'daki SBI, ortada durduğu hâlde pek fark edilmeyen bir XRP dağıtım ağı kuruyor. SBI Global Asset Management'ın hissedar başına verdiği XRP ödülleri 12 ile 70 XRP arasında değişti.\n\nBu iki uç değer, dağıtımın toplam büyüklüğünü tahmin etmeye olanak veriyor.",
+   "tarih": "2026-12-10T12:08:33.077Z"
+  },
+  {
+   "id": 2584,
+   "metin": "Federal Deposit Insurance Corporation (FDIC), GENIUS Yasası kapsamındaki nihai stablecoin kurallarını bugün gözden geçirecek. Toplantı, bankaların iştirakleriyle ödeme stablecoin'i çıkarma onayı şartlarını kapsıyor.\n\nAralık 2025 önerisinde FDIC'nin eksiksiz sayılan başvuruya 120 gün içinde karar vermesi, süreyi kaçırırsa başvurunun otomatik onay alması yer alıyordu.\n\nÖnerilen rezerv varlıkları arasında kısa vadeli ABD hazine tahvilleri de var. Banka iştiraklerinin çıkaracağı stablecoin, ABD borcuna da talep yaratabilir.",
+   "tarih": "2026-12-10T11:50:37.815Z"
+  },
+  {
+   "id": 2583,
+   "metin": "Merkez Bankası (TCMB) politika faizi olan bir hafta vadeli repo ihale faizini yüzde 36'da sabit tuttu. Gecelik borç verme faizi yüzde 39'da, gecelik borçlanma faizi yüzde 34,5'te kaldı.\n\nPara Politikası Kurulu, son enflasyon verilerinin ana eğilimdeki gerilemeyi teyit ettiğini, jeopolitik gerilimlerin ise yukarı yönlü riskleri canlı tuttuğunu belirtti.\n\nKurul, enflasyon görünümünde belirgin ve kalıcı bir bozulma olursa para politikası duruşunu sıkılaştıracağını bildirdi. Toplantı özeti beş iş günü içinde yayımlanacak.",
+   "tarih": "2026-12-10T11:43:30.116Z"
+  },
+  {
+   "id": 2582,
+   "metin": "Polkadot Community Foundation, gizlilik odaklı Polkadot (DOT) uygulamasını 9 Aralık 2026'da Android için yayımladı. Uygulama şifreli mesajlaşma ve kullanıcılar arasında aracısız, doğrudan ödeme sunuyor.\n\nVakıf, uygulamanın WhatsApp ve Telegram'a rakip olduğunu söylüyor; kimin kiminle ne zaman yazıştığına dair veri toplamadığını ve her mesajı uçtan uca şifrelediğini anlatıyor. iOS sürümü Apple'ın App Store incelemesinde.",
+   "tarih": "2026-12-10T10:24:41.340Z"
+  },
+  {
+   "id": 2581,
+   "metin": "1inch, yeni yönlendirme motoru Pathfinder v3'ün eski motoru swap işlemlerinin yüzde 81'inde geçtiğini söyledi.\n\nToplayıcı platform, yeni motoru eskisiyle karşılaştırarak 500 milyondan fazla canlı swap talebinde test etti. Ardından yenilenen swap ekranıyla birlikte kullanıma sundu.",
+   "tarih": "2026-12-10T09:01:50.417Z"
+  },
+  {
+   "id": 2580,
+   "metin": "Ethereum kurucu ortağı Vitalik Buterin, Ethereum'un (ETH) blok ve hesap kayıtlarında kullandığı hash'in (verinin dijital parmak izi) 2027-2028'de son kez büyütülüp yaklaşık yüz yıl dondurulmasını istiyor.\n\nButerin, hash çıktısını muhtemelen 32 bayttan 48 bayta çıkarmayı öneriyor. Yazı kesin bir şartname değil, bir hedef koyuyor.\n\nDeğişiklik kalıcı olacağı için bugün kilitlenen bir hatayı sonradan düzeltmek zor olur. İstemci ekiplerinin de esnekliği bırakmayı kabul etmesi gerekir.",
+   "tarih": "2026-12-10T07:47:17.016Z"
+  },
+  {
+   "id": 2579,
+   "metin": "⚠️ Cardano'daki (ADA) Intersect, üye portalının ihlal edildiğini açıkladı. Intersect'e göre saldırgan, bazı üyelerin kimlik belgelerini de içeren kayıtları kopyaladı ve bir takvim davetiyesi üzerinden oltalama (phishing) mesajları gönderdi.",
+   "tarih": "2026-12-10T06:42:39.893Z"
+  },
   {
    "id": 2578,
    "metin": "ABD Senatörü Cynthia Lummis, Bitcoin (BTC) ağı ikiye bölünürse tek varlıklı spot ETP ihraççılarının çatallanmayla doğan varlıkları 180 gün elinde tutmasını şart koşan HOLD Yasası tasarısını 9 Aralık'ta sundu.\n\nBu varlıkları satmak ya da terk etmek için SEC onayı gerekecek. Yeni coin, ana zincirin piyasa değerinin yüzde 10'unu 30 işlem günü üst üste korursa çatallanma önemli sayılacak.\n\nLummis'in ofisine göre en büyük spot Bitcoin ETP'sinin mevcut belgeleri sponsora zinciri seçme ve rakip zincirdeki varlıkları bırakma izni veriyor.",
@@ -16,91 +101,6 @@
    "id": 2576,
    "metin": "Fed Başkanı Warsh, ABD ekonomisini şekillendiren etkenler arasında \"süper zekâyı\" gösterdi. Büyümeye ilişkin değerlendirmesinde gelişmiş yapay zekâya değindi.\n\nFed, enflasyonun yüksek seyrettiğini belirterek politika faizini çeyrek puan artırmıştı.",
    "tarih": "2026-12-09T20:28:16.194Z"
-  },
-  {
-   "id": 2575,
-   "metin": "Solana (SOL) ağında token hesabı açmak için yatırılan iade edilebilir depozito, Anza'nın bildirdiği orana göre eskisinin neredeyse yarısına indi. Anza, üçüncü kira indiriminin ana ağda yayına girdiğini söyledi.\n\nİki indirim daha planlanıyor.",
-   "tarih": "2026-12-09T20:03:51.493Z"
-  },
-  {
-   "id": 2574,
-   "metin": "Coinbase, Ripple (XRP), a16z, Galaxy ve Chainalysis dahil 83 kripto şirketi, ürünlerini kuantum bilgisayarlara ve yapay zekâ destekli saldırılara karşı korumak için yol haritası yayımlamayı taahhüt etti.\n\nBlockchain Association'ın çarşamba günkü mektubu, NSA'nın 2 Aralık'taki kuantum sonrası şifreleme çağrısının ardından geldi.\n\nNSA, CISA ve Ulusal Siber Direktörlük Ofisi bulguları acil ve yaygın tehdit saymıyor. Bizim okumamıza göre tehdit yaklaşırsa Bitcoin (BTC) ve Ethereum (ETH) yeni imza sistemine geçer.",
-   "tarih": "2026-12-09T19:50:35.093Z"
-  },
-  {
-   "id": 2573,
-   "metin": "Fed bu yıl ikinci kez faizi artırdı ve 2027'de iki artırım daha yapabileceğine işaret etti.\n\nSinyal artırım hattını açık tutuyor. Bizim okumamıza göre Fed bu yükü uzun süre taşıyamaz, sonunda indirim döngüsüne döner.",
-   "tarih": "2026-12-09T19:27:31.193Z"
-  },
-  {
-   "id": 2572,
-   "metin": "Federal Open Market Committee (FOMC), politika faizini çeyrek puan artırarak yüzde 4 ile 4,25 aralığına çıkardı. Karar 12-0 oyla alındı.\n\nBildiride ekonomik faaliyetin güçlü hızla genişlediği, enflasyonun ise yüksek seyrettiği yazıyor. FOMC fiyat istikrarını sağlayacağını da ekledi.\n\nOybirliği ve sert dil, bizim okumamızda Fed'in karizması çizilmesin diye atılmış göstermelik bir artırımın işareti. Fed bu yükü taşıyamaz; sonrasında indirim döngüsü gelir.",
-   "tarih": "2026-12-09T19:05:11.495Z"
-  },
-  {
-   "id": 2571,
-   "metin": "Federal Reserve (Fed) bugün yılın son faiz kararını açıklayacak. Reuters anketindeki 93 ekonomistin tamamı 25 baz puanlık artırım bekliyor; gösterge faizin yüzde 4,00-4,25'e çıkması öngörülüyor.\n\nReuters'a göre piyasa 2027'de iki çeyrek puanlık artırım daha bekliyor.\n\nArtırımın kendisi büyük ölçüde fiyatlanmış durumda. Bizim okumamıza göre asıl ayrım Warsh'ın yeni artırım sinyali verip vermeyeceğinde; faiz yükü uzun süre taşınamayacağı için bu sıkılaştırmanın ardından indirim döngüsüne dönüleceğini düşünüyoruz.",
-   "tarih": "2026-12-09T18:47:21.992Z"
-  },
-  {
-   "id": 2570,
-   "metin": "Starknet (STRK), kuantum bilgisayarlara dayanıklı Layer 1 (temel katman) ağının kodunu açık kaynak olarak yayımladı. Ağı 2027'nin başında başlatmayı planlıyor.\n\nKuantuma dayanıklı temel katman, kamuya açık testlerden önce bir geliştirme ağında çalışıyor.",
-   "tarih": "2026-12-09T17:43:32.893Z"
-  },
-  {
-   "id": 2569,
-   "metin": "THORChain (RUNE), Rujira yamasını içeren güncellemeyi cuma gününe hedefliyor. Rujira'daki duraklatmayı kaldırmak ise hâlâ node işletmecilerinin yapması gereken bir adım.\n\nRujira, likidasyonlar (teminatı yetmeyen borçların zorla kapatılması) yeniden başlamadan önce işletmecilerden 24 saatlik ek süre istemeyi planlıyor. Amaç, borç alanlara teminat ekleme fırsatı vermek.",
-   "tarih": "2026-12-09T16:22:29.595Z"
-  },
-  {
-   "id": 2568,
-   "metin": "Trump yönetimi, 401(k) emeklilik planlarının özel varlıklara açılmasının yolunu açtı. Emeklilik portföyleri özel sermaye ve kriptoya yatırım imkânı kazanabilir. ABD emeklilik sektöründe yaklaşık 15 trilyon dolar var.\n\nGlassnode verisine göre 2021'den bu yana yaşanan altı büyük çöküşün hepsinde vadeli işlem açık pozisyonu dört gün içinde düşmüştü. Bu kez yaklaşık yüzde 10 yüksek. Emeklilik parası gelse bile kaldıraç ve beklenen faiz artırımları etkisini sınırlayabilir.",
-   "tarih": "2026-12-09T16:10:34.693Z"
-  },
-  {
-   "id": 2567,
-   "metin": "Ethereum Foundation ile Bitmine, merkeziyetsizlik araştırması yapan Decentralization Research Center'ın (DRC) 2027 çalışmalarını destekleyecek. DRC 3 Aralık'ta duyurdu; Ethereum ekosisteminden 20'den fazla kurum da destek verdi.\n\nAvrupa Menkul Kıymetler ve Piyasalar Otoritesi 30 Eylül'de MiCA düzenlemesi için merkeziyetsizlik ölçütlerinin netleşmesini istedi. ABD'de de aynı tartışma sürüyor.\n\nBitmine, toplam Ether (ETH) arzının yüzde 5'ini elinde tutma hedefine yaklaşırken bu desteği veriyor.",
-   "tarih": "2026-12-09T15:09:45.694Z"
-  },
-  {
-   "id": 2566,
-   "metin": "Abu Dhabi Menkul Kıymetler Borsası (ADX), Grayscale'in Bitcoin (BTC) ve Ethereum (ETH) fonlarını 9 Aralık'ta işleme açtı. Borsanın ilk kripto fonları olan ürünlerin yıllık ücreti yüzde 1,50 ve yüzde 2,50.\n\nFonlar NYSE Arca'da da işlem görmeye devam ediyor. Grayscale, yüzde 0,15 ücretli Mini fonlarını ABD'de bıraktı.\n\nYerel alıcılar aynı ABD kayıtlı hisselere ulaşıyor, ama ücret Mini fonların en az 10 katı. İşlem para birimi ve yerel komisyon açıklanmadı.",
-   "tarih": "2026-12-09T14:26:37.394Z"
-  },
-  {
-   "id": 2565,
-   "metin": "Bitcoin (BTC) 50.000 dolara yaklaşırken son 24 saatte yaklaşık 380 milyon dolarlık pozisyon likidasyona uğradı, çoğu short. En büyük tek likidasyon Binance'te BTC/USDT çiftinde yaklaşık 49 milyon dolardı.\n\nBitcoin hafta sonu yaklaşık 41.000 dolarla üç yılın en düşük seviyesine yakın bir noktaya inmişti. Piyasa değeri yeniden 1 trilyon doları aştı.\n\nToparlanma düşüşe oynayanları vurdu. FOMC toplantısına saatler var; art arda ikinci kez yüzde 0,25'lik faiz artırımı bekleniyor.",
-   "tarih": "2026-12-09T14:04:37.992Z"
-  },
-  {
-   "id": 2564,
-   "metin": "BNB Chain (BNB) ağında Jenner güncellemesi 8 Aralık'ta devreye girdi. Geliştiriciler X'te güncellemenin ödeme, stablecoin ve akıllı sözleşme işlevlerini geliştireceğini duyurdu.\n\nAllium'a göre ağın tokenleştirilmiş gerçek dünya varlıkları (RWA) piyasası Kasım 2025-Ekim 2026 arasında 7,5 kat büyüyüp 6,1 milyar dolara çıktı; diğer ağlarda ortalama büyüme yüzde 1,9.\n\nTokenleştirilmiş hisse hacminde de ağın borsaları Ekim 2026'ya kadar 12 ayda 41,2 milyar dolarla öteki tüm ağların toplamını (40,4 milyar dolar) geçti.",
-   "tarih": "2026-12-09T12:43:24.992Z"
-  },
-  {
-   "id": 2563,
-   "metin": "Financial Action Task Force (FATF), kripto standardını uygulamayan ülkeler için \"kısa ve sert bir inceleme\" başlattı. FATF Başkanı Giles Thomson, Ekim sonundaki 6,3 milyar dolarlık Binance saldırısının kripto konusunu öne çıkardığını söyledi.\n\nThomson Reuters'a konuştu. TRM Labs ve Chainalysis, saldırıyı Kuzey Kore bağlantılı TraderTraitor grubuna bağladı.\n\nKripto standardını uygulamayan ülkeler gri ya da kara listeye girebilir. Listeye girmek, ülkenin uluslararası yatırımcıya erişimini kısıtlayıp borçlanma maliyetini artırabilir.",
-   "tarih": "2026-12-09T12:26:33.693Z"
-  },
-  {
-   "id": 2562,
-   "metin": "Aave (AAVE), likidasyona uğrayan yaklaşık 400 milyon dolarlık borcu bir doların altında kayıpla temizledi.\n\nAave V3'ün Ethereum (ETH) piyasasında USDC ve USDT kredileri için tahmini yıllık brüt faiz, 1-8 Aralık arasında yüzde 19,1 düştü.",
-   "tarih": "2026-12-09T11:42:57.195Z"
-  },
-  {
-   "id": 2561,
-   "metin": "Fed faiz artırımını ve politika yapıcıların güncellenmiş tahminlerini açıklamaya hazırlanıyor.\n\nPiyasa bu artırımı büyük ölçüde fiyatladı. Bizim okumamıza göre adım, Fed'in karizması çizilmesin diye atılan göstermelik bir artırım. Fed bu yükü uzun süre taşıyamaz, ardından indirim döngüsü gelebilir.",
-   "tarih": "2026-12-09T11:31:18.893Z"
-  },
-  {
-   "id": 2560,
-   "metin": "Merkeziyetsiz borsa Hyperliquid (HYPE), pazar günü biten haftada 39 milyon dolarlık rekor işlem ücreti topladı. Token Terminal verisine göre haftalık işlem hacmi de 107,3 milyar dolarla rekora ulaştı.\n\nÜcret, Ekim 2025'teki yaklaşık 32,5 milyon dolarlık zirveyi yüzde 20 aştı. DefiLlama'ya göre haftalık gelir 32,8 milyon dolarla rekor oldu, önceki haftadan yüzde 84 yüksek.\n\nRekorlar, toplam kripto piyasa değerinin geçen hafta yaklaşık 450 milyar dolar eridiği satış haftasında geldi.",
-   "tarih": "2026-12-09T11:03:16.493Z"
-  },
-  {
-   "id": 2559,
-   "metin": "GameStop elindeki Bitcoin'in tamamından çıktı. Şirket, 31 Ekim'de biten çeyrekte yaklaşık 3.858 BTC'yi 328,7 milyon dolara sattı; yaklaşık 864 BTC'yi de sattığı opsiyon sözleşmelerini kapatmak için teslim etti.\n\nŞirket Mayıs 2025'te 500 milyon dolara 4.710 BTC almıştı.\n\nÖteki şirketler de Bitcoin birikimini gözden geçiriyor: Smarter Web Company 805 BTC sattı, Japonya'daki Metaplanet Bitcoin'inin yaklaşık yüzde 15'ini satabileceğini söyledi. Strategy ise 500 BTC aldı.",
-   "tarih": "2026-12-09T10:04:27.393Z"
   }
  ]
 }
