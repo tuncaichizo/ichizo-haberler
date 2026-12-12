@@ -1,7 +1,42 @@
 {
- "guncelleme": "2026-12-12T05:44:12.962Z",
+ "guncelleme": "2026-12-12T21:57:20.278Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2617,
+   "metin": "Financial Times'a göre Donald Trump, gergin geçen telefon görüşmesinde Zelenskyy'ye barış anlaşması için \"Moskova'ya gitmesi\" yönünde baskı yaptı.",
+   "tarih": "2026-12-12T19:04:05.818Z"
+  },
+  {
+   "id": 2616,
+   "metin": "Rates Exchange, Base ağında Aave (AAVE) borçlanma faizleri için takas sözleşmesi açtı. Borçlular kredilerini ve teminatlarını Aave'de tutarken değişken faiz ödemelerini ayrı bir sözleşmeyle dengeleyebilecek.",
+   "tarih": "2026-12-12T18:23:09.400Z"
+  },
+  {
+   "id": 2615,
+   "metin": "Kaspa (KAS) ağında 1,586 milyar KAS, Ledger'ın Kaspa yamasının ardından hareket etti. Unlost, fonları güvenli saklama amacıyla taşıdığını söyledi.\n\nLedger ise transferleri imzalama kusuruyla kamuya açık biçimde ilişkilendirmedi.",
+   "tarih": "2026-12-12T17:03:19.901Z"
+  },
+  {
+   "id": 2614,
+   "metin": "Reuters'a göre Trump, Miami'de yapılacak G20 zirvesinin sonunda Xi'ye akşam yemeği verecek.",
+   "tarih": "2026-12-12T16:48:31.002Z"
+  },
+  {
+   "id": 2613,
+   "metin": "Fidelity'nin Bitcoin (BTC) ETF'i FBTC cuma günü 121,4 milyon dolar kaybetti; ABD spot Bitcoin ETF'lerinden toplam 197 milyon dolar çıktı. Çıkış, Fed'in faiz artırımından iki seans sonra geldi.\n\nFonlar haftayı yine de 571 milyon dolar net girişle kapattı, cuma çıkışı da varlıklarının yüzde 0,4'ünden az. Fidelity alıcılarının kalıp kalmadığını ocak başı gösterecek.",
+   "tarih": "2026-12-12T12:27:14.302Z"
+  },
+  {
+   "id": 2612,
+   "metin": "Brian Armstrong, yapay zekânın para olarak kriptoyu seçeceğini ve güvenebileceği coinin Bitcoin (BTC) olduğunu söyledi. Coinbase'in yapay zekâ ajanları için kurduğu x402 ödeme sistemi ise dijital dolar USDC ile çalışıyor.\n\nAynı gün Microsoft'un kurucu ortağı Bill Gates, yapay zekânın Bitcoin'de kullanılan algoritmayı kırmayı mümkün kıldığını söyledi; kanıt sunmadı.\n\nNSA, CISA ve Beyaz Saray siber birimi yapay zekâ ilerlemelerinin acil ve yaygın tehdit oluşturmadığını söyledi. Bugün bu şifreyi kıracak bir kuantum bilgisayar da yok.",
+   "tarih": "2026-12-12T09:02:46.104Z"
+  },
+  {
+   "id": 2611,
+   "metin": "Washington'da idari hukuk yargıcı Terry A. Schuh, Coinbase'in stake hizmetlerinin eyalet yasasına göre menkul kıymet sayılmadığına hükmetti. 4 milyon dolarlık ceza ve faaliyeti durdurma talebi reddedildi.\n\nEyaletin Mali Kurumlar Dairesi davayı Haziran 2023'te açmıştı. Yargıç, dairenin dayandığı emsallerin stake etmeyi ele almadığını, federal rehberliğin ise açıkça ele aldığını belirtti.\n\nKarar henüz kesin değil. Taraflar 20 gün içinde dairenin direktöründen inceleme isteyebilir, nihai kararı direktör verecek.",
+   "tarih": "2026-12-12T06:47:19.503Z"
+  },
   {
    "id": 2610,
    "metin": "New York Fed, rezerv yönetimi alımlarına yeniden dönmeyi programladı. Dört aylık takvimin hepsinde alım miktarı sıfırdı.\n\nCryptoSlate'e göre Fed, faiz indirmeden de Bitcoin (BTC) işlemlerinin finansman maliyetini düşürebilir. Borçlanma maliyetleri ile spot ETF akışları ise birbirinden farklı sinyaller veriyor.",
@@ -66,41 +101,6 @@
    "id": 2598,
    "metin": "Avrupa hisseleri, enerji ve bankaların satış dalgasına öncülük etmesiyle iki haftanın en düşük seviyesine geriledi.",
    "tarih": "2026-12-11T10:41:21.484Z"
-  },
-  {
-   "id": 2597,
-   "metin": "SBI Holdings'in Nasdaq'ta işlem gören XRP hazine şirketi Evernorth'taki payının değeri yüzde 57 düştü. Japon şirketin bu yatırımdaki kâğıt üstü zararı yaklaşık 110,8 milyon dolar.",
-   "tarih": "2026-12-11T09:23:26.583Z"
-  },
-  {
-   "id": 2596,
-   "metin": "Güney Kore'nin Kospi endeksi cuma öğlene kadar yüzde 4'ün üzerinde düşünce Kore Borsası, açılıştan sekiz dakika sonra program satışlarını durduran sidecar önlemini devreye aldı. Endeks öğlen 5.116 civarında işlem görüyordu.\n\nWall Street'te S&P 500 yüzde 2,91, Nasdaq yüzde 3,03 düşmüştü. Fed çarşamba günü faizi yüzde 4,00-4,25'e çıkardı.\n\nNvidia destekli Nscale, Anthropic'le yaptığı yaklaşık 45 milyar dolarlık sözleşmeyi taşıyan veri merkezinin inşaatını durdurdu. Faiz artışı, borçla yürüyen bu tür projelerin maliyetini yükseltiyor.",
-   "tarih": "2026-12-11T05:27:03.884Z"
-  },
-  {
-   "id": 2595,
-   "metin": "Upbit, eski soğuk cüzdanlardan yeni Segwit adreslerine yaklaşık 186.939 Bitcoin (BTC) taşıdı; tutarı 9,07 milyar dolar. Borsa, işlemlerin kendi cüzdanları arasında olduğunu, müşteri bakiyelerinin etkilenmediğini açıkladı.\n\nBinance'in yaklaşık 340.526 BTC'lik taşımasının ardından iki borsa bu hafta dolaşımdaki arzın yüzde 2,6'sından fazlasını taşıdı.\n\nUpbit adımı, şifreleme teknolojisindeki olası değişimlere karşı önleyici güvenlik önlemi diye niteledi; Bitcoin şifrelemesinin kırıldığına dair bir bulgu yok.",
-   "tarih": "2026-12-10T18:29:30.328Z"
-  },
-  {
-   "id": 2594,
-   "metin": "ABD'de yıllık enflasyon kasımda yüzde 3,7 olarak gerçekleşti ve ekonomistlerin beklentisiyle aynı çıktı. Aylık TÜFE yüzde 0,1 düştü; ekimde yüzde 0,4 artmıştı.\n\nVeri, Fed'in faizi 25 baz puan artırıp yüzde 4-4,25 aralığına çıkarmasından bir gün sonra geldi. Benzin aylıkta yüzde 8,6 geriledi.",
-   "tarih": "2026-12-10T17:47:46.174Z"
-  },
-  {
-   "id": 2593,
-   "metin": "Binance, Optimism'den 44,23 milyon Optimism (OP) tokenını iade etmesini istedi. Tokenlar hâlâ Optimism'in bir bekletme adresinde duruyor.\n\nBorsanın geri alma önerisi oylamaya gitmeden önce önde gelen dört delegenin onay vermesi gerekiyor.",
-   "tarih": "2026-12-10T17:06:11.377Z"
-  },
-  {
-   "id": 2592,
-   "metin": "Robinhood, kendi zincirinde çıkarılan Pons (PONS) launchpad tokenını listeledi. Uygun müşteriler PONS'u ayrı bir kripto cüzdanı kullanmadan Robinhood uygulamasında alıp satabiliyor.",
-   "tarih": "2026-12-10T15:43:18.477Z"
-  },
-  {
-   "id": 2591,
-   "metin": "Société Générale'in birimi SG Forge, kurumsal müşterilerine Bitcoin (BTC), Ether (ETH), SOL ve iki CoinVertible stablecoin'de işlem yapma imkânı getirdi. İşlemler bankanın SG Markets platformu üzerinden yapılıyor.",
-   "tarih": "2026-12-10T15:27:13.776Z"
   }
  ]
 }
