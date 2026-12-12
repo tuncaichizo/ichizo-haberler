@@ -1,7 +1,62 @@
 {
- "guncelleme": "2026-12-11T11:44:25.861Z",
+ "guncelleme": "2026-12-12T05:44:12.962Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2610,
+   "metin": "New York Fed, rezerv yönetimi alımlarına yeniden dönmeyi programladı. Dört aylık takvimin hepsinde alım miktarı sıfırdı.\n\nCryptoSlate'e göre Fed, faiz indirmeden de Bitcoin (BTC) işlemlerinin finansman maliyetini düşürebilir. Borçlanma maliyetleri ile spot ETF akışları ise birbirinden farklı sinyaller veriyor.",
+   "tarih": "2026-12-12T05:03:48.432Z"
+  },
+  {
+   "id": 2609,
+   "metin": "Fed Guvernörü Waller, \"DeFi crypto bros\"un güven ihtiyacından kaçamayacağını söyledi. Tokenlaştırılmış varlıkların hâlâ güvene, yasalara ve yönetişime bağlı olduğunu belirtti. Merkez bankası dijital paralarını (CBDC) ise \"sorun arayan bir çözüm\" diye niteledi.",
+   "tarih": "2026-12-11T20:46:17.981Z"
+  },
+  {
+   "id": 2608,
+   "metin": "BlackRock, zincir üzerindeki 31 milyar dolarlık varlığı 319 trilyon dolarlık hisse ve tahvil piyasasıyla kıyasladı. Yeni raporunda finansın zincire taşınmasının her tokena yaramayacağını yazdı.\n\nRapor yedi blokzinciri inceledi, kazanan ilan etmedi. Arzı 12 ayda yalnız BNB (yüzde 8) ve Hyperliquid (HYPE, yüzde 1) azaldı; Hyperliquid 748 milyon dolarla en çok ücret kazandı.\n\nEthereum (ETH) ek ağlarıyla tokenleştirilmiş varlıkların yaklaşık yarısını barındırıyor, ama ücret geliri 207 milyon dolarda kaldı. Yakılan ETH azalınca arz yüzde 1 büyüdü.",
+   "tarih": "2026-12-11T20:05:55.580Z"
+  },
+  {
+   "id": 2607,
+   "metin": "Uniswap (UNI) oy verenleri, v4 sürümündeki bazı ücretlerin artırılıp bazılarının düşürülmesini öngören 104 numaralı öneriyi değerlendiriyor. Öneri, seçili toplayıcı (aggregator) rotalarında işlem yapanların ödediği ücreti değiştirmeyi hedefliyor.\n\nProtokol ücretlerini UNI yakımına bağlayan mekanizma olduğu gibi kalıyor.",
+   "tarih": "2026-12-11T18:42:28.482Z"
+  },
+  {
+   "id": 2606,
+   "metin": "Fed'deki politika yapıcılar enflasyonun izleyeceği yola ilişkin endişelerini dile getirdi.",
+   "tarih": "2026-12-11T18:26:18.381Z"
+  },
+  {
+   "id": 2605,
+   "metin": "Goldman Sachs, Bitcoin Premium Income ETF için ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) yaptığı kayıt başvurusunu geri çekti. Banka 10 Aralık'taki bildirimde ürünü şimdilik sürdürmeyi planlamadığını yazdı, gerekçe vermedi.\n\nBaşvuru nisanda yapılmıştı.\n\nGoldman kendi Bitcoin ETF'sini çıkarmadan, satın aldığı NEOS fonlarıyla alanda yer alıyor. Bu fonlardan BTCI'nin aylık hisse başı dağıtımı nisan-kasım arasında yüzde 31 düştü, iki Bitcoin (BTC) gelir fonunun toplam net varlığı ekim sonundan 10 Aralık'a yüzde 40 azaldı.",
+   "tarih": "2026-12-11T17:25:39.381Z"
+  },
+  {
+   "id": 2604,
+   "metin": "Cosmos Hub'da ATOM'un blok başına yeni basım miktarı yüzde 22 azaltılıyor. Bir öneri, eski kalmış bir blok sayısı ayarını düzeltiyor ve yeni token çıkışı yavaşlıyor.\n\nStake etme (coin kilitleyip getiri alma) ödülleri için dağıtılacak yeni token da azalıyor.",
+   "tarih": "2026-12-11T16:23:02.182Z"
+  },
+  {
+   "id": 2603,
+   "metin": "Forward Industries (FWDI), 2,89 milyon Solana (SOL) tokenını teminat göstererek Galaxy Digital ve FalconX'ten yüzde 0 faizle 141,4 milyon dolar borç aldı.\n\nŞirket 133,1 milyon doları mevcut borcu kapatmak için kullandı. Kredilerde SOL fiyatına bağlı alt ve üst sınırlar var, marj çağrısı yok.\n\nMarj çağrısı olmadığı için SOL düşerse zorunlu satış riski azalıyor. Teminattaki SOL'lar borç bitene kadar bağlı kalıyor ve iki borç veren bunları yeniden kullanabilir.",
+   "tarih": "2026-12-11T15:22:46.082Z"
+  },
+  {
+   "id": 2602,
+   "metin": "ABD borsaları kasımdan bu yana en sert gününü yaşadı. Dow Jones yüzde 3,13, S&P 500 yüzde 2,91, Nasdaq yüzde 3,03 düştü. ABD spot Bitcoin (BTC) ETF'lerinden de 40,8 milyon dolar net çıkış oldu.\n\nDüşüş, Fed'in çarşamba günü faizi yüzde 4,00-4,25 aralığına çıkarmasının ardından geldi. ABD Başkanı Donald Trump Fed'i suçladı.\n\nPerşembe çıkışı, üç günde gelen 809,3 milyon dolarlık girişin yaklaşık yirmide biri. Giriş serisi bitti ama toplam akış hâlâ artıda.",
+   "tarih": "2026-12-11T14:26:25.582Z"
+  },
+  {
+   "id": 2601,
+   "metin": "Ethereum (ETH) çekirdek geliştiricileri, Lido'nun Glamsterdam güncellemesini 2 Şubat 2027'ye erteleme talebini reddetti. Ana ağ için önerilen tarih 26 Ocak 2027 olarak kaldı.\n\nLido, gereken sözleşme güncellemesinin yönetişim oylaması ve güvenlik sürecinin yaklaşık 10 gün sürdüğünü söyledi. Tatil döneminde oylamaya yeterli temsilci katılmayabileceğinden endişeleniyor.\n\nSözleşme zamanında güncellenmezse stETH bakiye ayarlaması ve stake ödüllerinin dağıtımı geçici olarak aksayabilir.",
+   "tarih": "2026-12-11T13:45:12.681Z"
+  },
+  {
+   "id": 2600,
+   "metin": "OKX kurucusu Star Xu, Blockstream CEO'su Adam Back ile Bitcoin'in (BTC) şifreleme güncellemesini finanse etmek için görüştüğünü söyledi. OKX'in para ve mühendislik desteği sunması konuşuluyor.\n\nXu, çalışan bir saldırının kanıtını beklemenin seçenek olmadığını savunuyor; gelişmiş yapay zekâ modellerinin pratik bir saldırı bulabileceğini düşünüyor.\n\nXu'nun tercih ettiği SHRINCS imzası Back'in yol haritasında da var; iki isim çözümde birleşiyor, hızda ayrışıyor.",
+   "tarih": "2026-12-11T12:23:44.882Z"
+  },
   {
    "id": 2599,
    "metin": "TokenLogic'in Aave (AAVE) V4 için sunduğu GHO İstikrar Modülü önerisi, Aave V4'ün Ethereum (ETH) kredi havuzuna yeni USDC desteği koymayı ve V3'teki itfa ücretini yüzde 0,14'e düşürmeyi içeriyor.",
@@ -46,61 +101,6 @@
    "id": 2591,
    "metin": "Société Générale'in birimi SG Forge, kurumsal müşterilerine Bitcoin (BTC), Ether (ETH), SOL ve iki CoinVertible stablecoin'de işlem yapma imkânı getirdi. İşlemler bankanın SG Markets platformu üzerinden yapılıyor.",
    "tarih": "2026-12-10T15:27:13.776Z"
-  },
-  {
-   "id": 2590,
-   "metin": "NEAR Protocol (NEAR) kuantum güvenliği yol haritasını hızlandırdı; işlemleri onaylayan doğrulayıcılar için hibrit sistemi Şubat 2027 başında ana ağa almayı hedefliyor.\n\nHesap sahipleri Temmuz 2026'dan beri imza anahtarını kuantuma dayanıklı ML-DSA ile değiştirebiliyor; varlıkları taşımak gerekmiyor. Hibrit imzanın Mart 2027'de zorunlu olması bekleniyor.\n\nNEAR'da koruma seçeneği şimdiden açık; Bitcoin (BTC) geliştiricileri ise kuantuma dayanıklı imza tekliflerini Ocak 2027'ye kadar hazırlamayı planlıyor.",
-   "tarih": "2026-12-10T15:08:36.276Z"
-  },
-  {
-   "id": 2589,
-   "metin": "ABD'de tüketici fiyatları kasım ayında bir önceki aya göre geriledi, ancak enflasyon hâlâ çok yüksek.",
-   "tarih": "2026-12-10T14:44:58.676Z"
-  },
-  {
-   "id": 2588,
-   "metin": "Fed faizi 25 baz puan artırıp yüzde 4,00-4,25'e çıkardı. FOMC 12-0 oyla karar verdi; bu, 2026'nın ikinci artırımı ve yılın son kararı.\n\nTahmin tablosunda ortanca yetkili 2027 sonu için yüzde 4,6 görüyor; eylülde yüzde 4,1'di. Bazıları gelecek yıl üç artırım öngörüyor, indirimler 2028'de.\n\nFed Başkanı Kevin Warsh finansal koşulları sıkı saymıyor. Yine de faiz yükselirken iş sahibi yeni iş kurmak ya da işçi almak yerine parasını faize koyar; bu işsizliği büyütür, Fed'in geri adımını da o zorlar.",
-   "tarih": "2026-12-10T14:27:13.477Z"
-  },
-  {
-   "id": 2587,
-   "metin": "Dolar, ABD enflasyon verisinin ardından 21 ayın en yüksek seviyelerine yaklaştı.\n\nBu bağ her gün işlemese de yön olarak geçerli, baskının ne kadar süreceğini ise ABD'nin faiz yükü belirler.",
-   "tarih": "2026-12-10T14:16:08.476Z"
-  },
-  {
-   "id": 2586,
-   "metin": "Aracı kurumlar, Fed'in şahin (sıkılaştırmacı) duruşu üzerine faiz artırımı tahminlerini yukarı yönlü revize etti.",
-   "tarih": "2026-12-10T12:45:43.377Z"
-  },
-  {
-   "id": 2585,
-   "metin": "CryptoSlate'e göre Japonya'daki SBI, ortada durduğu hâlde pek fark edilmeyen bir XRP dağıtım ağı kuruyor. SBI Global Asset Management'ın hissedar başına verdiği XRP ödülleri 12 ile 70 XRP arasında değişti.\n\nBu iki uç değer, dağıtımın toplam büyüklüğünü tahmin etmeye olanak veriyor.",
-   "tarih": "2026-12-10T12:08:33.077Z"
-  },
-  {
-   "id": 2584,
-   "metin": "Federal Deposit Insurance Corporation (FDIC), GENIUS Yasası kapsamındaki nihai stablecoin kurallarını bugün gözden geçirecek. Toplantı, bankaların iştirakleriyle ödeme stablecoin'i çıkarma onayı şartlarını kapsıyor.\n\nAralık 2025 önerisinde FDIC'nin eksiksiz sayılan başvuruya 120 gün içinde karar vermesi, süreyi kaçırırsa başvurunun otomatik onay alması yer alıyordu.\n\nÖnerilen rezerv varlıkları arasında kısa vadeli ABD hazine tahvilleri de var. Banka iştiraklerinin çıkaracağı stablecoin, ABD borcuna da talep yaratabilir.",
-   "tarih": "2026-12-10T11:50:37.815Z"
-  },
-  {
-   "id": 2583,
-   "metin": "Merkez Bankası (TCMB) politika faizi olan bir hafta vadeli repo ihale faizini yüzde 36'da sabit tuttu. Gecelik borç verme faizi yüzde 39'da, gecelik borçlanma faizi yüzde 34,5'te kaldı.\n\nPara Politikası Kurulu, son enflasyon verilerinin ana eğilimdeki gerilemeyi teyit ettiğini, jeopolitik gerilimlerin ise yukarı yönlü riskleri canlı tuttuğunu belirtti.\n\nKurul, enflasyon görünümünde belirgin ve kalıcı bir bozulma olursa para politikası duruşunu sıkılaştıracağını bildirdi. Toplantı özeti beş iş günü içinde yayımlanacak.",
-   "tarih": "2026-12-10T11:43:30.116Z"
-  },
-  {
-   "id": 2582,
-   "metin": "Polkadot Community Foundation, gizlilik odaklı Polkadot (DOT) uygulamasını 9 Aralık 2026'da Android için yayımladı. Uygulama şifreli mesajlaşma ve kullanıcılar arasında aracısız, doğrudan ödeme sunuyor.\n\nVakıf, uygulamanın WhatsApp ve Telegram'a rakip olduğunu söylüyor; kimin kiminle ne zaman yazıştığına dair veri toplamadığını ve her mesajı uçtan uca şifrelediğini anlatıyor. iOS sürümü Apple'ın App Store incelemesinde.",
-   "tarih": "2026-12-10T10:24:41.340Z"
-  },
-  {
-   "id": 2581,
-   "metin": "1inch, yeni yönlendirme motoru Pathfinder v3'ün eski motoru swap işlemlerinin yüzde 81'inde geçtiğini söyledi.\n\nToplayıcı platform, yeni motoru eskisiyle karşılaştırarak 500 milyondan fazla canlı swap talebinde test etti. Ardından yenilenen swap ekranıyla birlikte kullanıma sundu.",
-   "tarih": "2026-12-10T09:01:50.417Z"
-  },
-  {
-   "id": 2580,
-   "metin": "Ethereum kurucu ortağı Vitalik Buterin, Ethereum'un (ETH) blok ve hesap kayıtlarında kullandığı hash'in (verinin dijital parmak izi) 2027-2028'de son kez büyütülüp yaklaşık yüz yıl dondurulmasını istiyor.\n\nButerin, hash çıktısını muhtemelen 32 bayttan 48 bayta çıkarmayı öneriyor. Yazı kesin bir şartname değil, bir hedef koyuyor.\n\nDeğişiklik kalıcı olacağı için bugün kilitlenen bir hatayı sonradan düzeltmek zor olur. İstemci ekiplerinin de esnekliği bırakmayı kabul etmesi gerekir.",
-   "tarih": "2026-12-10T07:47:17.016Z"
   }
  ]
 }
