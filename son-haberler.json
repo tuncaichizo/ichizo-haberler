@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-12T21:57:20.278Z",
+ "guncelleme": "2026-12-13T09:32:57.735Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2618,
+   "metin": "Conflux (CFX) ağı, blok aksamasının ardından acil sert çatal (ağ kurallarında zorunlu güncelleme) planlıyor. Upbit ve Bithumb borsaları CFX yatırma ve çekimlerini durdurdu, alım satımı açık tuttu.\n\nSaat 23.30 ET'de biten yarım saatlik dilimde Upbit'teki CFX kapanış fiyatı, Bithumb'dakinin iki katından fazlaydı.",
+   "tarih": "2026-12-13T05:02:09.600Z"
+  },
   {
    "id": 2617,
    "metin": "Financial Times'a göre Donald Trump, gergin geçen telefon görüşmesinde Zelenskyy'ye barış anlaşması için \"Moskova'ya gitmesi\" yönünde baskı yaptı.",
@@ -96,11 +101,6 @@
    "id": 2599,
    "metin": "TokenLogic'in Aave (AAVE) V4 için sunduğu GHO İstikrar Modülü önerisi, Aave V4'ün Ethereum (ETH) kredi havuzuna yeni USDC desteği koymayı ve V3'teki itfa ücretini yüzde 0,14'e düşürmeyi içeriyor.",
    "tarih": "2026-12-11T11:27:25.882Z"
-  },
-  {
-   "id": 2598,
-   "metin": "Avrupa hisseleri, enerji ve bankaların satış dalgasına öncülük etmesiyle iki haftanın en düşük seviyesine geriledi.",
-   "tarih": "2026-12-11T10:41:21.484Z"
   }
  ]
 }
