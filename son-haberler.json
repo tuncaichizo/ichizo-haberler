@@ -1,7 +1,52 @@
 {
- "guncelleme": "2026-12-14T01:17:22.086Z",
+ "guncelleme": "2026-12-14T16:17:48.199Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2633,
+   "metin": "Bottomline, Chainlink (LINK) anlaşmasıyla standart banka mesajları ile blockchain takası arasında bağlantı kurduğunu gösterdiğini söyledi. Şirketin raporu, bu özelliği canlı kullanımda uygulayan bir banka belirtmiyor.",
+   "tarih": "2026-12-14T16:03:12.242Z"
+  },
+  {
+   "id": 2632,
+   "metin": "Tom Lee, riskli varlıklardaki satış dalgasının “büyük ölçüde geride kaldığını” söylerken Bitmine 7.578 ETH daha aldı ve 121 milyon dolarlık hisse geri alımı yaptı.",
+   "tarih": "2026-12-14T14:47:33.843Z"
+  },
+  {
+   "id": 2631,
+   "metin": "⚠️ Cayman mahkemesi, BitMart'ın ana şirketinin yönetim kurulunun yetkilerini askıya aldı. Geçici tasfiye memurları müşteriler adına tutulan varlıkların denetimini devralabilecek.\n\nBitMart'ta varlığı olanlar için çekimler dondurulmuş durumda. Alacak talepleri de henüz kabul edilmiyor.",
+   "tarih": "2026-12-14T12:44:43.841Z"
+  },
+  {
+   "id": 2630,
+   "metin": "İsviçreli özel banka EFG Bank, Solana (SOL) üzerinde sınırlı kapsamlı pilotta ilk canlı tokenize işlemlerini yaptı: tokenize yapılandırılmış nota ve tokenize para piyasası fonu. Banka yaklaşık 238 milyar dolarlık müşteri varlığı yönetiyor.\n\nFireblocks cüzdan altyapısını, SBI Digital Markets token üretimini ve karşı taraf rolünü üstlendi. Tokenlar EFG'nin kontrolündeki cüzdana teslim edildi.\n\nRWA-xyz verisine göre Solana'daki stablecoin dışı gerçek dünya varlıkları temmuz sonundaki 3,7 milyar dolardan 4,438 milyar dolara çıktı.",
+   "tarih": "2026-12-14T12:02:04.242Z"
+  },
+  {
+   "id": 2629,
+   "metin": "Cardano'nun 520 milyon ADA'lık harcama planına karşı çıkanlar, destekleyenlerin karşısında 24'e bir oranında ağır basıyor.\n\nDelegeler toplam yaklaşık 31 milyon ADA tutarındaki dört talebi de değerlendiriyor. Daha kısa bir süre penceresi seçilirse ortalama çekim kapasitesi artacak.",
+   "tarih": "2026-12-14T10:27:15.742Z"
+  },
+  {
+   "id": 2628,
+   "metin": "⚠️ Kripto uygulaması Bamboo, gönüllü yönetim sürecine girdi ve para çekmeleri durdurdu. Risk altındaki kullanıcı fonu 18,4 milyon dolar.\n\nŞirket, bir hizmet sağlayıcının iflası ve piyasadaki düşüş yüzünden likidite sıkıntısı yaşıyor.",
+   "tarih": "2026-12-14T08:27:11.542Z"
+  },
+  {
+   "id": 2627,
+   "metin": "Bank of England'ın, İran savaşından kaynaklanan enflasyon risklerine karşı faizi yeniden artırması bekleniyor.",
+   "tarih": "2026-12-14T06:45:35.243Z"
+  },
+  {
+   "id": 2626,
+   "metin": "XRP spot ETF'leri geçen hafta 31,69 milyon dolar net çıkış gördü. Bu, Ocak'ın son iki haftasından bu yana en kötü haftalık sonuç ve yılın üçüncü en kötüsü. Solana (SOL) ETF'lerinden de 14,81 milyon dolar çıktı.\n\nXRP fonlarında salı günkü 17,62 milyon dolarlık çıkış, 9 Mart'tan beri en büyük tek günlük çıkış oldu.\n\nSOL fonlarında ekim başından bu yana yalnız bir hafta net giriş görüldü. Toplam net giriş 1,61 milyar dolardan 11 Aralık kapanışında 1,4 milyar doların altına indi. XRP fonlarında bu rakam 1,79 milyar dolardan 1,76 milyar dolara geriledi.",
+   "tarih": "2026-12-14T05:28:03.840Z"
+  },
+  {
+   "id": 2625,
+   "metin": "Blockchain analiz şirketi Chainalysis'e göre, en az 10 yıldır hareketsiz duran Bitcoin'den (BTC) 672 milyon dolarlık kısım 4-6 Aralık'ta kuantum saldırısına açık adreslerden çıktı. Günlük tutarlar 266 milyon, 209,3 milyon ve 196,7 milyon dolar oldu.\n\nZirve günü 4 Aralık'ta transferlerin yaklaşık yüzde 98'i 2009 ve 2010'dan kalma bakiyelerden geldi. Chainalysis, hareketin bir bölümünün Bitcoin'in ilk dönem madencilerinden çıktığını söyledi.\n\nRakamlar işlemler üzerinden toplandığı için aynı coinler birden fazla kez sayılmış olabilir.",
+   "tarih": "2026-12-14T05:06:45.342Z"
+  },
   {
    "id": 2624,
    "metin": "Ethereum'un kurucu ortağı Vitalik Buterin, yapay zekâ kaynaklı bir siber güvenlik felaketi Ethereum'u çökertirse servetinin yaklaşık yüzde 90'ını kaybedeceğini söyledi. 13 Aralık'taki X paylaşımında ETH satmayacağını duyurdu.\n\nArkham Intelligence verilerine göre Buterin'le bağlantılı adresler yaklaşık 224.000 ETH tutuyor. Tahmini değeri 331,5 milyon dolar.\n\nButerin bu ay BLS12-381 şifreleme eğrisini \"artık rahatça güvenli değil\" diye niteledi. Kanıtlanmış bir kırılma yok.",
@@ -56,51 +101,6 @@
    "id": 2614,
    "metin": "Reuters'a göre Trump, Miami'de yapılacak G20 zirvesinin sonunda Xi'ye akşam yemeği verecek.",
    "tarih": "2026-12-12T16:48:31.002Z"
-  },
-  {
-   "id": 2613,
-   "metin": "Fidelity'nin Bitcoin (BTC) ETF'i FBTC cuma günü 121,4 milyon dolar kaybetti; ABD spot Bitcoin ETF'lerinden toplam 197 milyon dolar çıktı. Çıkış, Fed'in faiz artırımından iki seans sonra geldi.\n\nFonlar haftayı yine de 571 milyon dolar net girişle kapattı, cuma çıkışı da varlıklarının yüzde 0,4'ünden az. Fidelity alıcılarının kalıp kalmadığını ocak başı gösterecek.",
-   "tarih": "2026-12-12T12:27:14.302Z"
-  },
-  {
-   "id": 2612,
-   "metin": "Brian Armstrong, yapay zekânın para olarak kriptoyu seçeceğini ve güvenebileceği coinin Bitcoin (BTC) olduğunu söyledi. Coinbase'in yapay zekâ ajanları için kurduğu x402 ödeme sistemi ise dijital dolar USDC ile çalışıyor.\n\nAynı gün Microsoft'un kurucu ortağı Bill Gates, yapay zekânın Bitcoin'de kullanılan algoritmayı kırmayı mümkün kıldığını söyledi; kanıt sunmadı.\n\nNSA, CISA ve Beyaz Saray siber birimi yapay zekâ ilerlemelerinin acil ve yaygın tehdit oluşturmadığını söyledi. Bugün bu şifreyi kıracak bir kuantum bilgisayar da yok.",
-   "tarih": "2026-12-12T09:02:46.104Z"
-  },
-  {
-   "id": 2611,
-   "metin": "Washington'da idari hukuk yargıcı Terry A. Schuh, Coinbase'in stake hizmetlerinin eyalet yasasına göre menkul kıymet sayılmadığına hükmetti. 4 milyon dolarlık ceza ve faaliyeti durdurma talebi reddedildi.\n\nEyaletin Mali Kurumlar Dairesi davayı Haziran 2023'te açmıştı. Yargıç, dairenin dayandığı emsallerin stake etmeyi ele almadığını, federal rehberliğin ise açıkça ele aldığını belirtti.\n\nKarar henüz kesin değil. Taraflar 20 gün içinde dairenin direktöründen inceleme isteyebilir, nihai kararı direktör verecek.",
-   "tarih": "2026-12-12T06:47:19.503Z"
-  },
-  {
-   "id": 2610,
-   "metin": "New York Fed, rezerv yönetimi alımlarına yeniden dönmeyi programladı. Dört aylık takvimin hepsinde alım miktarı sıfırdı.\n\nCryptoSlate'e göre Fed, faiz indirmeden de Bitcoin (BTC) işlemlerinin finansman maliyetini düşürebilir. Borçlanma maliyetleri ile spot ETF akışları ise birbirinden farklı sinyaller veriyor.",
-   "tarih": "2026-12-12T05:03:48.432Z"
-  },
-  {
-   "id": 2609,
-   "metin": "Fed Guvernörü Waller, \"DeFi crypto bros\"un güven ihtiyacından kaçamayacağını söyledi. Tokenlaştırılmış varlıkların hâlâ güvene, yasalara ve yönetişime bağlı olduğunu belirtti. Merkez bankası dijital paralarını (CBDC) ise \"sorun arayan bir çözüm\" diye niteledi.",
-   "tarih": "2026-12-11T20:46:17.981Z"
-  },
-  {
-   "id": 2608,
-   "metin": "BlackRock, zincir üzerindeki 31 milyar dolarlık varlığı 319 trilyon dolarlık hisse ve tahvil piyasasıyla kıyasladı. Yeni raporunda finansın zincire taşınmasının her tokena yaramayacağını yazdı.\n\nRapor yedi blokzinciri inceledi, kazanan ilan etmedi. Arzı 12 ayda yalnız BNB (yüzde 8) ve Hyperliquid (HYPE, yüzde 1) azaldı; Hyperliquid 748 milyon dolarla en çok ücret kazandı.\n\nEthereum (ETH) ek ağlarıyla tokenleştirilmiş varlıkların yaklaşık yarısını barındırıyor, ama ücret geliri 207 milyon dolarda kaldı. Yakılan ETH azalınca arz yüzde 1 büyüdü.",
-   "tarih": "2026-12-11T20:05:55.580Z"
-  },
-  {
-   "id": 2607,
-   "metin": "Uniswap (UNI) oy verenleri, v4 sürümündeki bazı ücretlerin artırılıp bazılarının düşürülmesini öngören 104 numaralı öneriyi değerlendiriyor. Öneri, seçili toplayıcı (aggregator) rotalarında işlem yapanların ödediği ücreti değiştirmeyi hedefliyor.\n\nProtokol ücretlerini UNI yakımına bağlayan mekanizma olduğu gibi kalıyor.",
-   "tarih": "2026-12-11T18:42:28.482Z"
-  },
-  {
-   "id": 2606,
-   "metin": "Fed'deki politika yapıcılar enflasyonun izleyeceği yola ilişkin endişelerini dile getirdi.",
-   "tarih": "2026-12-11T18:26:18.381Z"
-  },
-  {
-   "id": 2605,
-   "metin": "Goldman Sachs, Bitcoin Premium Income ETF için ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) yaptığı kayıt başvurusunu geri çekti. Banka 10 Aralık'taki bildirimde ürünü şimdilik sürdürmeyi planlamadığını yazdı, gerekçe vermedi.\n\nBaşvuru nisanda yapılmıştı.\n\nGoldman kendi Bitcoin ETF'sini çıkarmadan, satın aldığı NEOS fonlarıyla alanda yer alıyor. Bu fonlardan BTCI'nin aylık hisse başı dağıtımı nisan-kasım arasında yüzde 31 düştü, iki Bitcoin (BTC) gelir fonunun toplam net varlığı ekim sonundan 10 Aralık'a yüzde 40 azaldı.",
-   "tarih": "2026-12-11T17:25:39.381Z"
   }
  ]
 }
