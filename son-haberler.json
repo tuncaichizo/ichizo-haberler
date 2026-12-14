@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-13T09:32:57.735Z",
+ "guncelleme": "2026-12-14T01:17:22.086Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2624,
+   "metin": "Ethereum'un kurucu ortağı Vitalik Buterin, yapay zekâ kaynaklı bir siber güvenlik felaketi Ethereum'u çökertirse servetinin yaklaşık yüzde 90'ını kaybedeceğini söyledi. 13 Aralık'taki X paylaşımında ETH satmayacağını duyurdu.\n\nArkham Intelligence verilerine göre Buterin'le bağlantılı adresler yaklaşık 224.000 ETH tutuyor. Tahmini değeri 331,5 milyon dolar.\n\nButerin bu ay BLS12-381 şifreleme eğrisini \"artık rahatça güvenli değil\" diye niteledi. Kanıtlanmış bir kırılma yok.",
+   "tarih": "2026-12-13T20:43:42.541Z"
+  },
+  {
+   "id": 2623,
+   "metin": "Fed'den Kashkari, yapay zekâ sektöründe balon belirtisi görmediğini söyledi.",
+   "tarih": "2026-12-13T17:05:09.341Z"
+  },
+  {
+   "id": 2622,
+   "metin": "Strategy Executive Chairman'ı Michael Saylor, pazar günü X'te \"Dots don't panic\" yazarak yeni bir Bitcoin (BTC) alımına işaret etti. Şirketin 853.000 BTC'si 23,55 milyar dolar zararda; alım resmen doğrulanmadı.\n\nÖnceki benzer paylaşımlar sık sık pazartesi günkü alım bildirimlerinden önce geldi. Son açıklanan alım, 7 Aralık'ta bildirilen 500 BTC'ydi.\n\nŞirket son dönemde adi hisse satışından 319,7 milyon dolar topladı. Bunun yaklaşık yüzde 92'si STRC imtiyazlı hisse geri alımına gitti, Bitcoin'e yalnız 24,1 milyon dolar ayrıldı.",
+   "tarih": "2026-12-13T16:44:41.561Z"
+  },
+  {
+   "id": 2621,
+   "metin": "Bitcoin ETF'sinde giriş kaydı, piyasadan yeni BTC alınmadan da oluşabiliyor. Uygun hak sahipleri mevcut coinlerini onaylı bir aracı üzerinden yeni ETF hisseleriyle takas edebiliyor. 1,7 BTC'lik gösterge niteliğindeki sepet bunu örnekliyor.",
+   "tarih": "2026-12-13T13:24:23.041Z"
+  },
+  {
+   "id": 2620,
+   "metin": "XRP Ledger'a yerleşik borç verme ve ortak varlık kasaları planı, geç aşama denetimlerde yazılım hataları çıkınca askıya alındı. Hatalar borçlulardan iki kez ücret alınmasına yol açabilirdi.\n\nKasaların 9 Aralık'ta, kurumsal borç vermenin 11 Aralık'ta açılması planlanıyordu. Doğrulayıcılar desteğini çekip geri sayımı durdurdu.",
+   "tarih": "2026-12-13T11:42:44.301Z"
+  },
+  {
+   "id": 2619,
+   "metin": "Finney Foundation for Open Technology başkanı David Zell, Beyaz Saray'ı OpenAI ve Anthropic'in şifreleme brifinglerine Bitcoin (BTC) geliştiricilerini de almaları için devreye girmeye çağırdı.\n\nStacks (STX) kurucusu Muneeb Ali, bu bilgilere erişenlerin çoğu Bitcoin'i yeterince önemli görmediği için geliştiricilerin çağrılmasının pek mümkün olmadığını söyledi. Zell ise Beyaz Saray bünyesinde yapay zekâ laboratuvarlarıyla açık kaynak geliştiricileri arasında köprü kuracak bir \"Açık Kaynak Irtibat\" görevi önerdi.",
+   "tarih": "2026-12-13T10:47:07.001Z"
+  },
   {
    "id": 2618,
    "metin": "Conflux (CFX) ağı, blok aksamasının ardından acil sert çatal (ağ kurallarında zorunlu güncelleme) planlıyor. Upbit ve Bithumb borsaları CFX yatırma ve çekimlerini durdurdu, alım satımı açık tuttu.\n\nSaat 23.30 ET'de biten yarım saatlik dilimde Upbit'teki CFX kapanış fiyatı, Bithumb'dakinin iki katından fazlaydı.",
@@ -71,36 +101,6 @@
    "id": 2605,
    "metin": "Goldman Sachs, Bitcoin Premium Income ETF için ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) yaptığı kayıt başvurusunu geri çekti. Banka 10 Aralık'taki bildirimde ürünü şimdilik sürdürmeyi planlamadığını yazdı, gerekçe vermedi.\n\nBaşvuru nisanda yapılmıştı.\n\nGoldman kendi Bitcoin ETF'sini çıkarmadan, satın aldığı NEOS fonlarıyla alanda yer alıyor. Bu fonlardan BTCI'nin aylık hisse başı dağıtımı nisan-kasım arasında yüzde 31 düştü, iki Bitcoin (BTC) gelir fonunun toplam net varlığı ekim sonundan 10 Aralık'a yüzde 40 azaldı.",
    "tarih": "2026-12-11T17:25:39.381Z"
-  },
-  {
-   "id": 2604,
-   "metin": "Cosmos Hub'da ATOM'un blok başına yeni basım miktarı yüzde 22 azaltılıyor. Bir öneri, eski kalmış bir blok sayısı ayarını düzeltiyor ve yeni token çıkışı yavaşlıyor.\n\nStake etme (coin kilitleyip getiri alma) ödülleri için dağıtılacak yeni token da azalıyor.",
-   "tarih": "2026-12-11T16:23:02.182Z"
-  },
-  {
-   "id": 2603,
-   "metin": "Forward Industries (FWDI), 2,89 milyon Solana (SOL) tokenını teminat göstererek Galaxy Digital ve FalconX'ten yüzde 0 faizle 141,4 milyon dolar borç aldı.\n\nŞirket 133,1 milyon doları mevcut borcu kapatmak için kullandı. Kredilerde SOL fiyatına bağlı alt ve üst sınırlar var, marj çağrısı yok.\n\nMarj çağrısı olmadığı için SOL düşerse zorunlu satış riski azalıyor. Teminattaki SOL'lar borç bitene kadar bağlı kalıyor ve iki borç veren bunları yeniden kullanabilir.",
-   "tarih": "2026-12-11T15:22:46.082Z"
-  },
-  {
-   "id": 2602,
-   "metin": "ABD borsaları kasımdan bu yana en sert gününü yaşadı. Dow Jones yüzde 3,13, S&P 500 yüzde 2,91, Nasdaq yüzde 3,03 düştü. ABD spot Bitcoin (BTC) ETF'lerinden de 40,8 milyon dolar net çıkış oldu.\n\nDüşüş, Fed'in çarşamba günü faizi yüzde 4,00-4,25 aralığına çıkarmasının ardından geldi. ABD Başkanı Donald Trump Fed'i suçladı.\n\nPerşembe çıkışı, üç günde gelen 809,3 milyon dolarlık girişin yaklaşık yirmide biri. Giriş serisi bitti ama toplam akış hâlâ artıda.",
-   "tarih": "2026-12-11T14:26:25.582Z"
-  },
-  {
-   "id": 2601,
-   "metin": "Ethereum (ETH) çekirdek geliştiricileri, Lido'nun Glamsterdam güncellemesini 2 Şubat 2027'ye erteleme talebini reddetti. Ana ağ için önerilen tarih 26 Ocak 2027 olarak kaldı.\n\nLido, gereken sözleşme güncellemesinin yönetişim oylaması ve güvenlik sürecinin yaklaşık 10 gün sürdüğünü söyledi. Tatil döneminde oylamaya yeterli temsilci katılmayabileceğinden endişeleniyor.\n\nSözleşme zamanında güncellenmezse stETH bakiye ayarlaması ve stake ödüllerinin dağıtımı geçici olarak aksayabilir.",
-   "tarih": "2026-12-11T13:45:12.681Z"
-  },
-  {
-   "id": 2600,
-   "metin": "OKX kurucusu Star Xu, Blockstream CEO'su Adam Back ile Bitcoin'in (BTC) şifreleme güncellemesini finanse etmek için görüştüğünü söyledi. OKX'in para ve mühendislik desteği sunması konuşuluyor.\n\nXu, çalışan bir saldırının kanıtını beklemenin seçenek olmadığını savunuyor; gelişmiş yapay zekâ modellerinin pratik bir saldırı bulabileceğini düşünüyor.\n\nXu'nun tercih ettiği SHRINCS imzası Back'in yol haritasında da var; iki isim çözümde birleşiyor, hızda ayrışıyor.",
-   "tarih": "2026-12-11T12:23:44.882Z"
-  },
-  {
-   "id": 2599,
-   "metin": "TokenLogic'in Aave (AAVE) V4 için sunduğu GHO İstikrar Modülü önerisi, Aave V4'ün Ethereum (ETH) kredi havuzuna yeni USDC desteği koymayı ve V3'teki itfa ücretini yüzde 0,14'e düşürmeyi içeriyor.",
-   "tarih": "2026-12-11T11:27:25.882Z"
   }
  ]
 }
