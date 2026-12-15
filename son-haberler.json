@@ -1,7 +1,72 @@
 {
- "guncelleme": "2026-12-14T16:17:48.199Z",
+ "guncelleme": "2026-12-15T12:58:01.497Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2646,
+   "metin": "Fransa Merkez Bankası (Banque de France) ile takas ve saklama şirketi Euroclear, tokenlaştırılmış ticari kâğıt ihracı için altyapıyı devreye aldı. İlk ihraçlar bu hafta için planlandı; Crédit Agricole ve Bpifrance dahil sekiz ihraççının katılması bekleniyor.\n\nProje Pythagore Ekim 2025'te başladı. Hedef piyasada yaklaşık 300 milyar euro (322 milyar dolar) borç var. Banque de France piyasayı 2028'e kadar Euroclear'ın yeni altyapısına taşımayı amaçlıyor.",
+   "tarih": "2026-12-15T12:53:37.294Z"
+  },
+  {
+   "id": 2645,
+   "metin": "Trump Media'ya bağlı cüzdan dört gün üst üste her gün 150 BTC'yi Binance'e yolladı; toplam 600 BTC, yaklaşık 28,4 milyon dolar. Hissedarlar aynı günlerde TAE Technologies ile birleşmeyi onayladı.\n\nTransferler satış anlamına gelmiyor. Geçici CEO Kevin McGurn, teminata bağlı olmayan bitcoin'i nakde çevirmek için fırsat arayacaklarını söyledi; tutar ya da takvim vermedi.\n\nCüzdan 3 Aralık'ta 4.263,6 BTC tutuyordu, şimdi 2.139,8 BTC var. Eksilenin hepsi Binance'e gitmedi; bir kısmı başka adrese geçti.",
+   "tarih": "2026-12-15T11:47:58.893Z"
+  },
+  {
+   "id": 2644,
+   "metin": "Türkiye'nin en büyük kripto borsası BtcTurk, RUNE, STORJ, GLMR ve BLUR için listeden çıkarma duyurusu yayımladı. Duyuru borsanın resmî kurumsal duyurusu olarak geldi.",
+   "tarih": "2026-12-15T09:25:38.894Z"
+  },
+  {
+   "id": 2643,
+   "metin": "Bittensor'ın (TAO) kuantum bilgisayarlara karşı geliştirdiği çözüm, TAO sahipleri için yeni bir merkezileşme riski yaratıyor. CryptoSlate'e göre ağdaki root yetkisi eski sistemdeki harcamaları durdurabiliyor, yerine yeni anahtarlar atayabiliyor.\n\nUyumlu kanıt sunabilen sahipler ise erişimi kendileri geri alabiliyor.",
+   "tarih": "2026-12-15T08:02:35.593Z"
+  },
+  {
+   "id": 2642,
+   "metin": "Trump, G20 zirvesinde Hindistan ve Vietnam ile geçici ticaret anlaşmaları imzaladı.",
+   "tarih": "2026-12-15T07:05:45.074Z"
+  },
+  {
+   "id": 2641,
+   "metin": "Starknet'te (STRK) tahminen 127 milyon tokenın kilidi 15 Aralık'ta açılacak.\n\nKilidi açılan tokenlar piyasaya çıkabileceği için ek satış ihtimali artıyor.",
+   "tarih": "2026-12-15T06:44:39.440Z"
+  },
+  {
+   "id": 2640,
+   "metin": "Bitcoin (BTC) 44.000 doların biraz üzerine geriledi. CoinGlass verisine göre son 24 saatte 660 milyon doları aşan pozisyon tasfiye edildi, 131.000 yatırımcının pozisyonu silindi.\n\nBitcoin hafta sonu 47.000-49.000 dolar arasında yataydı; yaklaşık 10 gün önce kuantum ve yapay zekâ korkusuyla 48 saatte 20.000 dolar düşmüştü.\n\nAltcoinlerde kayıp daha ağır: Ethereum (ETH) yüzde 7,6 düşüp 1.370 dolara indi; XRP yüzde 6,5, BNB yüzde 5,5, ZEC yüzde 12 kaybetti.",
+   "tarih": "2026-12-15T06:27:46.942Z"
+  },
+  {
+   "id": 2639,
+   "metin": "Güney Kore'nin en büyük kripto borsası Upbit, BNB'yi won, Bitcoin (BTC) ve USDT karşılığında listeleyecek. Aynı duyurudaki Lorenzo Protocol (BANK) yaklaşık yüzde 15, Zest Protocol (ZEST) yaklaşık yüzde 11 yükselirken BNB yüzde 1'in altında kaldı.\n\nBNB Kore saatiyle 13.00'te, BANK ve ZEST yarım saat sonra açılacak. Açılıştan sonra yaklaşık 5 dakika alış emirleri kapalı.\n\nWon ile BNB alımı Bithumb'de Mayıs 2021'den beri var. BANK ve ZEST kazancını alış engeli kalktıktan sonra korursa Kore talebinin derinliği belli olur.",
+   "tarih": "2026-12-15T05:02:31.540Z"
+  },
+  {
+   "id": 2638,
+   "metin": "Hanwha, kendi fonlarını tokenlaştırmanın yollarını araştırmak için Ondo ile çalışacak. Ayrıca Ondo'nun mevcut hisse ve fon tokenlarını lisanslı kanalları üzerinden ABD dışındaki uygun yatırımcılara sunmayı planlıyor.",
+   "tarih": "2026-12-14T19:02:43.240Z"
+  },
+  {
+   "id": 2637,
+   "metin": "Clear Street, CME vadeli işlemleri için tokenlaştırılmış (blokzincirde temsil edilen) teminat kabul ediyor.\n\nLynq'e göre işlem şirketi QCP, Hazine fonu paylarını vadeli işlem komisyoncusuna gönderene kadar bunlardan faiz kazanmaya devam etti.",
+   "tarih": "2026-12-14T18:53:03.341Z"
+  },
+  {
+   "id": 2636,
+   "metin": "2015'ten kalma coinleri tutan bir Bitcoin sahibi, görünüşe göre yazılım hatası yüzünden 23,21721198 BTC'yi (yaklaşık 1,1 milyon dolar) anahtarsız harcanabilen adreslere gönderdi. Adı bilinmeyen bir madenci yaklaşık 45 saatte hepsini aldı.\n\nCoinler 10 Aralık'ta beş yeni adrese gitti. Madenci 12 Aralık'ta, yalnızca iki işlemli bloğunda tutarın tamamını topladı.\n\nAdresler biçim olarak geçerliydi ama harcamak için özel anahtar gerekmiyordu. Madenciler bu tür işlemleri doğrudan bloğa koyabiliyor.",
+   "tarih": "2026-12-14T17:42:55.143Z"
+  },
+  {
+   "id": 2635,
+   "metin": "Fed'den Musalem, CNBC'ye verdiği röportajda faizlerin yükselmesi gerektiğini söyledi.",
+   "tarih": "2026-12-14T17:24:57.041Z"
+  },
+  {
+   "id": 2634,
+   "metin": "St. Louis Fed Başkanı Alberto Musalem, enflasyonu düşürmek için faiz artışlarının bahar boyunca sürmesi gerektiğini söyledi. Birkaç artırım daha görüyor.\n\nFed 9 Aralık'ta faizi yüzde 4,00-4,25 aralığına çıkarmıştı; Musalem bu yıl oy hakkı olmayan üyeler arasında. Minneapolis Fed Başkanı Neel Kashkari ise CBS'de kripto için \"gerçek bir kullanım alanı yok\" dedi.\n\nFaiz artışı beklentisi doları güçlendiriyor, güçlü dolar da Bitcoin'i (BTC) genellikle zorluyor. Bu etkinin ne kadar süreceğini ABD'nin faiz yükü belirler; yüksek faizi uzun süre taşımak zor.",
+   "tarih": "2026-12-14T16:48:39.340Z"
+  },
   {
    "id": 2633,
    "metin": "Bottomline, Chainlink (LINK) anlaşmasıyla standart banka mesajları ile blockchain takası arasında bağlantı kurduğunu gösterdiğini söyledi. Şirketin raporu, bu özelliği canlı kullanımda uygulayan bir banka belirtmiyor.",
@@ -36,71 +101,6 @@
    "id": 2627,
    "metin": "Bank of England'ın, İran savaşından kaynaklanan enflasyon risklerine karşı faizi yeniden artırması bekleniyor.",
    "tarih": "2026-12-14T06:45:35.243Z"
-  },
-  {
-   "id": 2626,
-   "metin": "XRP spot ETF'leri geçen hafta 31,69 milyon dolar net çıkış gördü. Bu, Ocak'ın son iki haftasından bu yana en kötü haftalık sonuç ve yılın üçüncü en kötüsü. Solana (SOL) ETF'lerinden de 14,81 milyon dolar çıktı.\n\nXRP fonlarında salı günkü 17,62 milyon dolarlık çıkış, 9 Mart'tan beri en büyük tek günlük çıkış oldu.\n\nSOL fonlarında ekim başından bu yana yalnız bir hafta net giriş görüldü. Toplam net giriş 1,61 milyar dolardan 11 Aralık kapanışında 1,4 milyar doların altına indi. XRP fonlarında bu rakam 1,79 milyar dolardan 1,76 milyar dolara geriledi.",
-   "tarih": "2026-12-14T05:28:03.840Z"
-  },
-  {
-   "id": 2625,
-   "metin": "Blockchain analiz şirketi Chainalysis'e göre, en az 10 yıldır hareketsiz duran Bitcoin'den (BTC) 672 milyon dolarlık kısım 4-6 Aralık'ta kuantum saldırısına açık adreslerden çıktı. Günlük tutarlar 266 milyon, 209,3 milyon ve 196,7 milyon dolar oldu.\n\nZirve günü 4 Aralık'ta transferlerin yaklaşık yüzde 98'i 2009 ve 2010'dan kalma bakiyelerden geldi. Chainalysis, hareketin bir bölümünün Bitcoin'in ilk dönem madencilerinden çıktığını söyledi.\n\nRakamlar işlemler üzerinden toplandığı için aynı coinler birden fazla kez sayılmış olabilir.",
-   "tarih": "2026-12-14T05:06:45.342Z"
-  },
-  {
-   "id": 2624,
-   "metin": "Ethereum'un kurucu ortağı Vitalik Buterin, yapay zekâ kaynaklı bir siber güvenlik felaketi Ethereum'u çökertirse servetinin yaklaşık yüzde 90'ını kaybedeceğini söyledi. 13 Aralık'taki X paylaşımında ETH satmayacağını duyurdu.\n\nArkham Intelligence verilerine göre Buterin'le bağlantılı adresler yaklaşık 224.000 ETH tutuyor. Tahmini değeri 331,5 milyon dolar.\n\nButerin bu ay BLS12-381 şifreleme eğrisini \"artık rahatça güvenli değil\" diye niteledi. Kanıtlanmış bir kırılma yok.",
-   "tarih": "2026-12-13T20:43:42.541Z"
-  },
-  {
-   "id": 2623,
-   "metin": "Fed'den Kashkari, yapay zekâ sektöründe balon belirtisi görmediğini söyledi.",
-   "tarih": "2026-12-13T17:05:09.341Z"
-  },
-  {
-   "id": 2622,
-   "metin": "Strategy Executive Chairman'ı Michael Saylor, pazar günü X'te \"Dots don't panic\" yazarak yeni bir Bitcoin (BTC) alımına işaret etti. Şirketin 853.000 BTC'si 23,55 milyar dolar zararda; alım resmen doğrulanmadı.\n\nÖnceki benzer paylaşımlar sık sık pazartesi günkü alım bildirimlerinden önce geldi. Son açıklanan alım, 7 Aralık'ta bildirilen 500 BTC'ydi.\n\nŞirket son dönemde adi hisse satışından 319,7 milyon dolar topladı. Bunun yaklaşık yüzde 92'si STRC imtiyazlı hisse geri alımına gitti, Bitcoin'e yalnız 24,1 milyon dolar ayrıldı.",
-   "tarih": "2026-12-13T16:44:41.561Z"
-  },
-  {
-   "id": 2621,
-   "metin": "Bitcoin ETF'sinde giriş kaydı, piyasadan yeni BTC alınmadan da oluşabiliyor. Uygun hak sahipleri mevcut coinlerini onaylı bir aracı üzerinden yeni ETF hisseleriyle takas edebiliyor. 1,7 BTC'lik gösterge niteliğindeki sepet bunu örnekliyor.",
-   "tarih": "2026-12-13T13:24:23.041Z"
-  },
-  {
-   "id": 2620,
-   "metin": "XRP Ledger'a yerleşik borç verme ve ortak varlık kasaları planı, geç aşama denetimlerde yazılım hataları çıkınca askıya alındı. Hatalar borçlulardan iki kez ücret alınmasına yol açabilirdi.\n\nKasaların 9 Aralık'ta, kurumsal borç vermenin 11 Aralık'ta açılması planlanıyordu. Doğrulayıcılar desteğini çekip geri sayımı durdurdu.",
-   "tarih": "2026-12-13T11:42:44.301Z"
-  },
-  {
-   "id": 2619,
-   "metin": "Finney Foundation for Open Technology başkanı David Zell, Beyaz Saray'ı OpenAI ve Anthropic'in şifreleme brifinglerine Bitcoin (BTC) geliştiricilerini de almaları için devreye girmeye çağırdı.\n\nStacks (STX) kurucusu Muneeb Ali, bu bilgilere erişenlerin çoğu Bitcoin'i yeterince önemli görmediği için geliştiricilerin çağrılmasının pek mümkün olmadığını söyledi. Zell ise Beyaz Saray bünyesinde yapay zekâ laboratuvarlarıyla açık kaynak geliştiricileri arasında köprü kuracak bir \"Açık Kaynak Irtibat\" görevi önerdi.",
-   "tarih": "2026-12-13T10:47:07.001Z"
-  },
-  {
-   "id": 2618,
-   "metin": "Conflux (CFX) ağı, blok aksamasının ardından acil sert çatal (ağ kurallarında zorunlu güncelleme) planlıyor. Upbit ve Bithumb borsaları CFX yatırma ve çekimlerini durdurdu, alım satımı açık tuttu.\n\nSaat 23.30 ET'de biten yarım saatlik dilimde Upbit'teki CFX kapanış fiyatı, Bithumb'dakinin iki katından fazlaydı.",
-   "tarih": "2026-12-13T05:02:09.600Z"
-  },
-  {
-   "id": 2617,
-   "metin": "Financial Times'a göre Donald Trump, gergin geçen telefon görüşmesinde Zelenskyy'ye barış anlaşması için \"Moskova'ya gitmesi\" yönünde baskı yaptı.",
-   "tarih": "2026-12-12T19:04:05.818Z"
-  },
-  {
-   "id": 2616,
-   "metin": "Rates Exchange, Base ağında Aave (AAVE) borçlanma faizleri için takas sözleşmesi açtı. Borçlular kredilerini ve teminatlarını Aave'de tutarken değişken faiz ödemelerini ayrı bir sözleşmeyle dengeleyebilecek.",
-   "tarih": "2026-12-12T18:23:09.400Z"
-  },
-  {
-   "id": 2615,
-   "metin": "Kaspa (KAS) ağında 1,586 milyar KAS, Ledger'ın Kaspa yamasının ardından hareket etti. Unlost, fonları güvenli saklama amacıyla taşıdığını söyledi.\n\nLedger ise transferleri imzalama kusuruyla kamuya açık biçimde ilişkilendirmedi.",
-   "tarih": "2026-12-12T17:03:19.901Z"
-  },
-  {
-   "id": 2614,
-   "metin": "Reuters'a göre Trump, Miami'de yapılacak G20 zirvesinin sonunda Xi'ye akşam yemeği verecek.",
-   "tarih": "2026-12-12T16:48:31.002Z"
   }
  ]
 }
