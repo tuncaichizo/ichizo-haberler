@@ -1,7 +1,42 @@
 {
- "guncelleme": "2026-12-16T17:30:14.660Z",
+ "guncelleme": "2026-12-16T23:31:17.310Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2673,
+   "metin": "Trump ailesinin World Liberty Financial (WLFI), Trump Media (DJT) ve American Bitcoin (BTC) (ABTC) paylarının değeri 8 Aralık'a kadar yaklaşık yüzde 88 eridi. CNBC'ye göre kâğıt üstü kayıp 4 milyar dolara yakın.\n\nToplam değer 4,5 milyar dolardan 540 milyon dolara indi.\n\nKayıp kâğıt üstünde kalıyor; Trump 2025'te kripto kaynaklı yaklaşık 1,4 milyar dolar gelir bildirdi. WLFI'nin stablecoin'i USD1'in dolaşımdaki arzı ise eylül sonundan 8 Aralık'a yarıdan fazla azalıp 2,1 milyar dolara indi.",
+   "tarih": "2026-12-16T20:48:45.294Z"
+  },
+  {
+   "id": 2672,
+   "metin": "İngiltere, Avrupa ve Japonya merkez bankalarının perşembe günü 15 saat içinde faiz artırması bekleniyor. Üçü de artırırsa tek günde ilk üçlü artırım olacak.\n\nECB ve Japonya'da artırım neredeyse kesin. İngiltere'de Bloomberg'in sorduğu 47 ekonomistin 30'u artırım, kalanı değişiklik bekliyor; rekoru bozabilecek tek banka bu.\n\nYenle borçlanıp yurt dışında varlık alma işlemlerinin ana ülkesi Japonya. Tokyo'nun artırımı üçlünün en ağır halkası; yen borcu pahalandıkça pozisyonlar kapanıp kripto ve borsada satışa dönebilir.",
+   "tarih": "2026-12-16T20:05:25.994Z"
+  },
+  {
+   "id": 2671,
+   "metin": "Chainlink (LINK), New York Borsası'nın (NYSE) gerçek zamanlı hisse ve ETF verisini zincir üzerine taşıdığını paylaştı. LINK ise zirvesinin hâlâ yaklaşık yüzde 70 altında.\n\nAMBCrypto, entegrasyonun tahmini 30 trilyon dolarlık bir piyasaya kapı açtığını yazıyor. 15 Aralık'ta Goldman Sachs, CME Group, Coinbase ve Circle, CFTC ile 7/24 işlemi görüştü.\n\nKullanım büyürken LINK fiyatı bunu yansıtmıyor. AMBCrypto'ya göre ağ etkinliği ve LINK talebi artarsa toparlanma desteklenebilir.",
+   "tarih": "2026-12-16T19:45:11.095Z"
+  },
+  {
+   "id": 2670,
+   "metin": "Kripto borsası Gemini, faizli borçlanma ihracıyla 50 milyon dolara kadar fon toplamak istiyor. Yatırımcıların geri ödeme talepleri için gerekirse Bitcoin (BTC) ve öteki dijital varlıkları satabileceğini bildirdi.\n\nSEC'e sunulan belgeye göre gelir margin kredisine ve genel kurumsal ihtiyaçlara gidecek. Gemini yeterli sermayesi olduğunu söylüyor.\n\n30 Eylül'de serbest dijital varlıkları 51,2 milyon dolardı, toplam varlıklarının yüzde 3'ü. Teklifin üst sınırı piyasa değerinin yaklaşık yüzde 37'sine denk.",
+   "tarih": "2026-12-16T19:24:54.423Z"
+  },
+  {
+   "id": 2669,
+   "metin": "Polygon (POL) ağındaki çatallanma (fork), yaklaşık 70,5 milyon POL'un kurtarılmasını sağladı.\n\nSalvador, 14 Aralık'ta engellenmiş beş adrese kod yükledi. İki işlem, iki gün sonra bu adreslerdeki POL'u Polymarket ve Binance'in kurtarma cüzdanlarına gönderdi.",
+   "tarih": "2026-12-16T19:02:43.194Z"
+  },
+  {
+   "id": 2668,
+   "metin": "ABD'de imalat üretimi kasım ayında geriledi.",
+   "tarih": "2026-12-16T18:49:36.197Z"
+  },
+  {
+   "id": 2667,
+   "metin": "Merkeziyetsiz finans protokolü Aave (AAVE), Base ağında yedi Coinbase hisse tokenını teminat olarak ekledi. Uygun kullanıcılar bu tokenları yatırıp USDC borcu alabilecek. Piyasanın toplam borçlanma sınırı 21 milyon USDC olarak kalıyor.",
+   "tarih": "2026-12-16T17:45:50.794Z"
+  },
   {
    "id": 2666,
    "metin": "TON ağında Gram Wallet ve My Wallet, isteğe bağlı kuantum sonrası (kuantum bilgisayarlara dayanıklı) yedek anahtarları canlı ağa kaydedebiliyor. Transfer onaylamak için kullanılan anahtarlar değişmedi.\n\nSıradaki adım doğrulayıcı (validator) araçları.",
@@ -66,41 +101,6 @@
    "id": 2654,
    "metin": "Office of the Comptroller of the Currency (OCC), GENIUS Yasası uyarınca stablecoin ihraççılarının rezervde tek karşı tarafa bağlı payını 18 Ocak 2027'den itibaren genel olarak yüzde 40'la sınırlayacak.\n\nEkimde Circle, USDC rezervinin yüzde 83,6'sını BlackRock'un yönettiği tek fonda, SoFi ise yüzde 93,6'sını Fed'de tutuyordu. Doğrudan tutulan ABD tahvilleri sınırın dışında.\n\nCircle 10 milyar dolarlık rezervi tahvile kaydırırsa yılda 14 milyon dolar ek gelir elde edebilir. SoFi rezerv gelirinin düşebileceği uyarısını yatırımcılara yaptı.",
    "tarih": "2026-12-15T19:26:06.393Z"
-  },
-  {
-   "id": 2653,
-   "metin": "Fed'den Williams, ABD para politikasında \"bir miktar daha sıkılaştırmanın\" olası olduğunu söyledi.",
-   "tarih": "2026-12-15T18:30:33.195Z"
-  },
-  {
-   "id": 2652,
-   "metin": "Earthbender, 7.200 geçmiş ana ağ bloğunda tek bir sunucu GPU'sunda medyan 0,75 saniyede kanıt üretti. ZKsync sonuçları açıkladı; Ethereum (ETH) kanıtlarında medyan süre bir saniyenin altına indi.\n\nTest kanıt üretimi aşamasında durdu.",
-   "tarih": "2026-12-15T17:05:38.594Z"
-  },
-  {
-   "id": 2651,
-   "metin": "Uphold, XRP'yi Flare'in FXRP tokenına çevirip DeFi stratejilerine yatıran XRP DeFi Earn ürününü başlattı. Beş günde ikinci XRP ürünü oldu; 10 Aralık'ta XRP karşılığı kredi (XRP-Backed Loans) açılmıştı.\n\nKredide müşteri XRP'sini teminat gösterip RLUSD çekiyor, limit XRP değerinin yüzde 55'i. Getiri değişken.\n\nKredinin dayandığı Morpho piyasasında 6,2 milyon dolar RLUSD sunulmuş, 5,5 milyon doları ödünç alınmış durumda. Sunulan tutarın büyük bölümü kullanılıyor.",
-   "tarih": "2026-12-15T15:43:11.195Z"
-  },
-  {
-   "id": 2650,
-   "metin": "ABD spot Bitcoin (BTC) ETF'lerinden pazartesi 293,10 milyon dolar çıktı. Çıkış serisi üç seansta 532,27 milyon dolara ulaştı; geçen haftaki 809,12 milyon dolarlık girişin yaklaşık yüzde 65'i silindi.\n\nÇıkışın başını BlackRock'ın IBIT'i (153,89 milyon dolar) ve Fidelity'nin FBTC'si (115,36 milyon dolar) çekti.\n\nFidelity'nin FBTC'si geçen hafta sektörün toplam net girişinden fazla para çekmişti; akış kısa sürede yön değiştirdi. Geçmişte benzer çıkış serilerinden sonra bir anda sert girişler de görüldü.",
-   "tarih": "2026-12-15T14:48:50.896Z"
-  },
-  {
-   "id": 2649,
-   "metin": "Squads, Solana (SOL) ana ağında (mainnet) Falcon-512 imzalı onayları gösterdi. Solana'nın kuantum direnci için koyduğu Mart 2027 son tarihine doğru atılan yeni bir adım bu.\n\nAçık bir öneri hayata geçerse işlem ücretini ödeyenler de kuantum sonrası imza kullanabilecek.",
-   "tarih": "2026-12-15T14:28:25.994Z"
-  },
-  {
-   "id": 2648,
-   "metin": "ABD'de üretici fiyatları kasımda yumuşadı. Aynı dönemde enerji fiyatları da düştü.",
-   "tarih": "2026-12-15T14:08:21.794Z"
-  },
-  {
-   "id": 2647,
-   "metin": "ABD'de üretici enflasyonu (ÜFE) kasımda yüzde 5,7'ye yavaşladı. Benzin fiyatlarındaki düşüş endeksi ekime göre yüzde 0,1 aşağı çekti, iki çekirdek ölçü ise aylık yüzde 0,4 arttı.\n\nBenzindeki düşüş genel endeksi aşağı çekti, ama çekirdek ölçülerin yükselmesi fiyat artışının yalnız petrolden gelmediğini gösteriyor. Petrol kaynaklı kısım geçici sayılabilir; çekirdekteki artış ise faiz beklentisini yukarıda tutarak kriptoyu ABD borsalarıyla birlikte zorlayabilir.",
-   "tarih": "2026-12-15T13:47:43.494Z"
   }
  ]
 }
