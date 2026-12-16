@@ -1,7 +1,57 @@
 {
- "guncelleme": "2026-12-16T06:26:25.180Z",
+ "guncelleme": "2026-12-16T17:30:14.660Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2666,
+   "metin": "TON ağında Gram Wallet ve My Wallet, isteğe bağlı kuantum sonrası (kuantum bilgisayarlara dayanıklı) yedek anahtarları canlı ağa kaydedebiliyor. Transfer onaylamak için kullanılan anahtarlar değişmedi.\n\nSıradaki adım doğrulayıcı (validator) araçları.",
+   "tarih": "2026-12-16T16:23:41.793Z"
+  },
+  {
+   "id": 2665,
+   "metin": "Paribu, Zilliqa (ZIL) ağındaki güncellemeye (hard fork) destek verecek. 17.12.2026 saat 18.00'den itibaren ZIL yatırma ve çekme işlemlerini geçici olarak durduracak.\n\nGüncelleme 18.12.2026 saat 16.00'da planlanıyor. ZIL, Ethereum (ETH) (ERC-20) ağına 1:1 oranında taşınacak.\n\nZilliqa ana ağından yatırma ve çekme kalıcı olarak kapanacak. Taşıma bitince bu işlemler Ethereum ağından yeniden açılacak. Alım satım kesintisiz sürecek. Paribu, bakiyelerin aynı miktarda korunacağını ve kullanıcıdan işlem gerekmediğini bildirdi.",
+   "tarih": "2026-12-16T15:08:18.285Z"
+  },
+  {
+   "id": 2664,
+   "metin": "Hollanda Senatosu (Eerste Kamer) Salı günü yeni servet vergisi sistemini kabul etti. 2029'dan itibaren kişisel cüzdandaki Bitcoin (BTC) ve öteki kripto varlıkların yıllık değer artışı, satılmasa bile vergilenecek.\n\nHisse, tahvil ve gayrimenkulde vergi, kazanç satışla gerçekleşince alınacak. Hükümet kriptoyu 2030'dan itibaren bu sisteme almayı planlıyor, ancak bunun için ayrı bir tasarı gerekiyor.\n\nHükümete göre kripto fon payı olarak tutulursa satışta vergilenir. Cüzdanda tutan ise hiçbir şey satmadığı yıl da vergi ödeyebilir.",
+   "tarih": "2026-12-16T14:28:04.495Z"
+  },
+  {
+   "id": 2663,
+   "metin": "Franklin Templeton, stablecoin ihraççılarına rezerv olacak yeni fonunda XRP Ledger'ı destekleyeceği ağlar arasına aldı. Şirket 14 Aralık'ta ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) ön izahname sundu.\n\nFonun ana ağı Stellar (XLM). Yatırımcılar XRP Ledger ve Ethereum'u (ETH) kullanmak için onay istemek zorunda; Ethereum'daki en düşük yatırım tutarı XRP Ledger'dakinin 10.000 katı.\n\nFon XRP almayacak; XRP yalnızca ağ ücretleri ve hesap rezervi için gerekecek. Fon yalnızca kurumsal yatırımcılara açık.",
+   "tarih": "2026-12-16T13:25:44.394Z"
+  },
+  {
+   "id": 2662,
+   "metin": "Core Lightning, Bitcoin (BTC) ağında düğüm işleten kullanıcıları yazılımını güncellemeye çağırdı. 15 Aralık'ta çıkan bakım sürümü, v26.12'deki düzeltmelerin aynısını taşıyor.\n\nSürüm, yazılımla birlikte gelen Validating Lightning Signer'ı da koruyor.",
+   "tarih": "2026-12-16T12:22:38.288Z"
+  },
+  {
+   "id": 2661,
+   "metin": "Wall Street'teki aracı kurumlar, enflasyonun sürdüğünü gerekçe göstererek Fed'in 2027'de faiz artırmasını bekliyor.",
+   "tarih": "2026-12-16T12:04:28.694Z"
+  },
+  {
+   "id": 2660,
+   "metin": "Curve Finance, Block Oracle'a Chainlink'i (LINK) ekleyerek LayerZero ile birlikte çalışmasını sağladı.\n\nProje, Chainlink ile LayerZero arasında görüş ayrılığı çıkarsa çözmek için üçte ikili (2-of-3) bir düzen seçti. Düzenin içinde Curve Emergency DAO da yer alıyor.",
+   "tarih": "2026-12-16T11:03:41.194Z"
+  },
+  {
+   "id": 2659,
+   "metin": "Birleşik Krallık bankası Lloyds, mevduatlarını blokzincire taşıyıp fon işlemlerinin takasında kullanıyor. 7 Aralık'ta başlayan uygulamada seçilmiş şirket ve kurumlar para piyasası fonu paylarını alıp satıyor; ödeme ve teslimat birlikte yapılıyor.",
+   "tarih": "2026-12-16T10:26:07.895Z"
+  },
+  {
+   "id": 2658,
+   "metin": "Arcus, dYdX'in Trader Insurance Fund'ından 2 milyon dolar çekilmesini istiyor. Çekim gerçekleşirse fonun 16 Aralık bakiyesinin neredeyse dörtte biri çıkmış olacak.\n\nŞu an açık olan oylama bu talebi değil, ayrı bir 3 milyon USDC'lik hazine katkısını kapsıyor.",
+   "tarih": "2026-12-16T08:02:57.394Z"
+  },
+  {
+   "id": 2657,
+   "metin": "Cathie Wood'un yönettiği Ark Invest, ARKK ETF'i üzerinden salı günü 8,1 milyon dolarlık Coinbase ve 8,1 milyon dolarlık Circle hissesi aldı. İki hisse de yeni 52 haftalık dip seviyesini gördü.",
+   "tarih": "2026-12-16T06:44:20.093Z"
+  },
   {
    "id": 2656,
    "metin": "Binance, BYD Company Limited, GigaDevice Semiconductor Inc ve Pop Mart International Group Ltd hisse senetlerine dayalı yeni bStocks işlem çiftlerini Spot ve Convert platformlarında işleme açtı.",
@@ -51,56 +101,6 @@
    "id": 2647,
    "metin": "ABD'de üretici enflasyonu (ÜFE) kasımda yüzde 5,7'ye yavaşladı. Benzin fiyatlarındaki düşüş endeksi ekime göre yüzde 0,1 aşağı çekti, iki çekirdek ölçü ise aylık yüzde 0,4 arttı.\n\nBenzindeki düşüş genel endeksi aşağı çekti, ama çekirdek ölçülerin yükselmesi fiyat artışının yalnız petrolden gelmediğini gösteriyor. Petrol kaynaklı kısım geçici sayılabilir; çekirdekteki artış ise faiz beklentisini yukarıda tutarak kriptoyu ABD borsalarıyla birlikte zorlayabilir.",
    "tarih": "2026-12-15T13:47:43.494Z"
-  },
-  {
-   "id": 2646,
-   "metin": "Fransa Merkez Bankası (Banque de France) ile takas ve saklama şirketi Euroclear, tokenlaştırılmış ticari kâğıt ihracı için altyapıyı devreye aldı. İlk ihraçlar bu hafta için planlandı; Crédit Agricole ve Bpifrance dahil sekiz ihraççının katılması bekleniyor.\n\nProje Pythagore Ekim 2025'te başladı. Hedef piyasada yaklaşık 300 milyar euro (322 milyar dolar) borç var. Banque de France piyasayı 2028'e kadar Euroclear'ın yeni altyapısına taşımayı amaçlıyor.",
-   "tarih": "2026-12-15T12:53:37.294Z"
-  },
-  {
-   "id": 2645,
-   "metin": "Trump Media'ya bağlı cüzdan dört gün üst üste her gün 150 BTC'yi Binance'e yolladı; toplam 600 BTC, yaklaşık 28,4 milyon dolar. Hissedarlar aynı günlerde TAE Technologies ile birleşmeyi onayladı.\n\nTransferler satış anlamına gelmiyor. Geçici CEO Kevin McGurn, teminata bağlı olmayan bitcoin'i nakde çevirmek için fırsat arayacaklarını söyledi; tutar ya da takvim vermedi.\n\nCüzdan 3 Aralık'ta 4.263,6 BTC tutuyordu, şimdi 2.139,8 BTC var. Eksilenin hepsi Binance'e gitmedi; bir kısmı başka adrese geçti.",
-   "tarih": "2026-12-15T11:47:58.893Z"
-  },
-  {
-   "id": 2644,
-   "metin": "Türkiye'nin en büyük kripto borsası BtcTurk, RUNE, STORJ, GLMR ve BLUR için listeden çıkarma duyurusu yayımladı. Duyuru borsanın resmî kurumsal duyurusu olarak geldi.",
-   "tarih": "2026-12-15T09:25:38.894Z"
-  },
-  {
-   "id": 2643,
-   "metin": "Bittensor'ın (TAO) kuantum bilgisayarlara karşı geliştirdiği çözüm, TAO sahipleri için yeni bir merkezileşme riski yaratıyor. CryptoSlate'e göre ağdaki root yetkisi eski sistemdeki harcamaları durdurabiliyor, yerine yeni anahtarlar atayabiliyor.\n\nUyumlu kanıt sunabilen sahipler ise erişimi kendileri geri alabiliyor.",
-   "tarih": "2026-12-15T08:02:35.593Z"
-  },
-  {
-   "id": 2642,
-   "metin": "Trump, G20 zirvesinde Hindistan ve Vietnam ile geçici ticaret anlaşmaları imzaladı.",
-   "tarih": "2026-12-15T07:05:45.074Z"
-  },
-  {
-   "id": 2641,
-   "metin": "Starknet'te (STRK) tahminen 127 milyon tokenın kilidi 15 Aralık'ta açılacak.\n\nKilidi açılan tokenlar piyasaya çıkabileceği için ek satış ihtimali artıyor.",
-   "tarih": "2026-12-15T06:44:39.440Z"
-  },
-  {
-   "id": 2640,
-   "metin": "Bitcoin (BTC) 44.000 doların biraz üzerine geriledi. CoinGlass verisine göre son 24 saatte 660 milyon doları aşan pozisyon tasfiye edildi, 131.000 yatırımcının pozisyonu silindi.\n\nBitcoin hafta sonu 47.000-49.000 dolar arasında yataydı; yaklaşık 10 gün önce kuantum ve yapay zekâ korkusuyla 48 saatte 20.000 dolar düşmüştü.\n\nAltcoinlerde kayıp daha ağır: Ethereum (ETH) yüzde 7,6 düşüp 1.370 dolara indi; XRP yüzde 6,5, BNB yüzde 5,5, ZEC yüzde 12 kaybetti.",
-   "tarih": "2026-12-15T06:27:46.942Z"
-  },
-  {
-   "id": 2639,
-   "metin": "Güney Kore'nin en büyük kripto borsası Upbit, BNB'yi won, Bitcoin (BTC) ve USDT karşılığında listeleyecek. Aynı duyurudaki Lorenzo Protocol (BANK) yaklaşık yüzde 15, Zest Protocol (ZEST) yaklaşık yüzde 11 yükselirken BNB yüzde 1'in altında kaldı.\n\nBNB Kore saatiyle 13.00'te, BANK ve ZEST yarım saat sonra açılacak. Açılıştan sonra yaklaşık 5 dakika alış emirleri kapalı.\n\nWon ile BNB alımı Bithumb'de Mayıs 2021'den beri var. BANK ve ZEST kazancını alış engeli kalktıktan sonra korursa Kore talebinin derinliği belli olur.",
-   "tarih": "2026-12-15T05:02:31.540Z"
-  },
-  {
-   "id": 2638,
-   "metin": "Hanwha, kendi fonlarını tokenlaştırmanın yollarını araştırmak için Ondo ile çalışacak. Ayrıca Ondo'nun mevcut hisse ve fon tokenlarını lisanslı kanalları üzerinden ABD dışındaki uygun yatırımcılara sunmayı planlıyor.",
-   "tarih": "2026-12-14T19:02:43.240Z"
-  },
-  {
-   "id": 2637,
-   "metin": "Clear Street, CME vadeli işlemleri için tokenlaştırılmış (blokzincirde temsil edilen) teminat kabul ediyor.\n\nLynq'e göre işlem şirketi QCP, Hazine fonu paylarını vadeli işlem komisyoncusuna gönderene kadar bunlardan faiz kazanmaya devam etti.",
-   "tarih": "2026-12-14T18:53:03.341Z"
   }
  ]
 }
