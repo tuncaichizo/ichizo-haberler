@@ -1,7 +1,57 @@
 {
- "guncelleme": "2026-12-15T12:58:01.497Z",
+ "guncelleme": "2026-12-16T06:26:25.180Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2656,
+   "metin": "Binance, BYD Company Limited, GigaDevice Semiconductor Inc ve Pop Mart International Group Ltd hisse senetlerine dayalı yeni bStocks işlem çiftlerini Spot ve Convert platformlarında işleme açtı.",
+   "tarih": "2026-12-16T05:02:59.393Z"
+  },
+  {
+   "id": 2655,
+   "metin": "ABD, Myanmar'daki kripto dolandırıcılığı davasında Laos Mobile'a yaptırım uyguladı. Savcılar, Wu Huagang'ın sınır ötesi kablolar ve kullanıcıların konumunu gizleyen hizmetlerle Tai Chang yerleşkesini çevrimiçi tuttuğunu öne sürüyor.",
+   "tarih": "2026-12-15T20:05:32.895Z"
+  },
+  {
+   "id": 2654,
+   "metin": "Office of the Comptroller of the Currency (OCC), GENIUS Yasası uyarınca stablecoin ihraççılarının rezervde tek karşı tarafa bağlı payını 18 Ocak 2027'den itibaren genel olarak yüzde 40'la sınırlayacak.\n\nEkimde Circle, USDC rezervinin yüzde 83,6'sını BlackRock'un yönettiği tek fonda, SoFi ise yüzde 93,6'sını Fed'de tutuyordu. Doğrudan tutulan ABD tahvilleri sınırın dışında.\n\nCircle 10 milyar dolarlık rezervi tahvile kaydırırsa yılda 14 milyon dolar ek gelir elde edebilir. SoFi rezerv gelirinin düşebileceği uyarısını yatırımcılara yaptı.",
+   "tarih": "2026-12-15T19:26:06.393Z"
+  },
+  {
+   "id": 2653,
+   "metin": "Fed'den Williams, ABD para politikasında \"bir miktar daha sıkılaştırmanın\" olası olduğunu söyledi.",
+   "tarih": "2026-12-15T18:30:33.195Z"
+  },
+  {
+   "id": 2652,
+   "metin": "Earthbender, 7.200 geçmiş ana ağ bloğunda tek bir sunucu GPU'sunda medyan 0,75 saniyede kanıt üretti. ZKsync sonuçları açıkladı; Ethereum (ETH) kanıtlarında medyan süre bir saniyenin altına indi.\n\nTest kanıt üretimi aşamasında durdu.",
+   "tarih": "2026-12-15T17:05:38.594Z"
+  },
+  {
+   "id": 2651,
+   "metin": "Uphold, XRP'yi Flare'in FXRP tokenına çevirip DeFi stratejilerine yatıran XRP DeFi Earn ürününü başlattı. Beş günde ikinci XRP ürünü oldu; 10 Aralık'ta XRP karşılığı kredi (XRP-Backed Loans) açılmıştı.\n\nKredide müşteri XRP'sini teminat gösterip RLUSD çekiyor, limit XRP değerinin yüzde 55'i. Getiri değişken.\n\nKredinin dayandığı Morpho piyasasında 6,2 milyon dolar RLUSD sunulmuş, 5,5 milyon doları ödünç alınmış durumda. Sunulan tutarın büyük bölümü kullanılıyor.",
+   "tarih": "2026-12-15T15:43:11.195Z"
+  },
+  {
+   "id": 2650,
+   "metin": "ABD spot Bitcoin (BTC) ETF'lerinden pazartesi 293,10 milyon dolar çıktı. Çıkış serisi üç seansta 532,27 milyon dolara ulaştı; geçen haftaki 809,12 milyon dolarlık girişin yaklaşık yüzde 65'i silindi.\n\nÇıkışın başını BlackRock'ın IBIT'i (153,89 milyon dolar) ve Fidelity'nin FBTC'si (115,36 milyon dolar) çekti.\n\nFidelity'nin FBTC'si geçen hafta sektörün toplam net girişinden fazla para çekmişti; akış kısa sürede yön değiştirdi. Geçmişte benzer çıkış serilerinden sonra bir anda sert girişler de görüldü.",
+   "tarih": "2026-12-15T14:48:50.896Z"
+  },
+  {
+   "id": 2649,
+   "metin": "Squads, Solana (SOL) ana ağında (mainnet) Falcon-512 imzalı onayları gösterdi. Solana'nın kuantum direnci için koyduğu Mart 2027 son tarihine doğru atılan yeni bir adım bu.\n\nAçık bir öneri hayata geçerse işlem ücretini ödeyenler de kuantum sonrası imza kullanabilecek.",
+   "tarih": "2026-12-15T14:28:25.994Z"
+  },
+  {
+   "id": 2648,
+   "metin": "ABD'de üretici fiyatları kasımda yumuşadı. Aynı dönemde enerji fiyatları da düştü.",
+   "tarih": "2026-12-15T14:08:21.794Z"
+  },
+  {
+   "id": 2647,
+   "metin": "ABD'de üretici enflasyonu (ÜFE) kasımda yüzde 5,7'ye yavaşladı. Benzin fiyatlarındaki düşüş endeksi ekime göre yüzde 0,1 aşağı çekti, iki çekirdek ölçü ise aylık yüzde 0,4 arttı.\n\nBenzindeki düşüş genel endeksi aşağı çekti, ama çekirdek ölçülerin yükselmesi fiyat artışının yalnız petrolden gelmediğini gösteriyor. Petrol kaynaklı kısım geçici sayılabilir; çekirdekteki artış ise faiz beklentisini yukarıda tutarak kriptoyu ABD borsalarıyla birlikte zorlayabilir.",
+   "tarih": "2026-12-15T13:47:43.494Z"
+  },
   {
    "id": 2646,
    "metin": "Fransa Merkez Bankası (Banque de France) ile takas ve saklama şirketi Euroclear, tokenlaştırılmış ticari kâğıt ihracı için altyapıyı devreye aldı. İlk ihraçlar bu hafta için planlandı; Crédit Agricole ve Bpifrance dahil sekiz ihraççının katılması bekleniyor.\n\nProje Pythagore Ekim 2025'te başladı. Hedef piyasada yaklaşık 300 milyar euro (322 milyar dolar) borç var. Banque de France piyasayı 2028'e kadar Euroclear'ın yeni altyapısına taşımayı amaçlıyor.",
@@ -51,56 +101,6 @@
    "id": 2637,
    "metin": "Clear Street, CME vadeli işlemleri için tokenlaştırılmış (blokzincirde temsil edilen) teminat kabul ediyor.\n\nLynq'e göre işlem şirketi QCP, Hazine fonu paylarını vadeli işlem komisyoncusuna gönderene kadar bunlardan faiz kazanmaya devam etti.",
    "tarih": "2026-12-14T18:53:03.341Z"
-  },
-  {
-   "id": 2636,
-   "metin": "2015'ten kalma coinleri tutan bir Bitcoin sahibi, görünüşe göre yazılım hatası yüzünden 23,21721198 BTC'yi (yaklaşık 1,1 milyon dolar) anahtarsız harcanabilen adreslere gönderdi. Adı bilinmeyen bir madenci yaklaşık 45 saatte hepsini aldı.\n\nCoinler 10 Aralık'ta beş yeni adrese gitti. Madenci 12 Aralık'ta, yalnızca iki işlemli bloğunda tutarın tamamını topladı.\n\nAdresler biçim olarak geçerliydi ama harcamak için özel anahtar gerekmiyordu. Madenciler bu tür işlemleri doğrudan bloğa koyabiliyor.",
-   "tarih": "2026-12-14T17:42:55.143Z"
-  },
-  {
-   "id": 2635,
-   "metin": "Fed'den Musalem, CNBC'ye verdiği röportajda faizlerin yükselmesi gerektiğini söyledi.",
-   "tarih": "2026-12-14T17:24:57.041Z"
-  },
-  {
-   "id": 2634,
-   "metin": "St. Louis Fed Başkanı Alberto Musalem, enflasyonu düşürmek için faiz artışlarının bahar boyunca sürmesi gerektiğini söyledi. Birkaç artırım daha görüyor.\n\nFed 9 Aralık'ta faizi yüzde 4,00-4,25 aralığına çıkarmıştı; Musalem bu yıl oy hakkı olmayan üyeler arasında. Minneapolis Fed Başkanı Neel Kashkari ise CBS'de kripto için \"gerçek bir kullanım alanı yok\" dedi.\n\nFaiz artışı beklentisi doları güçlendiriyor, güçlü dolar da Bitcoin'i (BTC) genellikle zorluyor. Bu etkinin ne kadar süreceğini ABD'nin faiz yükü belirler; yüksek faizi uzun süre taşımak zor.",
-   "tarih": "2026-12-14T16:48:39.340Z"
-  },
-  {
-   "id": 2633,
-   "metin": "Bottomline, Chainlink (LINK) anlaşmasıyla standart banka mesajları ile blockchain takası arasında bağlantı kurduğunu gösterdiğini söyledi. Şirketin raporu, bu özelliği canlı kullanımda uygulayan bir banka belirtmiyor.",
-   "tarih": "2026-12-14T16:03:12.242Z"
-  },
-  {
-   "id": 2632,
-   "metin": "Tom Lee, riskli varlıklardaki satış dalgasının “büyük ölçüde geride kaldığını” söylerken Bitmine 7.578 ETH daha aldı ve 121 milyon dolarlık hisse geri alımı yaptı.",
-   "tarih": "2026-12-14T14:47:33.843Z"
-  },
-  {
-   "id": 2631,
-   "metin": "⚠️ Cayman mahkemesi, BitMart'ın ana şirketinin yönetim kurulunun yetkilerini askıya aldı. Geçici tasfiye memurları müşteriler adına tutulan varlıkların denetimini devralabilecek.\n\nBitMart'ta varlığı olanlar için çekimler dondurulmuş durumda. Alacak talepleri de henüz kabul edilmiyor.",
-   "tarih": "2026-12-14T12:44:43.841Z"
-  },
-  {
-   "id": 2630,
-   "metin": "İsviçreli özel banka EFG Bank, Solana (SOL) üzerinde sınırlı kapsamlı pilotta ilk canlı tokenize işlemlerini yaptı: tokenize yapılandırılmış nota ve tokenize para piyasası fonu. Banka yaklaşık 238 milyar dolarlık müşteri varlığı yönetiyor.\n\nFireblocks cüzdan altyapısını, SBI Digital Markets token üretimini ve karşı taraf rolünü üstlendi. Tokenlar EFG'nin kontrolündeki cüzdana teslim edildi.\n\nRWA-xyz verisine göre Solana'daki stablecoin dışı gerçek dünya varlıkları temmuz sonundaki 3,7 milyar dolardan 4,438 milyar dolara çıktı.",
-   "tarih": "2026-12-14T12:02:04.242Z"
-  },
-  {
-   "id": 2629,
-   "metin": "Cardano'nun 520 milyon ADA'lık harcama planına karşı çıkanlar, destekleyenlerin karşısında 24'e bir oranında ağır basıyor.\n\nDelegeler toplam yaklaşık 31 milyon ADA tutarındaki dört talebi de değerlendiriyor. Daha kısa bir süre penceresi seçilirse ortalama çekim kapasitesi artacak.",
-   "tarih": "2026-12-14T10:27:15.742Z"
-  },
-  {
-   "id": 2628,
-   "metin": "⚠️ Kripto uygulaması Bamboo, gönüllü yönetim sürecine girdi ve para çekmeleri durdurdu. Risk altındaki kullanıcı fonu 18,4 milyon dolar.\n\nŞirket, bir hizmet sağlayıcının iflası ve piyasadaki düşüş yüzünden likidite sıkıntısı yaşıyor.",
-   "tarih": "2026-12-14T08:27:11.542Z"
-  },
-  {
-   "id": 2627,
-   "metin": "Bank of England'ın, İran savaşından kaynaklanan enflasyon risklerine karşı faizi yeniden artırması bekleniyor.",
-   "tarih": "2026-12-14T06:45:35.243Z"
   }
  ]
 }
