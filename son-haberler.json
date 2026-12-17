@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-17T16:52:15.808Z",
+ "guncelleme": "2026-12-17T21:05:36.822Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2693,
+   "metin": "ABD Başkanı Donald Trump, Fed Başkanı Warsh'tan şimdiye kadar hayal kırıklığına uğradığını söyledi. Faiz indirimlerinin borcun ödenmesine yardımcı olabileceğini de ekledi.",
+   "tarih": "2026-12-17T20:44:15.282Z"
+  },
+  {
+   "id": 2692,
+   "metin": "Bitcoin Perşembe öğleden sonra 46.200 dolar civarında işlem görüyor, Çarşamba kapanışına göre yaklaşık yüzde 5 yükseldi. Strategy (MSTR) ve Strive (ASST) hisseleri yaklaşık yüzde 10 arttı.\n\nABD borsaları çip öncülüğünde ikinci gün yükseldi, Nasdaq yüzde 3,8 kazandı.\n\nBitcoin'in (BTC) yüzde 5'lik artışı, bunun yaklaşık iki katı yükselen Strategy, Strive ve birkaç madencilik şirketinin gerisinde kaldı. Bitcoin 126.296 dolarlık zirvesinin hâlâ yaklaşık yüzde 63 altında.",
+   "tarih": "2026-12-17T19:42:22.083Z"
+  },
+  {
+   "id": 2691,
+   "metin": "Bitcoin (BTC) son 24 saatte yüzde 6,3 yükselerek 45.500 doların üzerine çıktı. Aynı sürede kripto türev piyasalarında en az 500 milyon dolarlık likidasyon yaşandı.",
+   "tarih": "2026-12-17T19:31:28.285Z"
+  },
+  {
+   "id": 2690,
+   "metin": "Eigen Labs, EIGEN tokenının planlı yeni basımına son vermek istiyor. Teklif yürürse stake etme (coin kilitleyip getiri alma) ödülleri yeni basılan EIGEN'le verilmeyecek, EigenLayer'ın Teşvik Komitesi'ndeki 60 milyona yakın token yakılacak.\n\nTeklif, Eigen Labs'in yapay zekâya doğru yön değiştirdiği bir dönemde geliyor.",
+   "tarih": "2026-12-17T18:04:28.484Z"
+  },
+  {
+   "id": 2689,
+   "metin": "ABD'de kripto lobi grupları, Kongre'nin Demokratlara geçmesinin ardından kapsamlı yasa yerine yeni vekilleri bilgilendirmeye ve iki partili destek kurmaya yöneldi.\n\nUzun süredir kripto eleştirmeni olan Senatör Elizabeth Warren Senato Bankacılık Komitesi'ne, Temsilci Maxine Waters Meclis Finansal Hizmetler Komitesi'ne başkanlık edecek. CLARITY yasası Eylül'de Senato'da takılmıştı.\n\nKongre'ye en az 117 yeni vekil girecek; gruplar onları \"boş sayfa\" olarak görüyor.",
+   "tarih": "2026-12-17T17:53:17.882Z"
+  },
   {
    "id": 2688,
    "metin": "Drift'in 285 milyon dolarlık hack sonrası toparlanma girişimi tutmadı. Saldırıdan zarar gören kullanıcılar dolar başına bir sent geri almaya mahkûm görünüyor.\n\nVelocity'ye göre işlem gelirleri ortak ödemelerini hiç açmadı. Drift'in alacak havuzu bu yüzden yalnızca vakfın geri alabileceği çalıntı fonlara bağlı kaldı.",
@@ -76,31 +101,6 @@
    "id": 2674,
    "metin": "Avrupa Merkez Bankası (ECB) faizi yeniden artıracak, yatırımcılar ise 2027'ye bakıyor.",
    "tarih": "2026-12-16T23:46:00.983Z"
-  },
-  {
-   "id": 2673,
-   "metin": "Trump ailesinin World Liberty Financial (WLFI), Trump Media (DJT) ve American Bitcoin (BTC) (ABTC) paylarının değeri 8 Aralık'a kadar yaklaşık yüzde 88 eridi. CNBC'ye göre kâğıt üstü kayıp 4 milyar dolara yakın.\n\nToplam değer 4,5 milyar dolardan 540 milyon dolara indi.\n\nKayıp kâğıt üstünde kalıyor; Trump 2025'te kripto kaynaklı yaklaşık 1,4 milyar dolar gelir bildirdi. WLFI'nin stablecoin'i USD1'in dolaşımdaki arzı ise eylül sonundan 8 Aralık'a yarıdan fazla azalıp 2,1 milyar dolara indi.",
-   "tarih": "2026-12-16T20:48:45.294Z"
-  },
-  {
-   "id": 2672,
-   "metin": "İngiltere, Avrupa ve Japonya merkez bankalarının perşembe günü 15 saat içinde faiz artırması bekleniyor. Üçü de artırırsa tek günde ilk üçlü artırım olacak.\n\nECB ve Japonya'da artırım neredeyse kesin. İngiltere'de Bloomberg'in sorduğu 47 ekonomistin 30'u artırım, kalanı değişiklik bekliyor; rekoru bozabilecek tek banka bu.\n\nYenle borçlanıp yurt dışında varlık alma işlemlerinin ana ülkesi Japonya. Tokyo'nun artırımı üçlünün en ağır halkası; yen borcu pahalandıkça pozisyonlar kapanıp kripto ve borsada satışa dönebilir.",
-   "tarih": "2026-12-16T20:05:25.994Z"
-  },
-  {
-   "id": 2671,
-   "metin": "Chainlink (LINK), New York Borsası'nın (NYSE) gerçek zamanlı hisse ve ETF verisini zincir üzerine taşıdığını paylaştı. LINK ise zirvesinin hâlâ yaklaşık yüzde 70 altında.\n\nAMBCrypto, entegrasyonun tahmini 30 trilyon dolarlık bir piyasaya kapı açtığını yazıyor. 15 Aralık'ta Goldman Sachs, CME Group, Coinbase ve Circle, CFTC ile 7/24 işlemi görüştü.\n\nKullanım büyürken LINK fiyatı bunu yansıtmıyor. AMBCrypto'ya göre ağ etkinliği ve LINK talebi artarsa toparlanma desteklenebilir.",
-   "tarih": "2026-12-16T19:45:11.095Z"
-  },
-  {
-   "id": 2670,
-   "metin": "Kripto borsası Gemini, faizli borçlanma ihracıyla 50 milyon dolara kadar fon toplamak istiyor. Yatırımcıların geri ödeme talepleri için gerekirse Bitcoin (BTC) ve öteki dijital varlıkları satabileceğini bildirdi.\n\nSEC'e sunulan belgeye göre gelir margin kredisine ve genel kurumsal ihtiyaçlara gidecek. Gemini yeterli sermayesi olduğunu söylüyor.\n\n30 Eylül'de serbest dijital varlıkları 51,2 milyon dolardı, toplam varlıklarının yüzde 3'ü. Teklifin üst sınırı piyasa değerinin yaklaşık yüzde 37'sine denk.",
-   "tarih": "2026-12-16T19:24:54.423Z"
-  },
-  {
-   "id": 2669,
-   "metin": "Polygon (POL) ağındaki çatallanma (fork), yaklaşık 70,5 milyon POL'un kurtarılmasını sağladı.\n\nSalvador, 14 Aralık'ta engellenmiş beş adrese kod yükledi. İki işlem, iki gün sonra bu adreslerdeki POL'u Polymarket ve Binance'in kurtarma cüzdanlarına gönderdi.",
-   "tarih": "2026-12-16T19:02:43.194Z"
   }
  ]
 }
