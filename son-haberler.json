@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-16T23:31:17.310Z",
+ "guncelleme": "2026-12-17T03:28:12.166Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2674,
+   "metin": "Avrupa Merkez Bankası (ECB) faizi yeniden artıracak, yatırımcılar ise 2027'ye bakıyor.",
+   "tarih": "2026-12-16T23:46:00.983Z"
+  },
   {
    "id": 2673,
    "metin": "Trump ailesinin World Liberty Financial (WLFI), Trump Media (DJT) ve American Bitcoin (BTC) (ABTC) paylarının değeri 8 Aralık'a kadar yaklaşık yüzde 88 eridi. CNBC'ye göre kâğıt üstü kayıp 4 milyar dolara yakın.\n\nToplam değer 4,5 milyar dolardan 540 milyon dolara indi.\n\nKayıp kâğıt üstünde kalıyor; Trump 2025'te kripto kaynaklı yaklaşık 1,4 milyar dolar gelir bildirdi. WLFI'nin stablecoin'i USD1'in dolaşımdaki arzı ise eylül sonundan 8 Aralık'a yarıdan fazla azalıp 2,1 milyar dolara indi.",
@@ -96,11 +101,6 @@
    "id": 2655,
    "metin": "ABD, Myanmar'daki kripto dolandırıcılığı davasında Laos Mobile'a yaptırım uyguladı. Savcılar, Wu Huagang'ın sınır ötesi kablolar ve kullanıcıların konumunu gizleyen hizmetlerle Tai Chang yerleşkesini çevrimiçi tuttuğunu öne sürüyor.",
    "tarih": "2026-12-15T20:05:32.895Z"
-  },
-  {
-   "id": 2654,
-   "metin": "Office of the Comptroller of the Currency (OCC), GENIUS Yasası uyarınca stablecoin ihraççılarının rezervde tek karşı tarafa bağlı payını 18 Ocak 2027'den itibaren genel olarak yüzde 40'la sınırlayacak.\n\nEkimde Circle, USDC rezervinin yüzde 83,6'sını BlackRock'un yönettiği tek fonda, SoFi ise yüzde 93,6'sını Fed'de tutuyordu. Doğrudan tutulan ABD tahvilleri sınırın dışında.\n\nCircle 10 milyar dolarlık rezervi tahvile kaydırırsa yılda 14 milyon dolar ek gelir elde edebilir. SoFi rezerv gelirinin düşebileceği uyarısını yatırımcılara yaptı.",
-   "tarih": "2026-12-15T19:26:06.393Z"
   }
  ]
 }
