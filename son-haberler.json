@@ -1,7 +1,52 @@
 {
- "guncelleme": "2026-12-17T10:25:48.515Z",
+ "guncelleme": "2026-12-17T16:52:15.808Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2688,
+   "metin": "Drift'in 285 milyon dolarlık hack sonrası toparlanma girişimi tutmadı. Saldırıdan zarar gören kullanıcılar dolar başına bir sent geri almaya mahkûm görünüyor.\n\nVelocity'ye göre işlem gelirleri ortak ödemelerini hiç açmadı. Drift'in alacak havuzu bu yüzden yalnızca vakfın geri alabileceği çalıntı fonlara bağlı kaldı.",
+   "tarih": "2026-12-17T16:47:30.182Z"
+  },
+  {
+   "id": 2687,
+   "metin": "Bank of England faizi yüzde 4'te sabit bıraktı. Kurulda oylama 5-4 bitti, dört üye yüzde 4,25'e artırım istedi. Piyasa yaklaşık yüzde 80 artırım fiyatlıyordu; sterlin avroya karşı iki ayın en düşüğüne indi.\n\nFed 9 Aralık'ta faizi artırmıştı. Banka, şubatta yeni artırım yapabileceğini bildirdi.\n\nJaponya Merkez Bankası cuma günü karar açıklayacak; ekonomistler yüzde 1,25'ten 1,50'ye artırım bekliyor. Ucuz yenle borçlanıp getirisi yüksek varlık alanlar pozisyon kapatırsa hisse, metal ve kripto satılabilir.",
+   "tarih": "2026-12-17T15:10:48.685Z"
+  },
+  {
+   "id": 2686,
+   "metin": "Chainalysis'e göre kripto hırsızlığı 2026'da iki katından fazla artarak rekor 10 milyar dolara ulaştı. Kuzey Kore bağlantılı olduğundan şüphelenilen bilgisayar korsanları 41 saldırıyla yaklaşık 8 milyar dolar çaldı.\n\nEkim'deki 6,4 milyar dolarlık Binance saldırısı yıllık toplam kaybın yaklaşık yüzde 65'ini oluşturdu.\n\nChainalysis, yeni yapay zekâ modellerinin çıkışından sonra kod kaynaklı saldırıların sıklaştığını, yapay zekânın bunda payı olabileceğini söyledi.",
+   "tarih": "2026-12-17T14:46:11.882Z"
+  },
+  {
+   "id": 2685,
+   "metin": "ABD'de haftalık işsizlik maaşı başvuruları beklentilerin aksine 181.000'e geriledi. Çalışma Bakanlığı'na göre 12 Aralık'ta biten haftada başvurular, önceki haftanın revize edilen 195.000 düzeyinden 14.000 azaldı.\n\nEkonomistler başvuruların 195.000'e çıkmasını bekliyordu. Önceki haftanın rakamı ilk açıklamada 193.000 olarak görünmüştü.",
+   "tarih": "2026-12-17T14:09:03.082Z"
+  },
+  {
+   "id": 2684,
+   "metin": "Justin Drake, Ethereum (ETH) Foundation araştırmacılarının eliptik eğri kriptografisine yönelik \"çok daha yıkıcı\" bir saldırı tespit ettiğini söyledi.",
+   "tarih": "2026-12-17T13:45:09.184Z"
+  },
+  {
+   "id": 2683,
+   "metin": "İran, ABD yaptırımlarını aşmak için milyarlarca dolarlık altın kullanıyor. Altın Tahran için mali bir can simidi: Merkez Bankası, askeri finansörler ve dini liderle bağlantılı şirketler bu madeni toplu hâlde ithal ediyor.",
+   "tarih": "2026-12-17T12:23:41.199Z"
+  },
+  {
+   "id": 2682,
+   "metin": "Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) brüt rezervleri 22 Ekim'den bu yana 21,9 milyar dolar azalarak 4 Aralık itibarıyla 140,2 milyar dolara geriledi. Para Politikası Kurulu'nun toplantı özeti bunu aktardı.\n\nTürkiye'nin 5 yıllık kredi risk primi (CDS) 21 Ekim'den bu yana artarak 9 Aralık itibarıyla 284 baz puana çıktı. Önceki toplantı haftasından 4 Aralık'a kadar 3,5 milyar dolar net portföy çıkışı oldu; 3,1 milyar doları hisse senedi piyasasından gitti.",
+   "tarih": "2026-12-17T12:05:07.584Z"
+  },
+  {
+   "id": 2681,
+   "metin": "Kripto çöküşü, agresif bitcoin (BTC) bahisleri nedeniyle Trump destekli şirketleri cezalandırdı.",
+   "tarih": "2026-12-17T11:46:39.484Z"
+  },
+  {
+   "id": 2680,
+   "metin": "Avrupa Birliği Rusya'ya yönelik 22. yaptırım paketini kabul etti. Paket Kırgızistan'daki kripto platformlarıyla işlemleri yasaklıyor, A7A5 stablecoin'inin arkasındaki A7 ağına bağlı kripto şirketlerini hedef alıyor.\n\nAvrupa Birliği Konseyi perşembe günü duyurdu: cüzdan sağlayıcıları da kapsamda. A7A5 işlemleri Ekim 2025'te 19. pakette yasaklanmıştı. Yaptırımlar üç yıl uzatıldı, Rus kripto altyapısını destekleyenler için yeni ölçüt geldi.",
+   "tarih": "2026-12-17T11:06:55.483Z"
+  },
   {
    "id": 2679,
    "metin": "Güney Koreli Upbit borsasının işlem desteği verdiği Notcoin (NOT) gün içinde zirvede yüzde 140,86 yükseldi. Aeon (AEON) yüzde 38,75, Cookie DAO (COOKIE) yüzde 10,36 arttı.\n\nNotcoin 24 saatte yaklaşık yüzde 57 artışta. Upbit doğrulama nedeniyle başlangıcı erteledi; Notcoin 15.00 KST'de, diğer ikisi 17.00 KST'de açıldı.\n\nWon piyasası yalnız Notcoin'e açıldı, diğer ikisi BTC ve USDT çiftleriyle listelendi; en sert hareket de Notcoin'de geldi. Düşük piyasa değerli tokenlarda ilk alımdan sonra düzeltme olabilir.",
@@ -56,51 +101,6 @@
    "id": 2669,
    "metin": "Polygon (POL) ağındaki çatallanma (fork), yaklaşık 70,5 milyon POL'un kurtarılmasını sağladı.\n\nSalvador, 14 Aralık'ta engellenmiş beş adrese kod yükledi. İki işlem, iki gün sonra bu adreslerdeki POL'u Polymarket ve Binance'in kurtarma cüzdanlarına gönderdi.",
    "tarih": "2026-12-16T19:02:43.194Z"
-  },
-  {
-   "id": 2668,
-   "metin": "ABD'de imalat üretimi kasım ayında geriledi.",
-   "tarih": "2026-12-16T18:49:36.197Z"
-  },
-  {
-   "id": 2667,
-   "metin": "Merkeziyetsiz finans protokolü Aave (AAVE), Base ağında yedi Coinbase hisse tokenını teminat olarak ekledi. Uygun kullanıcılar bu tokenları yatırıp USDC borcu alabilecek. Piyasanın toplam borçlanma sınırı 21 milyon USDC olarak kalıyor.",
-   "tarih": "2026-12-16T17:45:50.794Z"
-  },
-  {
-   "id": 2666,
-   "metin": "TON ağında Gram Wallet ve My Wallet, isteğe bağlı kuantum sonrası (kuantum bilgisayarlara dayanıklı) yedek anahtarları canlı ağa kaydedebiliyor. Transfer onaylamak için kullanılan anahtarlar değişmedi.\n\nSıradaki adım doğrulayıcı (validator) araçları.",
-   "tarih": "2026-12-16T16:23:41.793Z"
-  },
-  {
-   "id": 2665,
-   "metin": "Paribu, Zilliqa (ZIL) ağındaki güncellemeye (hard fork) destek verecek. 17.12.2026 saat 18.00'den itibaren ZIL yatırma ve çekme işlemlerini geçici olarak durduracak.\n\nGüncelleme 18.12.2026 saat 16.00'da planlanıyor. ZIL, Ethereum (ETH) (ERC-20) ağına 1:1 oranında taşınacak.\n\nZilliqa ana ağından yatırma ve çekme kalıcı olarak kapanacak. Taşıma bitince bu işlemler Ethereum ağından yeniden açılacak. Alım satım kesintisiz sürecek. Paribu, bakiyelerin aynı miktarda korunacağını ve kullanıcıdan işlem gerekmediğini bildirdi.",
-   "tarih": "2026-12-16T15:08:18.285Z"
-  },
-  {
-   "id": 2664,
-   "metin": "Hollanda Senatosu (Eerste Kamer) Salı günü yeni servet vergisi sistemini kabul etti. 2029'dan itibaren kişisel cüzdandaki Bitcoin (BTC) ve öteki kripto varlıkların yıllık değer artışı, satılmasa bile vergilenecek.\n\nHisse, tahvil ve gayrimenkulde vergi, kazanç satışla gerçekleşince alınacak. Hükümet kriptoyu 2030'dan itibaren bu sisteme almayı planlıyor, ancak bunun için ayrı bir tasarı gerekiyor.\n\nHükümete göre kripto fon payı olarak tutulursa satışta vergilenir. Cüzdanda tutan ise hiçbir şey satmadığı yıl da vergi ödeyebilir.",
-   "tarih": "2026-12-16T14:28:04.495Z"
-  },
-  {
-   "id": 2663,
-   "metin": "Franklin Templeton, stablecoin ihraççılarına rezerv olacak yeni fonunda XRP Ledger'ı destekleyeceği ağlar arasına aldı. Şirket 14 Aralık'ta ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) ön izahname sundu.\n\nFonun ana ağı Stellar (XLM). Yatırımcılar XRP Ledger ve Ethereum'u (ETH) kullanmak için onay istemek zorunda; Ethereum'daki en düşük yatırım tutarı XRP Ledger'dakinin 10.000 katı.\n\nFon XRP almayacak; XRP yalnızca ağ ücretleri ve hesap rezervi için gerekecek. Fon yalnızca kurumsal yatırımcılara açık.",
-   "tarih": "2026-12-16T13:25:44.394Z"
-  },
-  {
-   "id": 2662,
-   "metin": "Core Lightning, Bitcoin (BTC) ağında düğüm işleten kullanıcıları yazılımını güncellemeye çağırdı. 15 Aralık'ta çıkan bakım sürümü, v26.12'deki düzeltmelerin aynısını taşıyor.\n\nSürüm, yazılımla birlikte gelen Validating Lightning Signer'ı da koruyor.",
-   "tarih": "2026-12-16T12:22:38.288Z"
-  },
-  {
-   "id": 2661,
-   "metin": "Wall Street'teki aracı kurumlar, enflasyonun sürdüğünü gerekçe göstererek Fed'in 2027'de faiz artırmasını bekliyor.",
-   "tarih": "2026-12-16T12:04:28.694Z"
-  },
-  {
-   "id": 2660,
-   "metin": "Curve Finance, Block Oracle'a Chainlink'i (LINK) ekleyerek LayerZero ile birlikte çalışmasını sağladı.\n\nProje, Chainlink ile LayerZero arasında görüş ayrılığı çıkarsa çözmek için üçte ikili (2-of-3) bir düzen seçti. Düzenin içinde Curve Emergency DAO da yer alıyor.",
-   "tarih": "2026-12-16T11:03:41.194Z"
   }
  ]
 }
