@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-17T03:28:12.166Z",
+ "guncelleme": "2026-12-17T10:25:48.515Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2679,
+   "metin": "Güney Koreli Upbit borsasının işlem desteği verdiği Notcoin (NOT) gün içinde zirvede yüzde 140,86 yükseldi. Aeon (AEON) yüzde 38,75, Cookie DAO (COOKIE) yüzde 10,36 arttı.\n\nNotcoin 24 saatte yaklaşık yüzde 57 artışta. Upbit doğrulama nedeniyle başlangıcı erteledi; Notcoin 15.00 KST'de, diğer ikisi 17.00 KST'de açıldı.\n\nWon piyasası yalnız Notcoin'e açıldı, diğer ikisi BTC ve USDT çiftleriyle listelendi; en sert hareket de Notcoin'de geldi. Düşük piyasa değerli tokenlarda ilk alımdan sonra düzeltme olabilir.",
+   "tarih": "2026-12-17T10:02:17.683Z"
+  },
+  {
+   "id": 2678,
+   "metin": "Charles Hoskinson, Cardano (ADA) yöneticilerinin ADA sahiplerini zenginleştirerek kendilerinin de zenginleşmesini istiyor. Önerisinde Intersect çevresinde kurulacak yeni bir vakıf markanın hakkını devralıyor.\n\nÇekimleri yine Cardano'nun zincir üstü seçmenleri onaylayacak.",
+   "tarih": "2026-12-17T09:02:40.584Z"
+  },
+  {
+   "id": 2677,
+   "metin": "Chainalysis, yaklaşık bir haftada kuantuma açık adreslerden 30 milyar doları aşan Bitcoin'in (BTC) taşındığını izledi. İşlem sayısı 610.000'i geçti; açık adreslerdeki Bitcoin payı yüzde 35,9'dan yüzde 33'e indi.\n\nOn Bitcoin çekirdek geliştiricisi kuantum sonrası imza taslağı yayımladı; taslak 72 saatte üçüncü sürüme ulaştı.\n\nUzun süredir hareketsiz kalmış, kuantuma açık coinlerin yalnız yüzde 3'ü doğrudan borsaya gitti. KuCoin Ventures akışı panik satışı değil, güvenlik amaçlı saklama değişikliği olarak okuyor.",
+   "tarih": "2026-12-17T08:03:26.384Z"
+  },
+  {
+   "id": 2676,
+   "metin": "Notcoin (NOT), Upbit'in won ile işlem için yaptığı listeleme duyurusundan yaklaşık üç saat sonra Binance'te hâlâ yüzde 113 yukarıdaydı. Bitcoin (BTC) aynı sürede yüzde 0,46 yükseldi.",
+   "tarih": "2026-12-17T06:26:53.582Z"
+  },
+  {
+   "id": 2675,
+   "metin": "Evernorth (XRPN), 30 Kasım itibarıyla kasasında 500 milyondan fazla XRP tuttuğunu 15 Aralık'ta açıkladı. Nasdaq'ta işlem gören şirket, kasanın bir bölümünü daha önce duyurduğu ortaklarla getiri elde etmek için yönetmeye başladı.\n\nŞirketin birleşme kapanışındaki kasası yaklaşık 473 milyon XRP'ydi. Nasdaq'a 12 Ekim'de çıktığından beri yaklaşık 25 milyon token eklendi.\n\nXRP Ledger'da borç verme şirket için ek bir yol olacak, ancak gereken iki güncelleme 14 Aralık itibarıyla doğrulayıcı onayı bekliyordu.",
+   "tarih": "2026-12-17T05:04:25.885Z"
+  },
   {
    "id": 2674,
    "metin": "Avrupa Merkez Bankası (ECB) faizi yeniden artıracak, yatırımcılar ise 2027'ye bakıyor.",
@@ -76,31 +101,6 @@
    "id": 2660,
    "metin": "Curve Finance, Block Oracle'a Chainlink'i (LINK) ekleyerek LayerZero ile birlikte çalışmasını sağladı.\n\nProje, Chainlink ile LayerZero arasında görüş ayrılığı çıkarsa çözmek için üçte ikili (2-of-3) bir düzen seçti. Düzenin içinde Curve Emergency DAO da yer alıyor.",
    "tarih": "2026-12-16T11:03:41.194Z"
-  },
-  {
-   "id": 2659,
-   "metin": "Birleşik Krallık bankası Lloyds, mevduatlarını blokzincire taşıyıp fon işlemlerinin takasında kullanıyor. 7 Aralık'ta başlayan uygulamada seçilmiş şirket ve kurumlar para piyasası fonu paylarını alıp satıyor; ödeme ve teslimat birlikte yapılıyor.",
-   "tarih": "2026-12-16T10:26:07.895Z"
-  },
-  {
-   "id": 2658,
-   "metin": "Arcus, dYdX'in Trader Insurance Fund'ından 2 milyon dolar çekilmesini istiyor. Çekim gerçekleşirse fonun 16 Aralık bakiyesinin neredeyse dörtte biri çıkmış olacak.\n\nŞu an açık olan oylama bu talebi değil, ayrı bir 3 milyon USDC'lik hazine katkısını kapsıyor.",
-   "tarih": "2026-12-16T08:02:57.394Z"
-  },
-  {
-   "id": 2657,
-   "metin": "Cathie Wood'un yönettiği Ark Invest, ARKK ETF'i üzerinden salı günü 8,1 milyon dolarlık Coinbase ve 8,1 milyon dolarlık Circle hissesi aldı. İki hisse de yeni 52 haftalık dip seviyesini gördü.",
-   "tarih": "2026-12-16T06:44:20.093Z"
-  },
-  {
-   "id": 2656,
-   "metin": "Binance, BYD Company Limited, GigaDevice Semiconductor Inc ve Pop Mart International Group Ltd hisse senetlerine dayalı yeni bStocks işlem çiftlerini Spot ve Convert platformlarında işleme açtı.",
-   "tarih": "2026-12-16T05:02:59.393Z"
-  },
-  {
-   "id": 2655,
-   "metin": "ABD, Myanmar'daki kripto dolandırıcılığı davasında Laos Mobile'a yaptırım uyguladı. Savcılar, Wu Huagang'ın sınır ötesi kablolar ve kullanıcıların konumunu gizleyen hizmetlerle Tai Chang yerleşkesini çevrimiçi tuttuğunu öne sürüyor.",
-   "tarih": "2026-12-15T20:05:32.895Z"
   }
  ]
 }
