@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-18T17:50:16.609Z",
+ "guncelleme": "2026-12-18T21:50:01.556Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2709,
+   "metin": "IRS, yabancı yatırımcıların stake etme (coin kilitleyip getiri alma) ödüllerindeki vergi kesintisini geçici olarak hafifletti. Ödemeyi yapanlar, şartları sağlayan ödülleri belirli ABD stopaj kuralları için yurt dışı kaynaklı gelir sayıp ilgili bildirim formuna yazmayabilecek.",
+   "tarih": "2026-12-18T20:45:06.440Z"
+  },
+  {
+   "id": 2708,
+   "metin": "Bloomberg, CITA Lab'ı Binance'e yönelik 6,3 milyar dolarlık saldırıyla ilişkilendirdi. Binance Bloomberg'e, sahte işverenin mühendislerinden birini hedef aldığını söyledi.\n\nFBI, CITA Lab'ı işe alım dolandırıcılığı uyarısında adıyla andı. Uyarıda Binance'ten söz edilmiyordu.",
+   "tarih": "2026-12-18T19:47:36.840Z"
+  },
+  {
+   "id": 2707,
+   "metin": "Lido DAO'dan 2.038 Ethereum (ETH) karşılaması istendi. Talep, bildirilen bir kurtarma işleminin ardından geldi. Zincir üstü kayıtlara göre blok ödemesi Lido'nun stake ödüllerine girdi.\n\nTalebi yapan, token sahiplerinin DAO kasasından ayrı bir ödemeyi değerlendirmesini istiyor.",
+   "tarih": "2026-12-18T19:10:33.640Z"
+  },
+  {
+   "id": 2706,
+   "metin": "Cleveland Fed Başkanı Beth Hammack, Fed'in enflasyonu yüzde 2'ye indirmek için 2027'de faizi birkaç kez daha artırması gerekeceğini söyledi.\n\nFed 9 Aralık'ta faizi oybirliğiyle 25 baz puan artırmıştı. Chicago Fed Başkanı Austan Goolsbee, enerji kaynaklı enflasyonun zayıfladığını, veri merkezi talebinin ise fiyatları ısıttığını söyledi.\n\nGoolsbee'in işaret ettiği kalem petrolden gelmiyor; petrol gerilese de bu enflasyon çabuk geçmeyebilir. Faiz beklentisi yükseldiğinde kripto, ABD borsalarıyla birlikte satış görür.",
+   "tarih": "2026-12-18T18:44:19.840Z"
+  },
+  {
+   "id": 2705,
+   "metin": "Bybit, AB yaptırımlarının ardından KuCoin Global ile transferleri yasakladı. Kısıtlama Bybit'in AB ve global platformlarında hemen yürürlüğe girdi.\n\nBybit, transferin iki yönde de hesabın kısıtlanmasına ya da kapatılmasına yol açabileceği uyarısında bulundu.",
+   "tarih": "2026-12-18T18:29:07.038Z"
+  },
   {
    "id": 2704,
    "metin": "Ethereum (ETH) ağı, Glamsterdam güncellemesi için 26 Ocak tarihini belirledi. Güncellemenin teknik şartnameleri yayımlandı.\n\nAğı çalıştıran node işletmecilerinin hâlâ uyumlu yazılıma ihtiyacı var. Ethereum Foundation, uygulama ekiplerine güncelleme devreye girmeden önce yeni gas (işlem ücreti) kurallarını test etmelerini öneriyor.",
@@ -76,31 +101,6 @@
    "id": 2690,
    "metin": "Eigen Labs, EIGEN tokenının planlı yeni basımına son vermek istiyor. Teklif yürürse stake etme (coin kilitleyip getiri alma) ödülleri yeni basılan EIGEN'le verilmeyecek, EigenLayer'ın Teşvik Komitesi'ndeki 60 milyona yakın token yakılacak.\n\nTeklif, Eigen Labs'in yapay zekâya doğru yön değiştirdiği bir dönemde geliyor.",
    "tarih": "2026-12-17T18:04:28.484Z"
-  },
-  {
-   "id": 2689,
-   "metin": "ABD'de kripto lobi grupları, Kongre'nin Demokratlara geçmesinin ardından kapsamlı yasa yerine yeni vekilleri bilgilendirmeye ve iki partili destek kurmaya yöneldi.\n\nUzun süredir kripto eleştirmeni olan Senatör Elizabeth Warren Senato Bankacılık Komitesi'ne, Temsilci Maxine Waters Meclis Finansal Hizmetler Komitesi'ne başkanlık edecek. CLARITY yasası Eylül'de Senato'da takılmıştı.\n\nKongre'ye en az 117 yeni vekil girecek; gruplar onları \"boş sayfa\" olarak görüyor.",
-   "tarih": "2026-12-17T17:53:17.882Z"
-  },
-  {
-   "id": 2688,
-   "metin": "Drift'in 285 milyon dolarlık hack sonrası toparlanma girişimi tutmadı. Saldırıdan zarar gören kullanıcılar dolar başına bir sent geri almaya mahkûm görünüyor.\n\nVelocity'ye göre işlem gelirleri ortak ödemelerini hiç açmadı. Drift'in alacak havuzu bu yüzden yalnızca vakfın geri alabileceği çalıntı fonlara bağlı kaldı.",
-   "tarih": "2026-12-17T16:47:30.182Z"
-  },
-  {
-   "id": 2687,
-   "metin": "Bank of England faizi yüzde 4'te sabit bıraktı. Kurulda oylama 5-4 bitti, dört üye yüzde 4,25'e artırım istedi. Piyasa yaklaşık yüzde 80 artırım fiyatlıyordu; sterlin avroya karşı iki ayın en düşüğüne indi.\n\nFed 9 Aralık'ta faizi artırmıştı. Banka, şubatta yeni artırım yapabileceğini bildirdi.\n\nJaponya Merkez Bankası cuma günü karar açıklayacak; ekonomistler yüzde 1,25'ten 1,50'ye artırım bekliyor. Ucuz yenle borçlanıp getirisi yüksek varlık alanlar pozisyon kapatırsa hisse, metal ve kripto satılabilir.",
-   "tarih": "2026-12-17T15:10:48.685Z"
-  },
-  {
-   "id": 2686,
-   "metin": "Chainalysis'e göre kripto hırsızlığı 2026'da iki katından fazla artarak rekor 10 milyar dolara ulaştı. Kuzey Kore bağlantılı olduğundan şüphelenilen bilgisayar korsanları 41 saldırıyla yaklaşık 8 milyar dolar çaldı.\n\nEkim'deki 6,4 milyar dolarlık Binance saldırısı yıllık toplam kaybın yaklaşık yüzde 65'ini oluşturdu.\n\nChainalysis, yeni yapay zekâ modellerinin çıkışından sonra kod kaynaklı saldırıların sıklaştığını, yapay zekânın bunda payı olabileceğini söyledi.",
-   "tarih": "2026-12-17T14:46:11.882Z"
-  },
-  {
-   "id": 2685,
-   "metin": "ABD'de haftalık işsizlik maaşı başvuruları beklentilerin aksine 181.000'e geriledi. Çalışma Bakanlığı'na göre 12 Aralık'ta biten haftada başvurular, önceki haftanın revize edilen 195.000 düzeyinden 14.000 azaldı.\n\nEkonomistler başvuruların 195.000'e çıkmasını bekliyordu. Önceki haftanın rakamı ilk açıklamada 193.000 olarak görünmüştü.",
-   "tarih": "2026-12-17T14:09:03.082Z"
   }
  ]
 }
