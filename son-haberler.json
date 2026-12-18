@@ -1,7 +1,47 @@
 {
- "guncelleme": "2026-12-18T12:28:23.154Z",
+ "guncelleme": "2026-12-18T17:50:16.609Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2704,
+   "metin": "Ethereum (ETH) ağı, Glamsterdam güncellemesi için 26 Ocak tarihini belirledi. Güncellemenin teknik şartnameleri yayımlandı.\n\nAğı çalıştıran node işletmecilerinin hâlâ uyumlu yazılıma ihtiyacı var. Ethereum Foundation, uygulama ekiplerine güncelleme devreye girmeden önce yeni gas (işlem ücreti) kurallarını test etmelerini öneriyor.",
+   "tarih": "2026-12-18T17:28:43.952Z"
+  },
+  {
+   "id": 2703,
+   "metin": "Ethereum (ETH), Hegotá güncellemesi için kuantum sonrası hesap geçişini programına aldı. Kullanıcılar adreslerini değiştirmeden, orijinal anahtarın işlemleri onaylama yetkisini protokol düzeyinde iptal etmeyi seçebilir.\n\nHegotá için ana ağda (mainnet) devreye alma tarihi henüz yok.\n\nBugün bu şifreyi kıracak bir kuantum bilgisayar yok; tehdit yaklaştığında Ethereum, bankaların yaptığı gibi yeni imza sistemine geçer. Adres değişmeden eski anahtarı devre dışı bırakma seçeneği, bu geçişin kullanıcıya yükünü azaltır.",
+   "tarih": "2026-12-18T17:06:16.140Z"
+  },
+  {
+   "id": 2702,
+   "metin": "Denizcilik güvenlik kaynakları 24 saatte en az sekiz tankerin vurulmasından İran'ı sorumlu tuttu; savaşın başından beri tek günde en çok saldırı bu. WTI haftalık yaklaşık yüzde 5 kazanç yolunda.\n\nBasra yakınında iki tanker dronla vuruldu, Fujairah açıklarında en az iki tanker daha hasar gördü. İran yorum yapmadı.\n\nPetroldeki düşüş enflasyon verilerine gecikmeli yansıdığından, haftanın başındaki dip seviyeden dönüş sonraki verilerdeki düşük petrol etkisini küçültebilir.",
+   "tarih": "2026-12-18T15:28:47.970Z"
+  },
+  {
+   "id": 2701,
+   "metin": "Bittensor (TAO), doğrulayıcılarını kuantum sonrası imzalara geçirdi; acil durum anahtarını beş dakikadan kısa sürede devreye alabiliyor.",
+   "tarih": "2026-12-18T15:04:36.541Z"
+  },
+  {
+   "id": 2700,
+   "metin": "Bitcoin ETF'lerinden altı günde 1,15 milyar dolar çıkış oldu, Ethereum (ETH) ETF'lerine ise yeni para girdi. BlackRock'ın Ether fonu ETHA, Perşembe günkü net Ether ETF girişinin neredeyse tamamını topladı.\n\nBlackRock'ın Bitcoin (BTC) fonu aynı gün net çıkış kaydetti.",
+   "tarih": "2026-12-18T14:50:38.842Z"
+  },
+  {
+   "id": 2699,
+   "metin": "Japonya Merkez Bankası politika faizini yüzde 1,25 civarından yüzde 1,5 civarına çıkardı. Karar 7-2 oyla geldi ve yılın üçüncü artırımı oldu.\n\nBBC'ye göre banka 1989'dan beri ilk kez bir yılda üç kez artırım yaptı. Yeni oran Nisan 1995'ten beri en yüksek düzeyde.\n\nKarardan sonra yen dolar karşısında zayıfladı, dolar endeksi de yükseldi. Faiz farkı kapandıkça doların üstünlüğü azalır, ama Tokyo'nun tek bir artırımı bu farkı kapatmaya yetmedi.",
+   "tarih": "2026-12-18T14:27:16.043Z"
+  },
+  {
+   "id": 2698,
+   "metin": "Starknet (STRK) Foundation, doğrulayıcılara (validator) verdiği stake delegasyonlarını büyütmeyi planlıyor. Programdaki mevcut doğrulayıcılar yeniden başvuru yapmak zorunda kalacak.\n\nSeçilen doğrulayıcılar, kendilerine stake eden kullanıcıların stake ödüllerinin yüzde 15'ine kadarını alabilir.",
+   "tarih": "2026-12-18T13:24:24.540Z"
+  },
+  {
+   "id": 2697,
+   "metin": "Japonya'da faiz yüzde 1,5'e ulaştı. CryptoSlate'e göre Bitcoin (BTC) için asıl risk faizin kendisinden çok güçlenen bir yen olabilir.\n\nYüksek faiz yeniden finansman maliyetini artırabilir. Güçlü yen ise kur riskine karşı korunmamış borcun dolar cinsinden geri ödeme maliyetini daha erken yükseltebilir.",
+   "tarih": "2026-12-18T12:48:29.239Z"
+  },
   {
    "id": 2696,
    "metin": "Solana (SOL), kripto borsalarındaki mevduatları gelecekteki kuantum saldırılarına karşı korumak için hızla çalışıyor.\n\nÖnerilen doğrulayıcı oylaması, nitelikli bir kanıt taşıyan blokları ve doğrulanmış önceki bloklarını kapsayacak. Yeni yatırılan varlıklar için ise güvenli imza ve çalışan bir ağ yine gerekecek.",
@@ -61,46 +101,6 @@
    "id": 2685,
    "metin": "ABD'de haftalık işsizlik maaşı başvuruları beklentilerin aksine 181.000'e geriledi. Çalışma Bakanlığı'na göre 12 Aralık'ta biten haftada başvurular, önceki haftanın revize edilen 195.000 düzeyinden 14.000 azaldı.\n\nEkonomistler başvuruların 195.000'e çıkmasını bekliyordu. Önceki haftanın rakamı ilk açıklamada 193.000 olarak görünmüştü.",
    "tarih": "2026-12-17T14:09:03.082Z"
-  },
-  {
-   "id": 2684,
-   "metin": "Justin Drake, Ethereum (ETH) Foundation araştırmacılarının eliptik eğri kriptografisine yönelik \"çok daha yıkıcı\" bir saldırı tespit ettiğini söyledi.",
-   "tarih": "2026-12-17T13:45:09.184Z"
-  },
-  {
-   "id": 2683,
-   "metin": "İran, ABD yaptırımlarını aşmak için milyarlarca dolarlık altın kullanıyor. Altın Tahran için mali bir can simidi: Merkez Bankası, askeri finansörler ve dini liderle bağlantılı şirketler bu madeni toplu hâlde ithal ediyor.",
-   "tarih": "2026-12-17T12:23:41.199Z"
-  },
-  {
-   "id": 2682,
-   "metin": "Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) brüt rezervleri 22 Ekim'den bu yana 21,9 milyar dolar azalarak 4 Aralık itibarıyla 140,2 milyar dolara geriledi. Para Politikası Kurulu'nun toplantı özeti bunu aktardı.\n\nTürkiye'nin 5 yıllık kredi risk primi (CDS) 21 Ekim'den bu yana artarak 9 Aralık itibarıyla 284 baz puana çıktı. Önceki toplantı haftasından 4 Aralık'a kadar 3,5 milyar dolar net portföy çıkışı oldu; 3,1 milyar doları hisse senedi piyasasından gitti.",
-   "tarih": "2026-12-17T12:05:07.584Z"
-  },
-  {
-   "id": 2681,
-   "metin": "Kripto çöküşü, agresif bitcoin (BTC) bahisleri nedeniyle Trump destekli şirketleri cezalandırdı.",
-   "tarih": "2026-12-17T11:46:39.484Z"
-  },
-  {
-   "id": 2680,
-   "metin": "Avrupa Birliği Rusya'ya yönelik 22. yaptırım paketini kabul etti. Paket Kırgızistan'daki kripto platformlarıyla işlemleri yasaklıyor, A7A5 stablecoin'inin arkasındaki A7 ağına bağlı kripto şirketlerini hedef alıyor.\n\nAvrupa Birliği Konseyi perşembe günü duyurdu: cüzdan sağlayıcıları da kapsamda. A7A5 işlemleri Ekim 2025'te 19. pakette yasaklanmıştı. Yaptırımlar üç yıl uzatıldı, Rus kripto altyapısını destekleyenler için yeni ölçüt geldi.",
-   "tarih": "2026-12-17T11:06:55.483Z"
-  },
-  {
-   "id": 2679,
-   "metin": "Güney Koreli Upbit borsasının işlem desteği verdiği Notcoin (NOT) gün içinde zirvede yüzde 140,86 yükseldi. Aeon (AEON) yüzde 38,75, Cookie DAO (COOKIE) yüzde 10,36 arttı.\n\nNotcoin 24 saatte yaklaşık yüzde 57 artışta. Upbit doğrulama nedeniyle başlangıcı erteledi; Notcoin 15.00 KST'de, diğer ikisi 17.00 KST'de açıldı.\n\nWon piyasası yalnız Notcoin'e açıldı, diğer ikisi BTC ve USDT çiftleriyle listelendi; en sert hareket de Notcoin'de geldi. Düşük piyasa değerli tokenlarda ilk alımdan sonra düzeltme olabilir.",
-   "tarih": "2026-12-17T10:02:17.683Z"
-  },
-  {
-   "id": 2678,
-   "metin": "Charles Hoskinson, Cardano (ADA) yöneticilerinin ADA sahiplerini zenginleştirerek kendilerinin de zenginleşmesini istiyor. Önerisinde Intersect çevresinde kurulacak yeni bir vakıf markanın hakkını devralıyor.\n\nÇekimleri yine Cardano'nun zincir üstü seçmenleri onaylayacak.",
-   "tarih": "2026-12-17T09:02:40.584Z"
-  },
-  {
-   "id": 2677,
-   "metin": "Chainalysis, yaklaşık bir haftada kuantuma açık adreslerden 30 milyar doları aşan Bitcoin'in (BTC) taşındığını izledi. İşlem sayısı 610.000'i geçti; açık adreslerdeki Bitcoin payı yüzde 35,9'dan yüzde 33'e indi.\n\nOn Bitcoin çekirdek geliştiricisi kuantum sonrası imza taslağı yayımladı; taslak 72 saatte üçüncü sürüme ulaştı.\n\nUzun süredir hareketsiz kalmış, kuantuma açık coinlerin yalnız yüzde 3'ü doğrudan borsaya gitti. KuCoin Ventures akışı panik satışı değil, güvenlik amaçlı saklama değişikliği olarak okuyor.",
-   "tarih": "2026-12-17T08:03:26.384Z"
   }
  ]
 }
