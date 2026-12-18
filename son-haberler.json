@@ -1,7 +1,22 @@
 {
- "guncelleme": "2026-12-17T21:05:36.822Z",
+ "guncelleme": "2026-12-18T12:28:23.154Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2696,
+   "metin": "Solana (SOL), kripto borsalarındaki mevduatları gelecekteki kuantum saldırılarına karşı korumak için hızla çalışıyor.\n\nÖnerilen doğrulayıcı oylaması, nitelikli bir kanıt taşıyan blokları ve doğrulanmış önceki bloklarını kapsayacak. Yeni yatırılan varlıklar için ise güvenli imza ve çalışan bir ağ yine gerekecek.",
+   "tarih": "2026-12-18T11:25:28.839Z"
+  },
+  {
+   "id": 2695,
+   "metin": "Avrupa Merkez Bankası (ECB) yetkilileri bir faiz artırımını daha gündeme getirdi.",
+   "tarih": "2026-12-18T11:04:01.739Z"
+  },
+  {
+   "id": 2694,
+   "metin": "THORChain (RUNE), Ethereum (ETH) ağında yapılan bir çifte harcama girişimini durdurduğunu açıkladı. Zincirler arası borsaya göre saldırgan, çektiğinden fazlasını yatırdı.\n\nEthereum takasları, ödemeler birikince hâlâ duruyor.",
+   "tarih": "2026-12-18T07:22:38.984Z"
+  },
   {
    "id": 2693,
    "metin": "ABD Başkanı Donald Trump, Fed Başkanı Warsh'tan şimdiye kadar hayal kırıklığına uğradığını söyledi. Faiz indirimlerinin borcun ödenmesine yardımcı olabileceğini de ekledi.",
@@ -86,21 +101,6 @@
    "id": 2677,
    "metin": "Chainalysis, yaklaşık bir haftada kuantuma açık adreslerden 30 milyar doları aşan Bitcoin'in (BTC) taşındığını izledi. İşlem sayısı 610.000'i geçti; açık adreslerdeki Bitcoin payı yüzde 35,9'dan yüzde 33'e indi.\n\nOn Bitcoin çekirdek geliştiricisi kuantum sonrası imza taslağı yayımladı; taslak 72 saatte üçüncü sürüme ulaştı.\n\nUzun süredir hareketsiz kalmış, kuantuma açık coinlerin yalnız yüzde 3'ü doğrudan borsaya gitti. KuCoin Ventures akışı panik satışı değil, güvenlik amaçlı saklama değişikliği olarak okuyor.",
    "tarih": "2026-12-17T08:03:26.384Z"
-  },
-  {
-   "id": 2676,
-   "metin": "Notcoin (NOT), Upbit'in won ile işlem için yaptığı listeleme duyurusundan yaklaşık üç saat sonra Binance'te hâlâ yüzde 113 yukarıdaydı. Bitcoin (BTC) aynı sürede yüzde 0,46 yükseldi.",
-   "tarih": "2026-12-17T06:26:53.582Z"
-  },
-  {
-   "id": 2675,
-   "metin": "Evernorth (XRPN), 30 Kasım itibarıyla kasasında 500 milyondan fazla XRP tuttuğunu 15 Aralık'ta açıkladı. Nasdaq'ta işlem gören şirket, kasanın bir bölümünü daha önce duyurduğu ortaklarla getiri elde etmek için yönetmeye başladı.\n\nŞirketin birleşme kapanışındaki kasası yaklaşık 473 milyon XRP'ydi. Nasdaq'a 12 Ekim'de çıktığından beri yaklaşık 25 milyon token eklendi.\n\nXRP Ledger'da borç verme şirket için ek bir yol olacak, ancak gereken iki güncelleme 14 Aralık itibarıyla doğrulayıcı onayı bekliyordu.",
-   "tarih": "2026-12-17T05:04:25.885Z"
-  },
-  {
-   "id": 2674,
-   "metin": "Avrupa Merkez Bankası (ECB) faizi yeniden artıracak, yatırımcılar ise 2027'ye bakıyor.",
-   "tarih": "2026-12-16T23:46:00.983Z"
   }
  ]
 }
