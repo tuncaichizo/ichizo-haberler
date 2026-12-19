@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-19T13:04:25.566Z",
+ "guncelleme": "2026-12-19T20:28:11.203Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2715,
+   "metin": "⚠️ Gala Games'e yönelik saldırıda hacker 4,5 milyon dolar elde etti. Bir araştırmacı saldırıyı yakın zamandaki Fusionist saldırısıyla ilişkilendiriyor.\n\nGala, Ethereum (ETH) köprüsünü durdurarak saldırıyı engellemeye çalışmış görünüyor. Saldırgan köprüyü yeniden açıp boşalttı.",
+   "tarih": "2026-12-19T19:24:52.132Z"
+  },
+  {
+   "id": 2714,
+   "metin": "İran, Hürmüz Boğazı'nda iki tankerin daha mayına çarptığını açıkladı.",
+   "tarih": "2026-12-19T18:44:14.733Z"
+  },
   {
    "id": 2713,
    "metin": "⚠️ Saldırgan Gala Games köprüsünden izinsiz 3,5 milyar Gala (GALA) basıp yaklaşık 4,63 milyon dolarlık ether'i (ETH) Tornado Cash'e gönderdi.\n\nGüvenlik şirketi Peckshield, GALA dışında yaklaşık 1,82 milyon dolarlık varlığın da çalındığını açıkladı. Köprü saldırıdan yaklaşık altı dakika sonra durduruldu.\n\nGala Games'in kamuya açık bir açıklaması bulunamadı, saldırganın nasıl içeri girdiği de doğrulanmadı. Çalınan diğer tokenların projelerinin hacklendiğine dair işaret yok.",
@@ -91,16 +101,6 @@
    "id": 2696,
    "metin": "Solana (SOL), kripto borsalarındaki mevduatları gelecekteki kuantum saldırılarına karşı korumak için hızla çalışıyor.\n\nÖnerilen doğrulayıcı oylaması, nitelikli bir kanıt taşıyan blokları ve doğrulanmış önceki bloklarını kapsayacak. Yeni yatırılan varlıklar için ise güvenli imza ve çalışan bir ağ yine gerekecek.",
    "tarih": "2026-12-18T11:25:28.839Z"
-  },
-  {
-   "id": 2695,
-   "metin": "Avrupa Merkez Bankası (ECB) yetkilileri bir faiz artırımını daha gündeme getirdi.",
-   "tarih": "2026-12-18T11:04:01.739Z"
-  },
-  {
-   "id": 2694,
-   "metin": "THORChain (RUNE), Ethereum (ETH) ağında yapılan bir çifte harcama girişimini durdurduğunu açıkladı. Zincirler arası borsaya göre saldırgan, çektiğinden fazlasını yatırdı.\n\nEthereum takasları, ödemeler birikince hâlâ duruyor.",
-   "tarih": "2026-12-18T07:22:38.984Z"
   }
  ]
 }
