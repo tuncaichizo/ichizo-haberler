@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-18T21:50:01.556Z",
+ "guncelleme": "2026-12-19T06:52:24.728Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2711,
+   "metin": "Tether, ABD mahkemesinin tasfiyeye izin vermesinin ardından İran bağlantılı 474 milyon dolarlık USDT'yi imha etti.\n\nDakikalar sonra Bitfinex olarak etiketlenmiş bir cüzdana yaklaşık aynı tutarda bir transfer ulaştı. Hüküm alacaklılarına ödeme yapıldığı henüz doğrulanmadı.",
+   "tarih": "2026-12-19T05:25:26.868Z"
+  },
+  {
+   "id": 2710,
+   "metin": "New York Times'a göre Trump yönetimi, İsrail'e yaklaşık 7 milyar dolarlık silah satışını bir sonraki aşamaya taşıdı.",
+   "tarih": "2026-12-19T05:05:36.340Z"
+  },
   {
    "id": 2709,
    "metin": "IRS, yabancı yatırımcıların stake etme (coin kilitleyip getiri alma) ödüllerindeki vergi kesintisini geçici olarak hafifletti. Ödemeyi yapanlar, şartları sağlayan ödülleri belirli ABD stopaj kuralları için yurt dışı kaynaklı gelir sayıp ilgili bildirim formuna yazmayabilecek.",
@@ -91,16 +101,6 @@
    "id": 2692,
    "metin": "Bitcoin Perşembe öğleden sonra 46.200 dolar civarında işlem görüyor, Çarşamba kapanışına göre yaklaşık yüzde 5 yükseldi. Strategy (MSTR) ve Strive (ASST) hisseleri yaklaşık yüzde 10 arttı.\n\nABD borsaları çip öncülüğünde ikinci gün yükseldi, Nasdaq yüzde 3,8 kazandı.\n\nBitcoin'in (BTC) yüzde 5'lik artışı, bunun yaklaşık iki katı yükselen Strategy, Strive ve birkaç madencilik şirketinin gerisinde kaldı. Bitcoin 126.296 dolarlık zirvesinin hâlâ yaklaşık yüzde 63 altında.",
    "tarih": "2026-12-17T19:42:22.083Z"
-  },
-  {
-   "id": 2691,
-   "metin": "Bitcoin (BTC) son 24 saatte yüzde 6,3 yükselerek 45.500 doların üzerine çıktı. Aynı sürede kripto türev piyasalarında en az 500 milyon dolarlık likidasyon yaşandı.",
-   "tarih": "2026-12-17T19:31:28.285Z"
-  },
-  {
-   "id": 2690,
-   "metin": "Eigen Labs, EIGEN tokenının planlı yeni basımına son vermek istiyor. Teklif yürürse stake etme (coin kilitleyip getiri alma) ödülleri yeni basılan EIGEN'le verilmeyecek, EigenLayer'ın Teşvik Komitesi'ndeki 60 milyona yakın token yakılacak.\n\nTeklif, Eigen Labs'in yapay zekâya doğru yön değiştirdiği bir dönemde geliyor.",
-   "tarih": "2026-12-17T18:04:28.484Z"
   }
  ]
 }
