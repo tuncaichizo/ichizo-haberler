@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-19T06:52:24.728Z",
+ "guncelleme": "2026-12-19T13:04:25.566Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2713,
+   "metin": "⚠️ Saldırgan Gala Games köprüsünden izinsiz 3,5 milyar Gala (GALA) basıp yaklaşık 4,63 milyon dolarlık ether'i (ETH) Tornado Cash'e gönderdi.\n\nGüvenlik şirketi Peckshield, GALA dışında yaklaşık 1,82 milyon dolarlık varlığın da çalındığını açıkladı. Köprü saldırıdan yaklaşık altı dakika sonra durduruldu.\n\nGala Games'in kamuya açık bir açıklaması bulunamadı, saldırganın nasıl içeri girdiği de doğrulanmadı. Çalınan diğer tokenların projelerinin hacklendiğine dair işaret yok.",
+   "tarih": "2026-12-19T11:45:39.142Z"
+  },
+  {
+   "id": 2712,
+   "metin": "Paribu, KuCoin Global, KuCoin EU ve bağlı kuruluşlarıyla ilişkili transferlerde uyum politikası gereği ek önlemler uyguluyor.\n\nAB Konseyi 17 Aralık 2026'da 22. yaptırım paketini kabul etti. KuCoin Global'i işleten Peken Global Limited ile işlem yapmak 18 Aralık 2026 itibarıyla yasak. Avusturya Finansal Piyasa Otoritesi (FMA) 7 Aralık 2026'da KuCoin EU Exchange GmbH'nin faaliyetlerini durdurdu.\n\nÖnlemlerin ayrıntısı duyuruda yok. Paribu Destek'e 7/24 ulaşılabiliyor, duyurular X'teki Paribu Destek hesabından takip edilebilir.",
+   "tarih": "2026-12-19T09:05:22.440Z"
+  },
   {
    "id": 2711,
    "metin": "Tether, ABD mahkemesinin tasfiyeye izin vermesinin ardından İran bağlantılı 474 milyon dolarlık USDT'yi imha etti.\n\nDakikalar sonra Bitfinex olarak etiketlenmiş bir cüzdana yaklaşık aynı tutarda bir transfer ulaştı. Hüküm alacaklılarına ödeme yapıldığı henüz doğrulanmadı.",
@@ -91,16 +101,6 @@
    "id": 2694,
    "metin": "THORChain (RUNE), Ethereum (ETH) ağında yapılan bir çifte harcama girişimini durdurduğunu açıkladı. Zincirler arası borsaya göre saldırgan, çektiğinden fazlasını yatırdı.\n\nEthereum takasları, ödemeler birikince hâlâ duruyor.",
    "tarih": "2026-12-18T07:22:38.984Z"
-  },
-  {
-   "id": 2693,
-   "metin": "ABD Başkanı Donald Trump, Fed Başkanı Warsh'tan şimdiye kadar hayal kırıklığına uğradığını söyledi. Faiz indirimlerinin borcun ödenmesine yardımcı olabileceğini de ekledi.",
-   "tarih": "2026-12-17T20:44:15.282Z"
-  },
-  {
-   "id": 2692,
-   "metin": "Bitcoin Perşembe öğleden sonra 46.200 dolar civarında işlem görüyor, Çarşamba kapanışına göre yaklaşık yüzde 5 yükseldi. Strategy (MSTR) ve Strive (ASST) hisseleri yaklaşık yüzde 10 arttı.\n\nABD borsaları çip öncülüğünde ikinci gün yükseldi, Nasdaq yüzde 3,8 kazandı.\n\nBitcoin'in (BTC) yüzde 5'lik artışı, bunun yaklaşık iki katı yükselen Strategy, Strive ve birkaç madencilik şirketinin gerisinde kaldı. Bitcoin 126.296 dolarlık zirvesinin hâlâ yaklaşık yüzde 63 altında.",
-   "tarih": "2026-12-17T19:42:22.083Z"
   }
  ]
 }
