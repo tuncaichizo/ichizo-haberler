@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-20T15:11:12.851Z",
+ "guncelleme": "2026-12-20T19:31:29.729Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2721,
+   "metin": "Delaware'deki bir mahkeme, Ondo'nun merhum kurucusunun annesi Allman'ın CEO olarak atanmasını onadı. Eylül tarihli bir karar ise günlük işleyişi şimdilik Ian De Bode'un yönetiminde bırakıyor.",
+   "tarih": "2026-12-20T18:23:32.832Z"
+  },
+  {
+   "id": 2720,
+   "metin": "Hyperliquid (HYPE), HyperCore üzerinde kuantum sonrası imzaları test ediyor. Test edenler mevcut bir adrese ikinci bir anahtar ekleyip emirleri ve transferleri iki anahtarla imzalayabiliyor.\n\nAna ağdaki imzalama yöntemi değişmedi.",
+   "tarih": "2026-12-20T17:02:42.231Z"
+  },
   {
    "id": 2719,
    "metin": "Kuantum saldırısına açık Bitcoin payı yüzde 30'un altına indi. Bitview verilerine göre 20 Aralık'ta 5,61 milyon BTC, yani dolaşımdaki arzın yüzde 27,9'u açıkta kaldı. 3 Aralık'ta rekor seviye olan 7,27 milyon BTC'den yüzde 22,8 geriledi.\n\nYeni adrese taşımak riski azaltıyor ama çözüm değil. Ağın ileride yeterince güçlü kuantum bilgisayarlara karşı bir güvenlik güncellemesi alması gerekecek. Taşımalar geliştiricilere bu kalıcı korumayı hazırlamak için zaman kazandırıyor.",
@@ -91,16 +101,6 @@
    "id": 2702,
    "metin": "Denizcilik güvenlik kaynakları 24 saatte en az sekiz tankerin vurulmasından İran'ı sorumlu tuttu; savaşın başından beri tek günde en çok saldırı bu. WTI haftalık yaklaşık yüzde 5 kazanç yolunda.\n\nBasra yakınında iki tanker dronla vuruldu, Fujairah açıklarında en az iki tanker daha hasar gördü. İran yorum yapmadı.\n\nPetroldeki düşüş enflasyon verilerine gecikmeli yansıdığından, haftanın başındaki dip seviyeden dönüş sonraki verilerdeki düşük petrol etkisini küçültebilir.",
    "tarih": "2026-12-18T15:28:47.970Z"
-  },
-  {
-   "id": 2701,
-   "metin": "Bittensor (TAO), doğrulayıcılarını kuantum sonrası imzalara geçirdi; acil durum anahtarını beş dakikadan kısa sürede devreye alabiliyor.",
-   "tarih": "2026-12-18T15:04:36.541Z"
-  },
-  {
-   "id": 2700,
-   "metin": "Bitcoin ETF'lerinden altı günde 1,15 milyar dolar çıkış oldu, Ethereum (ETH) ETF'lerine ise yeni para girdi. BlackRock'ın Ether fonu ETHA, Perşembe günkü net Ether ETF girişinin neredeyse tamamını topladı.\n\nBlackRock'ın Bitcoin (BTC) fonu aynı gün net çıkış kaydetti.",
-   "tarih": "2026-12-18T14:50:38.842Z"
   }
  ]
 }
