@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-20T19:31:29.729Z",
+ "guncelleme": "2026-12-21T08:43:20.518Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2723,
+   "metin": "Strategy'nin başkanı Michael Saylor, Bitcoin (BTC) sahiplerini kuantuma dayanıklı adreslere taşınmaya zorlamanın gerekçesi olmadığını söyledi. X'teki yazısında yeni imzaların hard fork olmadan, isteğe bağlı sunulmasını önerdi.\n\nJameson Lopp ve beş araştırmacının Nisan'daki önerisi ise etkinleşmeden sonra beş yıl tanıyor; taşımayanların harcaması kısıtlanabilir.\n\nSaylor'a göre Satoshi Nakamoto'ya ait yaklaşık 22.000 açık anahtar erken uyarı sistemi gibi çalışır. Anahtarlar düşmeye başlarsa ağ yıllar, on yıllar, hatta yüzyıllar önceden haberdar olur.",
+   "tarih": "2026-12-21T05:24:09.633Z"
+  },
+  {
+   "id": 2722,
+   "metin": "Binance, KuCoin'e yönelik transfer yasağı getirdi. İncelemek için transferleri bekletebileceği uyarısında bulundu. Hyperliquid (HYPE) ise web uygulamasına erişimi engelleyeceğini duyurdu.\n\nHyperliquid'in duyurusu, etkilenen trader'ların pozisyonlarını nasıl kapatacağını ya da teminatlarını nasıl çekeceğini açıklamadı.",
+   "tarih": "2026-12-21T05:04:35.033Z"
+  },
   {
    "id": 2721,
    "metin": "Delaware'deki bir mahkeme, Ondo'nun merhum kurucusunun annesi Allman'ın CEO olarak atanmasını onadı. Eylül tarihli bir karar ise günlük işleyişi şimdilik Ian De Bode'un yönetiminde bırakıyor.",
@@ -91,16 +101,6 @@
    "id": 2704,
    "metin": "Ethereum (ETH) ağı, Glamsterdam güncellemesi için 26 Ocak tarihini belirledi. Güncellemenin teknik şartnameleri yayımlandı.\n\nAğı çalıştıran node işletmecilerinin hâlâ uyumlu yazılıma ihtiyacı var. Ethereum Foundation, uygulama ekiplerine güncelleme devreye girmeden önce yeni gas (işlem ücreti) kurallarını test etmelerini öneriyor.",
    "tarih": "2026-12-18T17:28:43.952Z"
-  },
-  {
-   "id": 2703,
-   "metin": "Ethereum (ETH), Hegotá güncellemesi için kuantum sonrası hesap geçişini programına aldı. Kullanıcılar adreslerini değiştirmeden, orijinal anahtarın işlemleri onaylama yetkisini protokol düzeyinde iptal etmeyi seçebilir.\n\nHegotá için ana ağda (mainnet) devreye alma tarihi henüz yok.\n\nBugün bu şifreyi kıracak bir kuantum bilgisayar yok; tehdit yaklaştığında Ethereum, bankaların yaptığı gibi yeni imza sistemine geçer. Adres değişmeden eski anahtarı devre dışı bırakma seçeneği, bu geçişin kullanıcıya yükünü azaltır.",
-   "tarih": "2026-12-18T17:06:16.140Z"
-  },
-  {
-   "id": 2702,
-   "metin": "Denizcilik güvenlik kaynakları 24 saatte en az sekiz tankerin vurulmasından İran'ı sorumlu tuttu; savaşın başından beri tek günde en çok saldırı bu. WTI haftalık yaklaşık yüzde 5 kazanç yolunda.\n\nBasra yakınında iki tanker dronla vuruldu, Fujairah açıklarında en az iki tanker daha hasar gördü. İran yorum yapmadı.\n\nPetroldeki düşüş enflasyon verilerine gecikmeli yansıdığından, haftanın başındaki dip seviyeden dönüş sonraki verilerdeki düşük petrol etkisini küçültebilir.",
-   "tarih": "2026-12-18T15:28:47.970Z"
   }
  ]
 }
