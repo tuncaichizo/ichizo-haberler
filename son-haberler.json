@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-21T18:49:38.237Z",
+ "guncelleme": "2026-12-22T01:16:47.144Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2732,
+   "metin": "The Kobeissi Letter'a göre BlackRock'ın IBIT'inde açığa satış oranı yüzde 4,2 ile fonun Ocak 2024'teki çıkışından beri en yüksek seviyede.\n\nFINRA verisine göre 30 Kasım'da 51.303.332 IBIT hissesi açığa satılmıştı; 13 Kasım'a göre yüzde 45 artış. Put/call oranı da Ekim 2025'teki 0,4'ten 0,9'a çıktı.\n\nAçığı kapatma süresi yaklaşık bir gün, günlük işlem hacmi 60-68 milyon hisse; kapatma baskısı sınırlı. Rekor oran pozisyonların varlığını gösterir, nedenini değil.",
+   "tarih": "2026-12-21T20:25:06.431Z"
+  },
+  {
+   "id": 2731,
+   "metin": "JPMorgan Chase, blokzincir tabanlı ödeme altyapısı Blockchain Deposit Accounts'u (BDA) Japon bankalarına açıyor. Nikkei'ye göre bir Japon banka hizmeti kullanmayı kabul etti; bankanın adı ve başlangıç tarihi açıklanmadı.\n\nBDA'lar şimdiye kadar çok uluslu şirketlerin yurt dışı iştirakleri arasındaki transferlerde kullanıldı. Hesaplar kripto değil, geleneksel para cinsinden mevduat tutuyor.\n\nJPMorgan, mevduat tokeni JPM Coin'i de Japon bankalara sunmayı planlıyor.",
+   "tarih": "2026-12-21T19:28:16.332Z"
+  },
   {
    "id": 2730,
    "metin": "Binance, 29 Ekim'deki hackte çalınan 20,51 milyon dolarlık kripto varlığı geri aldı. 8.426 Ethereum (ETH) ve 74,56 milyon Arbitrum (ARB), 53 gün Arbitrum'un denetiminde kaldıktan sonra 21 Aralık'ta Binance'e döndü.\n\nArbitrum'un Güvenlik Konseyi, hackten saatler sonra ağın kodunu geçici olarak değiştirip varlıkları bir bekleme adresine çekmişti.\n\nVarlıkların değeri 30,25 milyon dolardan 20,51 milyon dolara geriledi (yüzde 32,2). Binance, hukuki taleplere karşı Arbitrum Vakfı'nı tazmin etmeyi kabul etti.",
@@ -91,16 +101,6 @@
    "id": 2713,
    "metin": "⚠️ Saldırgan Gala Games köprüsünden izinsiz 3,5 milyar Gala (GALA) basıp yaklaşık 4,63 milyon dolarlık ether'i (ETH) Tornado Cash'e gönderdi.\n\nGüvenlik şirketi Peckshield, GALA dışında yaklaşık 1,82 milyon dolarlık varlığın da çalındığını açıkladı. Köprü saldırıdan yaklaşık altı dakika sonra durduruldu.\n\nGala Games'in kamuya açık bir açıklaması bulunamadı, saldırganın nasıl içeri girdiği de doğrulanmadı. Çalınan diğer tokenların projelerinin hacklendiğine dair işaret yok.",
    "tarih": "2026-12-19T11:45:39.142Z"
-  },
-  {
-   "id": 2712,
-   "metin": "Paribu, KuCoin Global, KuCoin EU ve bağlı kuruluşlarıyla ilişkili transferlerde uyum politikası gereği ek önlemler uyguluyor.\n\nAB Konseyi 17 Aralık 2026'da 22. yaptırım paketini kabul etti. KuCoin Global'i işleten Peken Global Limited ile işlem yapmak 18 Aralık 2026 itibarıyla yasak. Avusturya Finansal Piyasa Otoritesi (FMA) 7 Aralık 2026'da KuCoin EU Exchange GmbH'nin faaliyetlerini durdurdu.\n\nÖnlemlerin ayrıntısı duyuruda yok. Paribu Destek'e 7/24 ulaşılabiliyor, duyurular X'teki Paribu Destek hesabından takip edilebilir.",
-   "tarih": "2026-12-19T09:05:22.440Z"
-  },
-  {
-   "id": 2711,
-   "metin": "Tether, ABD mahkemesinin tasfiyeye izin vermesinin ardından İran bağlantılı 474 milyon dolarlık USDT'yi imha etti.\n\nDakikalar sonra Bitfinex olarak etiketlenmiş bir cüzdana yaklaşık aynı tutarda bir transfer ulaştı. Hüküm alacaklılarına ödeme yapıldığı henüz doğrulanmadı.",
-   "tarih": "2026-12-19T05:25:26.868Z"
   }
  ]
 }
