@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-22T15:45:21.367Z",
+ "guncelleme": "2026-12-22T21:22:52.608Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2745,
+   "metin": "Nvidia çipleri bu yıl, Orta Doğu'da ABD güçlerine saldırmak için kullanılan İran dronlarında bulundu. Çip kaçakçılığına ilişkin endişeler artıyor.",
+   "tarih": "2026-12-22T21:09:37.134Z"
+  },
+  {
+   "id": 2744,
+   "metin": "Nomura Holdings'in kripto iştiraki Laser Digital'de işlemlerin çoğu askıda. Bloomberg'e göre Dubai'deki çalışanlar mesai saatlerinde padel oynuyor. Japon finans devi birimi satmayı da tartıyor.\n\nNomura, 2025'in dördüncü çeyreğindeki milyonlarca dolarlık zararların ardından faaliyeti kıstı. Bloomberg Kasım'da Marex Group'un olası alıcılar arasında olduğunu yazmıştı; banka birimi elinde de tutabilir.\n\nLaser Digital'de kripto fon yönetimi ve dijital varlık şirketlerine yatırımlar sürüyor.",
+   "tarih": "2026-12-22T20:07:03.032Z"
+  },
+  {
+   "id": 2743,
+   "metin": "VanEck, stablecoin ihraççılarına yönelik tokenlaştırılmış bir ABD devlet para piyasası fonu başlattı. Fon yalnız GENIUS Yasası'nın yedek saydığı varlıklara yatırım yapacak.\n\nYasa 18 Ocak 2027'de yürürlüğe giriyor. Fon kurum borcu almayacak, Hazine tahvillerinde kalan vadeyi 93 günle sınırlayacak.\n\nYasa yedek olarak nakdi ve kısa vadeli Hazine kâğıtlarını sayıyor. Stablecoin büyüdükçe ABD'nin kısa vadeli borcuna da talep doğuyor.",
+   "tarih": "2026-12-22T19:27:18.831Z"
+  },
+  {
+   "id": 2742,
+   "metin": "Circle, türev ürünler platformu Variational ile stratejik ortaklık için 300 milyon dolar taahhüt etti. Tutarın 100 milyon dolarlık kısmı Variational'ın B Serisi yatırım turuna girecek. Omni de Arc'a geçiyor.",
+   "tarih": "2026-12-22T17:05:01.732Z"
+  },
+  {
+   "id": 2741,
+   "metin": "Ethereum (ETH), Izar güncellemesinin başına PQ-Orbit planını seçti. Plan, doğrulayıcı (ağı denetleyen düğüm) oylarını kuantuma dayanıklı imzalara geçirmeyi öngörüyor; işlemlerin kesinleşmesinde yalnız çekirdek bir grubun oyları sayılacak.",
+   "tarih": "2026-12-22T16:43:49.531Z"
+  },
+  {
+   "id": 2740,
+   "metin": "Cardano'nun (ADA) Leios güncellemesi ana ağ için ilk aday sürüme ulaştı. Input Output'ta Leios projesini yöneten Carlos Lopez de Lara 21 Aralık'ta duyurdu; olası sert çatal için testler ve yönetişim oylamaları sırada.\n\nÖneri 6 Ocak 2026'da birleştirilmişti, sürüm 349 gün sonra çıktı. İlk tahminler 2028 ya da 2029'u gösteriyordu.\n\nKurucu ortak Charles Hoskinson'a göre son ölçümde Leios saniyede 300 kilobayt işlem hacmine çıkıyor, mevcut hız 4,5. Bu yaklaşık 66 kat.",
+   "tarih": "2026-12-22T16:23:29.132Z"
+  },
   {
    "id": 2739,
    "metin": "ABD spot Bitcoin ETF'lerinden 21 Aralık Pazartesi günü 216,71 milyon dolar çıkış oldu; Aralık'taki toplam çıkış yaklaşık 1,93 milyar dolara ulaştı. BlackRock'ın IBIT'i ile Fidelity'nin FBTC'si çıkışın yaklaşık yüzde 94'ünü oluşturdu.\n\nCuma günkü 12,55 milyon dolarlık giriş, altı günlük çıkış serisini kesmişti.\n\nNet varlıklar bir günde 1,32 milyar dolar azaldı; çıkışı aşan kısım Bitcoin'in (BTC) değer kaybından geldi. Glassnode'a göre ortalama ETF sahibi yaklaşık yüzde 40 zararda.",
@@ -71,36 +101,6 @@
    "id": 2726,
    "metin": "Strategy 68,3 milyon dolara 1.500 Bitcoin (BTC) daha aldı; alım önceki haftanın 500 BTC'lik alımının üç katı. Şirketin toplam varlığı 855.000 BTC oldu.\n\nStrategy aynı haftada adi hisse (MSTR) satışından 629,5 milyon dolar net gelir elde etti. Bunun yaklaşık yüzde 52,2'si STRC imtiyazlı hissesinin geri alımına gitti.\n\nAlım üç katına çıksa da toplanan paranın yalnızca yaklaşık yüzde 10,9'u Bitcoin'e ayrıldı. Son alım, şirketin ortalama maliyetinin yaklaşık yüzde 39,5 altında yapıldı; bu da ortalama maliyeti düşürmeye imkân veriyor.",
    "tarih": "2026-12-21T13:26:31.932Z"
-  },
-  {
-   "id": 2725,
-   "metin": "Cardano'da (ADA) bir komite, yaklaşık 3 milyar ADA oy gücünün desteklediği geliştirici fonlama talebini engelledi. Üç komite üyesi, talepte denetim için ayrılan payın eksik olduğunu öne sürdü.\n\nTingvard ise bu talep özelinde sunulan kanıtın kuralı karşıladığını söylüyor.",
-   "tarih": "2026-12-21T12:02:09.132Z"
-  },
-  {
-   "id": 2724,
-   "metin": "Warsh, Fed'in kamuyla iletişimini yeniden düzenliyor; Fed'in faiz tahminlerini gösteren grafiğin akıbeti belirsiz.",
-   "tarih": "2026-12-21T11:46:18.231Z"
-  },
-  {
-   "id": 2723,
-   "metin": "Strategy'nin başkanı Michael Saylor, Bitcoin (BTC) sahiplerini kuantuma dayanıklı adreslere taşınmaya zorlamanın gerekçesi olmadığını söyledi. X'teki yazısında yeni imzaların hard fork olmadan, isteğe bağlı sunulmasını önerdi.\n\nJameson Lopp ve beş araştırmacının Nisan'daki önerisi ise etkinleşmeden sonra beş yıl tanıyor; taşımayanların harcaması kısıtlanabilir.\n\nSaylor'a göre Satoshi Nakamoto'ya ait yaklaşık 22.000 açık anahtar erken uyarı sistemi gibi çalışır. Anahtarlar düşmeye başlarsa ağ yıllar, on yıllar, hatta yüzyıllar önceden haberdar olur.",
-   "tarih": "2026-12-21T05:24:09.633Z"
-  },
-  {
-   "id": 2722,
-   "metin": "Binance, KuCoin'e yönelik transfer yasağı getirdi. İncelemek için transferleri bekletebileceği uyarısında bulundu. Hyperliquid (HYPE) ise web uygulamasına erişimi engelleyeceğini duyurdu.\n\nHyperliquid'in duyurusu, etkilenen trader'ların pozisyonlarını nasıl kapatacağını ya da teminatlarını nasıl çekeceğini açıklamadı.",
-   "tarih": "2026-12-21T05:04:35.033Z"
-  },
-  {
-   "id": 2721,
-   "metin": "Delaware'deki bir mahkeme, Ondo'nun merhum kurucusunun annesi Allman'ın CEO olarak atanmasını onadı. Eylül tarihli bir karar ise günlük işleyişi şimdilik Ian De Bode'un yönetiminde bırakıyor.",
-   "tarih": "2026-12-20T18:23:32.832Z"
-  },
-  {
-   "id": 2720,
-   "metin": "Hyperliquid (HYPE), HyperCore üzerinde kuantum sonrası imzaları test ediyor. Test edenler mevcut bir adrese ikinci bir anahtar ekleyip emirleri ve transferleri iki anahtarla imzalayabiliyor.\n\nAna ağdaki imzalama yöntemi değişmedi.",
-   "tarih": "2026-12-20T17:02:42.231Z"
   }
  ]
 }
