@@ -1,7 +1,42 @@
 {
- "guncelleme": "2026-12-22T01:16:47.144Z",
+ "guncelleme": "2026-12-22T15:45:21.367Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2739,
+   "metin": "ABD spot Bitcoin ETF'lerinden 21 Aralık Pazartesi günü 216,71 milyon dolar çıkış oldu; Aralık'taki toplam çıkış yaklaşık 1,93 milyar dolara ulaştı. BlackRock'ın IBIT'i ile Fidelity'nin FBTC'si çıkışın yaklaşık yüzde 94'ünü oluşturdu.\n\nCuma günkü 12,55 milyon dolarlık giriş, altı günlük çıkış serisini kesmişti.\n\nNet varlıklar bir günde 1,32 milyar dolar azaldı; çıkışı aşan kısım Bitcoin'in (BTC) değer kaybından geldi. Glassnode'a göre ortalama ETF sahibi yaklaşık yüzde 40 zararda.",
+   "tarih": "2026-12-22T15:10:09.932Z"
+  },
+  {
+   "id": 2738,
+   "metin": "Bitmine, Ethereum (ETH) için kuantum sonrası bir ittifak tanıttı. Grup, saklama hizmeti sunan kurumların kuantum bilgisayarlara dayanıklı doğrulayıcı anahtarlara hazırlanmasına yardım etmeyi hedefliyor.\n\nBitmine geçiş için bir son tarih ya da fon tutarı açıklamadı.",
+   "tarih": "2026-12-22T14:03:16.532Z"
+  },
+  {
+   "id": 2737,
+   "metin": "Binance, Spot/Convert'te Kuaishou Technology, Meituan ve GraniteShares 2x Long NVDA ETF bStocks işlem çiftlerini ekledi.",
+   "tarih": "2026-12-22T12:45:33.432Z"
+  },
+  {
+   "id": 2736,
+   "metin": "Euro Bölgesi tahvil getirileri yükseldi. Piyasa, Avrupa Merkez Bankası'nın (ECB) faiz artıracağını bekliyor.\n\nAvrupa'da faiz artışı beklentisi güçlendikçe ABD ile Avrupa arasındaki faiz farkı daralıyor. Fark daraldıkça dolar endeksinin tek başına güçlenmesi zorlaşıyor. Dolar zayıfladığında kriptoya yer açılabiliyor.",
+   "tarih": "2026-12-22T12:25:54.033Z"
+  },
+  {
+   "id": 2735,
+   "metin": "Aave (AAVE) Labs, V3.8 öncesindeki V1, V2 ve V3 sürümlerinin resmen \"eski\" (legacy) ilan edilmesini önerdi. Öneri kabul edilirse bu sürümler DAO'nun rutin bakımı dışında kalacak, hizmet sağlayıcılar DAO'nun lisans haklarını uygulayabilecek.",
+   "tarih": "2026-12-22T11:22:37.033Z"
+  },
+  {
+   "id": 2734,
+   "metin": "Bitcoin (BTC) ETF'leri ilk iki yılda çektikleri girişlerin yüzde 13'ünü geri verdi. CryptoSlate'e göre dot-com çöküşü bile böyle bir tersine dönüş yaratmadı.\n\nAltın, gümüş ve Nasdaq-100'e para girişi aynı aşamada, bazı olağanüstü kayıplar sırasında bile sürdü.",
+   "tarih": "2026-12-22T10:27:49.031Z"
+  },
+  {
+   "id": 2733,
+   "metin": "Curve, LlamaLend'in bazı piyasalarında yeni kredi vermeyi durdurdu. Borç verenlerin ve borçluların fonlarının risk altında olmadığını açıkladı.\n\nBorçlanmanın yeniden açılması için yol olarak iki yönetişim oylamasını gösterdi.",
+   "tarih": "2026-12-22T08:02:31.134Z"
+  },
   {
    "id": 2732,
    "metin": "The Kobeissi Letter'a göre BlackRock'ın IBIT'inde açığa satış oranı yüzde 4,2 ile fonun Ocak 2024'teki çıkışından beri en yüksek seviyede.\n\nFINRA verisine göre 30 Kasım'da 51.303.332 IBIT hissesi açığa satılmıştı; 13 Kasım'a göre yüzde 45 artış. Put/call oranı da Ekim 2025'teki 0,4'ten 0,9'a çıktı.\n\nAçığı kapatma süresi yaklaşık bir gün, günlük işlem hacmi 60-68 milyon hisse; kapatma baskısı sınırlı. Rekor oran pozisyonların varlığını gösterir, nedenini değil.",
@@ -66,41 +101,6 @@
    "id": 2720,
    "metin": "Hyperliquid (HYPE), HyperCore üzerinde kuantum sonrası imzaları test ediyor. Test edenler mevcut bir adrese ikinci bir anahtar ekleyip emirleri ve transferleri iki anahtarla imzalayabiliyor.\n\nAna ağdaki imzalama yöntemi değişmedi.",
    "tarih": "2026-12-20T17:02:42.231Z"
-  },
-  {
-   "id": 2719,
-   "metin": "Kuantum saldırısına açık Bitcoin payı yüzde 30'un altına indi. Bitview verilerine göre 20 Aralık'ta 5,61 milyon BTC, yani dolaşımdaki arzın yüzde 27,9'u açıkta kaldı. 3 Aralık'ta rekor seviye olan 7,27 milyon BTC'den yüzde 22,8 geriledi.\n\nYeni adrese taşımak riski azaltıyor ama çözüm değil. Ağın ileride yeterince güçlü kuantum bilgisayarlara karşı bir güvenlik güncellemesi alması gerekecek. Taşımalar geliştiricilere bu kalıcı korumayı hazırlamak için zaman kazandırıyor.",
-   "tarih": "2026-12-20T10:43:57.731Z"
-  },
-  {
-   "id": 2718,
-   "metin": "Çin, üç yıldan fazla bir aradan sonra ABD'ye galyum sevkiyatlarını yeniden başlattı.",
-   "tarih": "2026-12-20T10:05:08.131Z"
-  },
-  {
-   "id": 2717,
-   "metin": "Avrupa Komisyonu, MiCA kapsamındaki dosyaları sertleştirdi. Polonya ve Romanya'ya bankacılık kurallarındaki ve kripto yaptırımlarındaki eksikleri gidermeleri için iki ay süre verdi.\n\nSüre dolduktan sonra Komisyon dosyaları mahkemeye taşıyabilir.",
-   "tarih": "2026-12-20T09:26:46.030Z"
-  },
-  {
-   "id": 2716,
-   "metin": "Coinbase, bazı ABD'li müşterilerin Bitcoin (BTC) satışından yüzde 24 kesinti yapabilir; satış zararına olsa bile. Kesinti, borsayı yıllardır kullananları da kapsayabilir.\n\n1 Ocak 2027'den itibaren geçerli olacak yeni federal vergi kuralları, kripto aracı kurumlarından belirli müşterilerin satışlarında para toplamasını istiyor. Kurallar borsalara bu hesaplarda işlemi kısıtlama gerekçesi de veriyor.",
-   "tarih": "2026-12-20T08:45:44.531Z"
-  },
-  {
-   "id": 2715,
-   "metin": "⚠️ Gala Games'e yönelik saldırıda hacker 4,5 milyon dolar elde etti. Bir araştırmacı saldırıyı yakın zamandaki Fusionist saldırısıyla ilişkilendiriyor.\n\nGala, Ethereum (ETH) köprüsünü durdurarak saldırıyı engellemeye çalışmış görünüyor. Saldırgan köprüyü yeniden açıp boşalttı.",
-   "tarih": "2026-12-19T19:24:52.132Z"
-  },
-  {
-   "id": 2714,
-   "metin": "İran, Hürmüz Boğazı'nda iki tankerin daha mayına çarptığını açıkladı.",
-   "tarih": "2026-12-19T18:44:14.733Z"
-  },
-  {
-   "id": 2713,
-   "metin": "⚠️ Saldırgan Gala Games köprüsünden izinsiz 3,5 milyar Gala (GALA) basıp yaklaşık 4,63 milyon dolarlık ether'i (ETH) Tornado Cash'e gönderdi.\n\nGüvenlik şirketi Peckshield, GALA dışında yaklaşık 1,82 milyon dolarlık varlığın da çalındığını açıkladı. Köprü saldırıdan yaklaşık altı dakika sonra durduruldu.\n\nGala Games'in kamuya açık bir açıklaması bulunamadı, saldırganın nasıl içeri girdiği de doğrulanmadı. Çalınan diğer tokenların projelerinin hacklendiğine dair işaret yok.",
-   "tarih": "2026-12-19T11:45:39.142Z"
   }
  ]
 }
