@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-23T16:28:04.028Z",
+ "guncelleme": "2026-12-23T21:28:31.152Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2763,
+   "metin": "Shiba Inu (SHIB) Shibarium ağında ilk gazsız x402 ödemesini yaptı. Çarşamba günkü 1.000 SHIB'lik transferin ağ ücretini gönderen değil, aracı bir hizmet (facilitator) karşıladı.\n\nGeliştirici Mazrael ağ ücretinin yaklaşık 0,00009 BONE olduğunu açıkladı. Bir hafta önce ilk x402 ödemesi WBONE ile yapılmıştı.\n\nMazrael alıcı cüzdanın sahibini ya da transferi yapay zekâ ajanının yaptığını doğrulamadı, SHIB kabul eden bir uygulama da belirtmedi. Tutar bir sentten az, yani şimdilik küçük bir test.",
+   "tarih": "2026-12-23T20:25:22.708Z"
+  },
+  {
+   "id": 2762,
+   "metin": "Coinbase, BLUR, DOLO ve öteki üç tokenda 22 Ocak'ta işlemleri durduracak. Beş dolar piyasası şimdiden yalnız limit emirlere açık.\n\nCoinbase, işlemler durduktan sonra da müşterilerin bu tokenları çekebileceğini söyledi.",
+   "tarih": "2026-12-23T19:46:19.175Z"
+  },
+  {
+   "id": 2761,
+   "metin": "Aave (AAVE) uygulaması ABD'de sanal hesaplar üzerinden doğrudan para yatırma özelliği ekledi. Gelen ödemeler için hesap ve yönlendirme numaralarını Stripe'ın Bridge'i sağlıyor.\n\nKullanıcılar getiri sağlayan aynı bakiyeden fatura da ödeyebiliyor.",
+   "tarih": "2026-12-23T17:43:14.876Z"
+  },
+  {
+   "id": 2760,
+   "metin": "Dolar, enflasyon ve büyüme verilerinin Fed'in faiz artırımı beklentilerini desteklemesiyle değer kazandı.",
+   "tarih": "2026-12-23T17:27:28.874Z"
+  },
+  {
+   "id": 2759,
+   "metin": "ABD'de kasım ayı kişisel tüketim harcamaları (PCE) enflasyonu yıllık yüzde 3,8 ile beklenen yüzde 3,7'nin üzerinde geldi. Gıda ve enerji hariç çekirdek PCE yıllık yüzde 3,4 oldu.\n\nPiyasa veriden önce ocakta bir faiz artırımına yaklaşık yüzde 84 ihtimal veriyordu; veriden sonra bu beklenti biraz yükseldi. Ekonomi üçüncü çeyrekte yıllık yüzde 4,3 büyüdü.\n\nEkonominin güçlü büyümesi Fed'e faizi yükseltmek için alan tanıyor. Faiz beklentisi arttıkça kripto da ABD borsalarıyla birlikte zorlanıyor.",
+   "tarih": "2026-12-23T17:06:58.276Z"
+  },
   {
    "id": 2758,
    "metin": "OKX'in X Layer'ında akıllı sözleşmeler artık standartlaşmış iki kuantum sonrası imza türünü (kuantum bilgisayarlara dayanıklı imza) doğrulayabiliyor. Sıradan işlemler ise hâlâ geleneksel imzalarla yapılıyor.",
@@ -76,31 +101,6 @@
    "id": 2744,
    "metin": "Nomura Holdings'in kripto iştiraki Laser Digital'de işlemlerin çoğu askıda. Bloomberg'e göre Dubai'deki çalışanlar mesai saatlerinde padel oynuyor. Japon finans devi birimi satmayı da tartıyor.\n\nNomura, 2025'in dördüncü çeyreğindeki milyonlarca dolarlık zararların ardından faaliyeti kıstı. Bloomberg Kasım'da Marex Group'un olası alıcılar arasında olduğunu yazmıştı; banka birimi elinde de tutabilir.\n\nLaser Digital'de kripto fon yönetimi ve dijital varlık şirketlerine yatırımlar sürüyor.",
    "tarih": "2026-12-22T20:07:03.032Z"
-  },
-  {
-   "id": 2743,
-   "metin": "VanEck, stablecoin ihraççılarına yönelik tokenlaştırılmış bir ABD devlet para piyasası fonu başlattı. Fon yalnız GENIUS Yasası'nın yedek saydığı varlıklara yatırım yapacak.\n\nYasa 18 Ocak 2027'de yürürlüğe giriyor. Fon kurum borcu almayacak, Hazine tahvillerinde kalan vadeyi 93 günle sınırlayacak.\n\nYasa yedek olarak nakdi ve kısa vadeli Hazine kâğıtlarını sayıyor. Stablecoin büyüdükçe ABD'nin kısa vadeli borcuna da talep doğuyor.",
-   "tarih": "2026-12-22T19:27:18.831Z"
-  },
-  {
-   "id": 2742,
-   "metin": "Circle, türev ürünler platformu Variational ile stratejik ortaklık için 300 milyon dolar taahhüt etti. Tutarın 100 milyon dolarlık kısmı Variational'ın B Serisi yatırım turuna girecek. Omni de Arc'a geçiyor.",
-   "tarih": "2026-12-22T17:05:01.732Z"
-  },
-  {
-   "id": 2741,
-   "metin": "Ethereum (ETH), Izar güncellemesinin başına PQ-Orbit planını seçti. Plan, doğrulayıcı (ağı denetleyen düğüm) oylarını kuantuma dayanıklı imzalara geçirmeyi öngörüyor; işlemlerin kesinleşmesinde yalnız çekirdek bir grubun oyları sayılacak.",
-   "tarih": "2026-12-22T16:43:49.531Z"
-  },
-  {
-   "id": 2740,
-   "metin": "Cardano'nun (ADA) Leios güncellemesi ana ağ için ilk aday sürüme ulaştı. Input Output'ta Leios projesini yöneten Carlos Lopez de Lara 21 Aralık'ta duyurdu; olası sert çatal için testler ve yönetişim oylamaları sırada.\n\nÖneri 6 Ocak 2026'da birleştirilmişti, sürüm 349 gün sonra çıktı. İlk tahminler 2028 ya da 2029'u gösteriyordu.\n\nKurucu ortak Charles Hoskinson'a göre son ölçümde Leios saniyede 300 kilobayt işlem hacmine çıkıyor, mevcut hız 4,5. Bu yaklaşık 66 kat.",
-   "tarih": "2026-12-22T16:23:29.132Z"
-  },
-  {
-   "id": 2739,
-   "metin": "ABD spot Bitcoin ETF'lerinden 21 Aralık Pazartesi günü 216,71 milyon dolar çıkış oldu; Aralık'taki toplam çıkış yaklaşık 1,93 milyar dolara ulaştı. BlackRock'ın IBIT'i ile Fidelity'nin FBTC'si çıkışın yaklaşık yüzde 94'ünü oluşturdu.\n\nCuma günkü 12,55 milyon dolarlık giriş, altı günlük çıkış serisini kesmişti.\n\nNet varlıklar bir günde 1,32 milyar dolar azaldı; çıkışı aşan kısım Bitcoin'in (BTC) değer kaybından geldi. Glassnode'a göre ortalama ETF sahibi yaklaşık yüzde 40 zararda.",
-   "tarih": "2026-12-22T15:10:09.932Z"
   }
  ]
 }
