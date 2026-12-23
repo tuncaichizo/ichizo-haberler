@@ -1,7 +1,52 @@
 {
- "guncelleme": "2026-12-23T08:39:22.650Z",
+ "guncelleme": "2026-12-23T16:28:04.028Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2758,
+   "metin": "OKX'in X Layer'ında akıllı sözleşmeler artık standartlaşmış iki kuantum sonrası imza türünü (kuantum bilgisayarlara dayanıklı imza) doğrulayabiliyor. Sıradan işlemler ise hâlâ geleneksel imzalarla yapılıyor.",
+   "tarih": "2026-12-23T15:02:36.075Z"
+  },
+  {
+   "id": 2757,
+   "metin": "ABD'de çekirdek enflasyon yüzde 3,4'e yükseldi, aylık artış hızı ise yavaşladı. Genel enflasyon, Ekim'de revize edilen yüzde 3,9'dan yüzde 3,8'e geriledi.\n\nKalshi'de işlem yapanlar Ocak'ta çeyrek puanlık Fed faiz artışını daha olası görüyor.",
+   "tarih": "2026-12-23T14:43:06.475Z"
+  },
+  {
+   "id": 2756,
+   "metin": "ABD'de dayanıklı mal siparişleri kasımda yüzde 1,6 düştü. Ekonomistler yüzde 0,5'lik düşüş bekliyordu. Ticaret Bakanlığı'nın çarşamba günü açıkladığı verideki gerilemenin büyük bölümü ulaşım ekipmanı siparişlerinden geldi.\n\nEkimdeki artış ilk açıklanan yüzde 0,2'den yüzde 0,1'e çekildi.\n\nGerçekleşen düşüş beklentinin üç katından fazla oldu.",
+   "tarih": "2026-12-23T14:28:00.373Z"
+  },
+  {
+   "id": 2755,
+   "metin": "Ethereum (ETH) geliştiricileri, Izar güncellemesinin ana konsensüs özelliği olarak PQ Orbit'i seçti. ETHLabs'in önerisi, doğrulayıcı imzalarını kuantum bilgisayarlara dayanıklı bir sistemle değiştirmeyi hedefliyor.\n\nYeni imzalar bugünküden yaklaşık 23 kat büyük; bu yüzden en büyük doğrulayıcılar her turda, küçükler sırayla oy verecek.\n\nKüçük doğrulayıcıların ödülü daha çok dalgalanabilir; ETHLabs ortalama ödülün aynı kalacağını söylüyor. Öneri 2027'nin ilk çeyreğini hedefliyor, bir geliştirici ise nisan sonu ya da mayıs başını önerdi.",
+   "tarih": "2026-12-23T13:07:38.831Z"
+  },
+  {
+   "id": 2754,
+   "metin": "BAE'nin ulusal güvenlik danışmanı Şeyh Tahnoon bin Zayed Al Nahyan'ın desteklediği kuruluş, World Liberty Financial'daki yüzde 49'luk payını bağışladı. Wall Street Journal bildirdi.\n\nPay, eski Iowa Demokrat Senatörü Tom Harkin'in gözetimindeki yeni bir hayır kurumuna geçti. Gelir dört ABD kurumuna aktarılacak.\n\nOcak'ta Kongre'nin iki kanadını da devralacak Demokratlar anlaşmaya ilişkin duruşma çağrısı yapmıştı. Elizabeth Warren'ın da şirketin şartlı banka lisansını inceleyeceği bekleniyor.",
+   "tarih": "2026-12-23T12:49:02.631Z"
+  },
+  {
+   "id": 2753,
+   "metin": "Volatility Shares'in XRP ETF'i XRPI, Temmuz 2025'ten beri yüzde 82 değer kaybetti; fon 29 Aralık'ta her on payını bire birleştirecek. Plan, 22 Aralık'ta SEC'e sunulan başvuruda yer aldı.\n\nAynı gün Avalanche (AVAX) (AVAZ), Sui (SUI) (SUIL) ve Cardano (ADA) (CRDX) 2x ETF'leri de aynı oranda birleşecek.\n\nBirleştirme yatırımın değerini değiştirmiyor, yalnız pay sayısını azaltıyor. 25 payı olan 2 pay alacak, artan yarım pay nakit ödenecek; başvuru bunun vergilendirilebilir olabileceğini söylüyor.",
+   "tarih": "2026-12-23T11:24:46.241Z"
+  },
+  {
+   "id": 2752,
+   "metin": "Hyperliquid (HYPE) ETF'lerine yedi işlem günü üst üste para girdi; bu, haziran başından beri en uzun seri. 14 Aralık'ta başlayan seride yaklaşık 17,3 milyon dolar girerken, Bitcoin (BTC) ETF'lerinden aynı dönemde yaklaşık 1,2 milyar dolar çıktı.\n\nEylül-Kasım'da fonlardan yaklaşık 81 milyon dolar çıkmıştı; aralıkta şimdiye kadar dönen 18,6 milyon dolar bunun dörtte birinden az. Seri bozulursa yükü, gelirinin neredeyse tamamını HYPE geri alımına harcayan protokol taşır.",
+   "tarih": "2026-12-23T10:02:54.132Z"
+  },
+  {
+   "id": 2751,
+   "metin": "Çin, Bitcoin (BTC) madenciliği yasağını madencilik cihazlarının üretimini de kapsayacak şekilde genişletmeyi önerdi. Ulusal Kalkınma ve Reform Komisyonu (NDRC) taslak bildirimi salı günü yayımladı.\n\nTaslak ithalat, satış, depolama ve onarımı da kapsıyor; madencilik havuzu işletmeyi de madencilik sayıyor. Görüşler 21 Ocak 2027'ye kadar toplanıyor.\n\nÇin, 2021'deki yasağa rağmen Hashrate Index'in dördüncü çeyrek tahminine göre ağın işlem gücünün yüzde 11,7'sini taşıyor ve ABD ile Rusya'nın ardından üçüncü sırada.",
+   "tarih": "2026-12-23T09:28:47.731Z"
+  },
+  {
+   "id": 2750,
+   "metin": "Zcash (ZEC) son 24 saatte yaklaşık yüzde 18 yükseldi. Anthropic'in araştırması, Zcash mimarisinin kuantum sonrası güvenliğe daha hazır olduğuna işaret etti.\n\nAnthropic, Claude'u kullanarak Bitcoin'in güvenliğini inceledi ve zorluklara rağmen iyimser bir sonuca vardı. ZEC 600 dolardan 840 dolara fırlayıp 710 dolara indi. Bitcoin (BTC) 49.500 dolara çıkıp 47.000 doların biraz üzerine geriledi.\n\nZcash'in tam gizlilik kanıtları henüz tamamlanmadı; ilgi, mimarinin kuantum sonrasına daha hazır görünmesinden geliyor.",
+   "tarih": "2026-12-23T09:04:40.830Z"
+  },
   {
    "id": 2749,
    "metin": "DIA, Upbit'in Kore wonu listelemesinden önce yüzde 175 yükseldi. Upbit, won, Bitcoin (BTC) ve USDT işlemlerini ET saatiyle 03.30 için planladı.\n\nAynı 77 dakikada Bitcoin, Binance'te yüzde 0,43 yükseldi.",
@@ -56,51 +101,6 @@
    "id": 2739,
    "metin": "ABD spot Bitcoin ETF'lerinden 21 Aralık Pazartesi günü 216,71 milyon dolar çıkış oldu; Aralık'taki toplam çıkış yaklaşık 1,93 milyar dolara ulaştı. BlackRock'ın IBIT'i ile Fidelity'nin FBTC'si çıkışın yaklaşık yüzde 94'ünü oluşturdu.\n\nCuma günkü 12,55 milyon dolarlık giriş, altı günlük çıkış serisini kesmişti.\n\nNet varlıklar bir günde 1,32 milyar dolar azaldı; çıkışı aşan kısım Bitcoin'in (BTC) değer kaybından geldi. Glassnode'a göre ortalama ETF sahibi yaklaşık yüzde 40 zararda.",
    "tarih": "2026-12-22T15:10:09.932Z"
-  },
-  {
-   "id": 2738,
-   "metin": "Bitmine, Ethereum (ETH) için kuantum sonrası bir ittifak tanıttı. Grup, saklama hizmeti sunan kurumların kuantum bilgisayarlara dayanıklı doğrulayıcı anahtarlara hazırlanmasına yardım etmeyi hedefliyor.\n\nBitmine geçiş için bir son tarih ya da fon tutarı açıklamadı.",
-   "tarih": "2026-12-22T14:03:16.532Z"
-  },
-  {
-   "id": 2737,
-   "metin": "Binance, Spot/Convert'te Kuaishou Technology, Meituan ve GraniteShares 2x Long NVDA ETF bStocks işlem çiftlerini ekledi.",
-   "tarih": "2026-12-22T12:45:33.432Z"
-  },
-  {
-   "id": 2736,
-   "metin": "Euro Bölgesi tahvil getirileri yükseldi. Piyasa, Avrupa Merkez Bankası'nın (ECB) faiz artıracağını bekliyor.\n\nAvrupa'da faiz artışı beklentisi güçlendikçe ABD ile Avrupa arasındaki faiz farkı daralıyor. Fark daraldıkça dolar endeksinin tek başına güçlenmesi zorlaşıyor. Dolar zayıfladığında kriptoya yer açılabiliyor.",
-   "tarih": "2026-12-22T12:25:54.033Z"
-  },
-  {
-   "id": 2735,
-   "metin": "Aave (AAVE) Labs, V3.8 öncesindeki V1, V2 ve V3 sürümlerinin resmen \"eski\" (legacy) ilan edilmesini önerdi. Öneri kabul edilirse bu sürümler DAO'nun rutin bakımı dışında kalacak, hizmet sağlayıcılar DAO'nun lisans haklarını uygulayabilecek.",
-   "tarih": "2026-12-22T11:22:37.033Z"
-  },
-  {
-   "id": 2734,
-   "metin": "Bitcoin (BTC) ETF'leri ilk iki yılda çektikleri girişlerin yüzde 13'ünü geri verdi. CryptoSlate'e göre dot-com çöküşü bile böyle bir tersine dönüş yaratmadı.\n\nAltın, gümüş ve Nasdaq-100'e para girişi aynı aşamada, bazı olağanüstü kayıplar sırasında bile sürdü.",
-   "tarih": "2026-12-22T10:27:49.031Z"
-  },
-  {
-   "id": 2733,
-   "metin": "Curve, LlamaLend'in bazı piyasalarında yeni kredi vermeyi durdurdu. Borç verenlerin ve borçluların fonlarının risk altında olmadığını açıkladı.\n\nBorçlanmanın yeniden açılması için yol olarak iki yönetişim oylamasını gösterdi.",
-   "tarih": "2026-12-22T08:02:31.134Z"
-  },
-  {
-   "id": 2732,
-   "metin": "The Kobeissi Letter'a göre BlackRock'ın IBIT'inde açığa satış oranı yüzde 4,2 ile fonun Ocak 2024'teki çıkışından beri en yüksek seviyede.\n\nFINRA verisine göre 30 Kasım'da 51.303.332 IBIT hissesi açığa satılmıştı; 13 Kasım'a göre yüzde 45 artış. Put/call oranı da Ekim 2025'teki 0,4'ten 0,9'a çıktı.\n\nAçığı kapatma süresi yaklaşık bir gün, günlük işlem hacmi 60-68 milyon hisse; kapatma baskısı sınırlı. Rekor oran pozisyonların varlığını gösterir, nedenini değil.",
-   "tarih": "2026-12-21T20:25:06.431Z"
-  },
-  {
-   "id": 2731,
-   "metin": "JPMorgan Chase, blokzincir tabanlı ödeme altyapısı Blockchain Deposit Accounts'u (BDA) Japon bankalarına açıyor. Nikkei'ye göre bir Japon banka hizmeti kullanmayı kabul etti; bankanın adı ve başlangıç tarihi açıklanmadı.\n\nBDA'lar şimdiye kadar çok uluslu şirketlerin yurt dışı iştirakleri arasındaki transferlerde kullanıldı. Hesaplar kripto değil, geleneksel para cinsinden mevduat tutuyor.\n\nJPMorgan, mevduat tokeni JPM Coin'i de Japon bankalara sunmayı planlıyor.",
-   "tarih": "2026-12-21T19:28:16.332Z"
-  },
-  {
-   "id": 2730,
-   "metin": "Binance, 29 Ekim'deki hackte çalınan 20,51 milyon dolarlık kripto varlığı geri aldı. 8.426 Ethereum (ETH) ve 74,56 milyon Arbitrum (ARB), 53 gün Arbitrum'un denetiminde kaldıktan sonra 21 Aralık'ta Binance'e döndü.\n\nArbitrum'un Güvenlik Konseyi, hackten saatler sonra ağın kodunu geçici olarak değiştirip varlıkları bir bekleme adresine çekmişti.\n\nVarlıkların değeri 30,25 milyon dolardan 20,51 milyon dolara geriledi (yüzde 32,2). Binance, hukuki taleplere karşı Arbitrum Vakfı'nı tazmin etmeyi kabul etti.",
-   "tarih": "2026-12-21T18:46:31.934Z"
   }
  ]
 }
