@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-22T21:22:52.608Z",
+ "guncelleme": "2026-12-23T08:39:22.650Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2749,
+   "metin": "DIA, Upbit'in Kore wonu listelemesinden önce yüzde 175 yükseldi. Upbit, won, Bitcoin (BTC) ve USDT işlemlerini ET saatiyle 03.30 için planladı.\n\nAynı 77 dakikada Bitcoin, Binance'te yüzde 0,43 yükseldi.",
+   "tarih": "2026-12-23T08:23:11.132Z"
+  },
+  {
+   "id": 2748,
+   "metin": "⚠️ Paribu'nun sıcak cüzdan operasyonlarını etkileyen bir güvenlik hadisesi 22 Aralık 2026 akşamı tespit edildi. Paribu, hadisenin kontrol altına alındığını ve müşteri varlıklarının güvende olduğunu duyurdu.\n\nParibu'ya göre etkilenen tutar, şirketin öz varlıklarının sınırlı bir bölümüne denk geliyor. Finansal etki kullanıcılara yansıtılmayacak.\n\nBu borsada varlığı olanlar için hizmetlerde geçici kısıtlama var. Teknik inceleme sonuçları resmî iletişim kanallarından paylaşılacak. Kayıp tutarı ve etkilenen varlıklar açıklanmadı.",
+   "tarih": "2026-12-23T07:47:20.329Z"
+  },
+  {
+   "id": 2747,
+   "metin": "Bitcoin (BTC) salı günü yüzde 10'a kadar yükselip 50.000 dolara yaklaştı, 48.250 dolar civarında işlem görüyor. CoinGlass'a göre 24 saatte 612 milyon doları aşan likidasyonun yaklaşık yüzde 69'u düşüşe oynayan pozisyonlardandı.\n\nAnthropic'in Claude modeline atfedilen teknik notları Bitcoin için kuantuma dayanıklı güncellemeleri inceleyip Zcash'in (ZEC) şifreleme tasarımını övdü. Zcash yüzde 20'den fazla yükseldi.\n\nBitcoin 2025 rekorunun hâlâ yüzde 61 altında; ABD spot ETF'lerinden son haftalarda belirgin çıkış var.",
+   "tarih": "2026-12-23T05:25:41.531Z"
+  },
+  {
+   "id": 2746,
+   "metin": "Geth, Ethereum'un (ETH) Glamsterdam güncellemesi için ana ağ desteği sunan 1.17.12 sürümünü yayımladı. Sürüm, 26 Ocak'taki güncellemenin yürütme tarafını kapsıyor.\n\nNode işletenlerin uyumlu konsensüs yazılımına da ihtiyacı var. Stake edenlerin (coin kilitleyip getiri alanların) doğrulayıcı istemcilerini de güncellemesi gerekiyor.",
+   "tarih": "2026-12-23T01:44:16.633Z"
+  },
   {
    "id": 2745,
    "metin": "Nvidia çipleri bu yıl, Orta Doğu'da ABD güçlerine saldırmak için kullanılan İran dronlarında bulundu. Çip kaçakçılığına ilişkin endişeler artıyor.",
@@ -81,26 +101,6 @@
    "id": 2730,
    "metin": "Binance, 29 Ekim'deki hackte çalınan 20,51 milyon dolarlık kripto varlığı geri aldı. 8.426 Ethereum (ETH) ve 74,56 milyon Arbitrum (ARB), 53 gün Arbitrum'un denetiminde kaldıktan sonra 21 Aralık'ta Binance'e döndü.\n\nArbitrum'un Güvenlik Konseyi, hackten saatler sonra ağın kodunu geçici olarak değiştirip varlıkları bir bekleme adresine çekmişti.\n\nVarlıkların değeri 30,25 milyon dolardan 20,51 milyon dolara geriledi (yüzde 32,2). Binance, hukuki taleplere karşı Arbitrum Vakfı'nı tazmin etmeyi kabul etti.",
    "tarih": "2026-12-21T18:46:31.934Z"
-  },
-  {
-   "id": 2729,
-   "metin": "Ondo (ONDO) 24 saatte yüzde 24 değer kaybetti. Aynı sürede Bitcoin (BTC) yaklaşık yüzde 3 geriledi.\n\nSatış, Ondo Finance'i kimin yöneteceği kavgasında Delaware'de verilen kararın ardından geldi.",
-   "tarih": "2026-12-21T17:05:20.931Z"
-  },
-  {
-   "id": 2728,
-   "metin": "ABD Senatosu, Hazine Bakanlığı'nın kilit görevlerine yapılan atamaları onayladı.",
-   "tarih": "2026-12-21T16:26:26.130Z"
-  },
-  {
-   "id": 2727,
-   "metin": "BitMine Immersion Technologies'in elindeki Ethereum (ETH) 6.115.953'e ulaştı; bu, toplam arzın yaklaşık yüzde 5'ine denk geliyor. Şirket son bir haftada 6.548 ETH daha aldı.\n\nBitMine İcra Kurulu Başkanı Thomas Lee, 17 aydır her hafta alım yapıldığını söyledi. Elindeki ETH'nin değeri 9,3 milyar dolar.\n\nElindekinin yaklaşık yüzde 85'i MAVAN üzerinde stake edilmiş (kilitlenip getiri sağlıyor); öngörülen yıllık getiri 206 milyon dolar. Alım yavaşlarsa bu getiriyi sürdürmek daha çok önem kazanıyor.",
-   "tarih": "2026-12-21T14:49:03.232Z"
-  },
-  {
-   "id": 2726,
-   "metin": "Strategy 68,3 milyon dolara 1.500 Bitcoin (BTC) daha aldı; alım önceki haftanın 500 BTC'lik alımının üç katı. Şirketin toplam varlığı 855.000 BTC oldu.\n\nStrategy aynı haftada adi hisse (MSTR) satışından 629,5 milyon dolar net gelir elde etti. Bunun yaklaşık yüzde 52,2'si STRC imtiyazlı hissesinin geri alımına gitti.\n\nAlım üç katına çıksa da toplanan paranın yalnızca yaklaşık yüzde 10,9'u Bitcoin'e ayrıldı. Son alım, şirketin ortalama maliyetinin yaklaşık yüzde 39,5 altında yapıldı; bu da ortalama maliyeti düşürmeye imkân veriyor.",
-   "tarih": "2026-12-21T13:26:31.932Z"
   }
  ]
 }
