@@ -1,7 +1,22 @@
 {
- "guncelleme": "2026-12-23T21:28:31.152Z",
+ "guncelleme": "2026-12-24T08:39:50.561Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2766,
+   "metin": "Singapur polisi, Tether (USDT) desteğiyle yaklaşık 4 milyon dolarlık kripto hırsızlığında çalınan fonların neredeyse tamamını bildirimden sonra altı saat içinde geri aldı. Kurtarılan tutar 3.837.149 USDT.\n\nFonlar birkaç cüzdan ve ağdan geçip USDT'ye çevrilerek tek cüzdanda toplanmıştı. Polis bildirimi 25 Kasım'da almıştı.\n\nTether 14 Aralık'ta son 12 ayda 3,7 milyar dolardan fazla varlığı dondurduğunu açıkladı. İhraççı, cüzdanı dondurarak çalıntı fonun daha öteye taşınmasını engelleyebiliyor.",
+   "tarih": "2026-12-24T05:07:14.775Z"
+  },
+  {
+   "id": 2765,
+   "metin": "Japonya Merkez Bankası Başkanı, yapay zekâyı faiz artırımının hızını ve zamanlamasını etkileyen önemli bir etken olarak öne çıkardı.",
+   "tarih": "2026-12-24T05:01:09.475Z"
+  },
+  {
+   "id": 2764,
+   "metin": "⚠️ Türk kripto borsası Paribu, 13,6 milyon dolarlık hack sonrası çekimleri yeniden açtı. Borsa, 39 yetkisiz transferle oluşan kaybın tamamını kendisinin karşılayacağını söyledi.\n\nYatırma ve çekim işlemleri geçici olarak durdurulmuştu. Alım satım bu sürede devam etti.",
+   "tarih": "2026-12-24T04:02:58.774Z"
+  },
   {
    "id": 2763,
    "metin": "Shiba Inu (SHIB) Shibarium ağında ilk gazsız x402 ödemesini yaptı. Çarşamba günkü 1.000 SHIB'lik transferin ağ ücretini gönderen değil, aracı bir hizmet (facilitator) karşıladı.\n\nGeliştirici Mazrael ağ ücretinin yaklaşık 0,00009 BONE olduğunu açıkladı. Bir hafta önce ilk x402 ödemesi WBONE ile yapılmıştı.\n\nMazrael alıcı cüzdanın sahibini ya da transferi yapay zekâ ajanının yaptığını doğrulamadı, SHIB kabul eden bir uygulama da belirtmedi. Tutar bir sentten az, yani şimdilik küçük bir test.",
@@ -86,21 +101,6 @@
    "id": 2747,
    "metin": "Bitcoin (BTC) salı günü yüzde 10'a kadar yükselip 50.000 dolara yaklaştı, 48.250 dolar civarında işlem görüyor. CoinGlass'a göre 24 saatte 612 milyon doları aşan likidasyonun yaklaşık yüzde 69'u düşüşe oynayan pozisyonlardandı.\n\nAnthropic'in Claude modeline atfedilen teknik notları Bitcoin için kuantuma dayanıklı güncellemeleri inceleyip Zcash'in (ZEC) şifreleme tasarımını övdü. Zcash yüzde 20'den fazla yükseldi.\n\nBitcoin 2025 rekorunun hâlâ yüzde 61 altında; ABD spot ETF'lerinden son haftalarda belirgin çıkış var.",
    "tarih": "2026-12-23T05:25:41.531Z"
-  },
-  {
-   "id": 2746,
-   "metin": "Geth, Ethereum'un (ETH) Glamsterdam güncellemesi için ana ağ desteği sunan 1.17.12 sürümünü yayımladı. Sürüm, 26 Ocak'taki güncellemenin yürütme tarafını kapsıyor.\n\nNode işletenlerin uyumlu konsensüs yazılımına da ihtiyacı var. Stake edenlerin (coin kilitleyip getiri alanların) doğrulayıcı istemcilerini de güncellemesi gerekiyor.",
-   "tarih": "2026-12-23T01:44:16.633Z"
-  },
-  {
-   "id": 2745,
-   "metin": "Nvidia çipleri bu yıl, Orta Doğu'da ABD güçlerine saldırmak için kullanılan İran dronlarında bulundu. Çip kaçakçılığına ilişkin endişeler artıyor.",
-   "tarih": "2026-12-22T21:09:37.134Z"
-  },
-  {
-   "id": 2744,
-   "metin": "Nomura Holdings'in kripto iştiraki Laser Digital'de işlemlerin çoğu askıda. Bloomberg'e göre Dubai'deki çalışanlar mesai saatlerinde padel oynuyor. Japon finans devi birimi satmayı da tartıyor.\n\nNomura, 2025'in dördüncü çeyreğindeki milyonlarca dolarlık zararların ardından faaliyeti kıstı. Bloomberg Kasım'da Marex Group'un olası alıcılar arasında olduğunu yazmıştı; banka birimi elinde de tutabilir.\n\nLaser Digital'de kripto fon yönetimi ve dijital varlık şirketlerine yatırımlar sürüyor.",
-   "tarih": "2026-12-22T20:07:03.032Z"
   }
  ]
 }
