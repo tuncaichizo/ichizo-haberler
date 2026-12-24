@@ -1,7 +1,47 @@
 {
- "guncelleme": "2026-12-24T08:39:50.561Z",
+ "guncelleme": "2026-12-24T16:19:46.303Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2774,
+   "metin": "Dolar 2022'den bu yana en iyi yıllık performansına doğru ilerliyor. Çin yuanı ise ticaret ateşkesiyle yükseldi.\n\nABD kontrollü bir dolar istiyor: borçlanmayı sürdürüp borcu zamanla doları eriterek ödemek, güçlü doları kalıcı kılmaya ters düşüyor.",
+   "tarih": "2026-12-24T15:07:53.621Z"
+  },
+  {
+   "id": 2773,
+   "metin": "Rusya'nın en büyük bankası Sberbank, mobil bankacılık uygulaması Sberbank Online'da Bitcoin (BTC) ve Ether (ETH) alım satımını başlattı. Müşteriler Android ve web sürümünde rubleyle işlem yapabiliyor.\n\nBanka 1 Aralık'tan bu yana 40.000'den fazla cüzdan başvurusu aldı. Alım en az 500 rubleyle yapılabiliyor.\n\nNitelikli olmayan yatırımcının yıllık alım sınırı 300.000 ruble. Banka iOS'ta işlemin uygulama güncellemesinden sonra açılacağını söyledi.",
+   "tarih": "2026-12-24T13:06:32.989Z"
+  },
+  {
+   "id": 2772,
+   "metin": "21Shares ve ProShares, ABD'de işlem gören sekiz kripto ETF'sini kapatıyor. Fonlarda işlemlerin, ihraççıya bağlı olarak 4 Ocak ya da 5 Ocak'ta sona ermesi bekleniyor.\n\nTasfiyeye kadar fonları elinde tutan yatırımcılar nakit alacak.",
+   "tarih": "2026-12-24T12:24:42.973Z"
+  },
+  {
+   "id": 2771,
+   "metin": "Santiment verilerine göre 10 ile 10.000 BTC arasında Bitcoin tutan cüzdanlar 17 Aralık'tan bu yana 80.000'den fazla BTC ekledi. Toplam bakiyeleri 13,53 milyon BTC'ye, yani toplam arzın yüzde 67,22'sine çıktı.\n\nSantiment bunu \"memnuniyet verici gelişme\" diye niteledi. Bu cüzdanların hareketi geçmişte BTC'nin yönünü yakından izledi.\n\nBüyük cüzdanlar alırken spot Bitcoin ETF'lerinden Aralık'ta şimdiye kadar 1,98 milyar dolar çıktı. Giriş yalnız altı günde oldu.",
+   "tarih": "2026-12-24T11:44:27.274Z"
+  },
+  {
+   "id": 2770,
+   "metin": "ABD ile Çin ticaret ateşkesini altı ay uzattı. ABD Hazine Bakanı Scott Bessent çarşamba günü duyurdu; ateşkes 10 Temmuz 2027'ye kadar sürecek.\n\nAteşkes 10 Ocak'ta bitecekti, yeni gümrük vergisi artışı korkusu hafifledi. Tayvan'da TAIEX yüzde 2, Japonya'da Nikkei 225 yüzde 0,7 yükseldi.\n\nGümrük vergileri dondurulurken çip cephesi sertleşiyor: ABD Temsilciler Meclisi pazartesi, Çin'in gelişmiş yapay zekâ çiplerine erişimini sıkılaştıran yasa tasarısını kabul etti.",
+   "tarih": "2026-12-24T10:07:23.573Z"
+  },
+  {
+   "id": 2769,
+   "metin": "Bithumb ve Coinone, Initia (INIT) tokenını listeden çıkarmayı planlıyor; INIT çekimleri şu an dondurulmuş durumda.\n\nİki borsa da Initia ağının toparlanmasına bağlı olarak 30 günlük çekim pencereleri uygulamayı planlıyor. Coinone, INIT işlemleri sona ermeden önce müşterilerin bir INIT yatırma adresine sahip olmasını şart koşuyor.",
+   "tarih": "2026-12-24T09:42:40.573Z"
+  },
+  {
+   "id": 2768,
+   "metin": "Ripple'ın (XRP) RLUSD ihraççısı, GENIUS Act kapsamında bir yıllık stablecoin muafiyetinden yararlanabilir. Muafiyet 18 Ocak 2027'de başlıyor.\n\nUygunluk için bir son başvuru tarihi var, muafiyetin üst sınırı da önceki ihraç miktarına bağlı.",
+   "tarih": "2026-12-24T09:24:43.974Z"
+  },
+  {
+   "id": 2767,
+   "metin": "Coinbase, 2028 sonu stablecoin piyasası tahminini 720 milyar dolar düşürdü. Önceki öngörü yaklaşık 1,2 trilyon dolardı, yeni tahmin 480 milyar dolar.\n\nModel son verilere dayandığından kesintiyi çoğunlukla bu yılki arz duraklaması açıklıyor. 2027 sonu hedefi 370 milyar dolar; bugün arz yaklaşık 277 milyar dolar.\n\nBeInCrypto'nun temmuz analizinde arz büyürken Bitcoin (BTC) sonraki 30 günde ortalama yüzde 5, küçülürken yüzde 1 kazandı. Kesintinin boyutundan çok arzın yeniden büyümesi belirleyici olabilir.",
+   "tarih": "2026-12-24T08:46:32.575Z"
+  },
   {
    "id": 2766,
    "metin": "Singapur polisi, Tether (USDT) desteğiyle yaklaşık 4 milyon dolarlık kripto hırsızlığında çalınan fonların neredeyse tamamını bildirimden sonra altı saat içinde geri aldı. Kurtarılan tutar 3.837.149 USDT.\n\nFonlar birkaç cüzdan ve ağdan geçip USDT'ye çevrilerek tek cüzdanda toplanmıştı. Polis bildirimi 25 Kasım'da almıştı.\n\nTether 14 Aralık'ta son 12 ayda 3,7 milyar dolardan fazla varlığı dondurduğunu açıkladı. İhraççı, cüzdanı dondurarak çalıntı fonun daha öteye taşınmasını engelleyebiliyor.",
@@ -61,46 +101,6 @@
    "id": 2755,
    "metin": "Ethereum (ETH) geliştiricileri, Izar güncellemesinin ana konsensüs özelliği olarak PQ Orbit'i seçti. ETHLabs'in önerisi, doğrulayıcı imzalarını kuantum bilgisayarlara dayanıklı bir sistemle değiştirmeyi hedefliyor.\n\nYeni imzalar bugünküden yaklaşık 23 kat büyük; bu yüzden en büyük doğrulayıcılar her turda, küçükler sırayla oy verecek.\n\nKüçük doğrulayıcıların ödülü daha çok dalgalanabilir; ETHLabs ortalama ödülün aynı kalacağını söylüyor. Öneri 2027'nin ilk çeyreğini hedefliyor, bir geliştirici ise nisan sonu ya da mayıs başını önerdi.",
    "tarih": "2026-12-23T13:07:38.831Z"
-  },
-  {
-   "id": 2754,
-   "metin": "BAE'nin ulusal güvenlik danışmanı Şeyh Tahnoon bin Zayed Al Nahyan'ın desteklediği kuruluş, World Liberty Financial'daki yüzde 49'luk payını bağışladı. Wall Street Journal bildirdi.\n\nPay, eski Iowa Demokrat Senatörü Tom Harkin'in gözetimindeki yeni bir hayır kurumuna geçti. Gelir dört ABD kurumuna aktarılacak.\n\nOcak'ta Kongre'nin iki kanadını da devralacak Demokratlar anlaşmaya ilişkin duruşma çağrısı yapmıştı. Elizabeth Warren'ın da şirketin şartlı banka lisansını inceleyeceği bekleniyor.",
-   "tarih": "2026-12-23T12:49:02.631Z"
-  },
-  {
-   "id": 2753,
-   "metin": "Volatility Shares'in XRP ETF'i XRPI, Temmuz 2025'ten beri yüzde 82 değer kaybetti; fon 29 Aralık'ta her on payını bire birleştirecek. Plan, 22 Aralık'ta SEC'e sunulan başvuruda yer aldı.\n\nAynı gün Avalanche (AVAX) (AVAZ), Sui (SUI) (SUIL) ve Cardano (ADA) (CRDX) 2x ETF'leri de aynı oranda birleşecek.\n\nBirleştirme yatırımın değerini değiştirmiyor, yalnız pay sayısını azaltıyor. 25 payı olan 2 pay alacak, artan yarım pay nakit ödenecek; başvuru bunun vergilendirilebilir olabileceğini söylüyor.",
-   "tarih": "2026-12-23T11:24:46.241Z"
-  },
-  {
-   "id": 2752,
-   "metin": "Hyperliquid (HYPE) ETF'lerine yedi işlem günü üst üste para girdi; bu, haziran başından beri en uzun seri. 14 Aralık'ta başlayan seride yaklaşık 17,3 milyon dolar girerken, Bitcoin (BTC) ETF'lerinden aynı dönemde yaklaşık 1,2 milyar dolar çıktı.\n\nEylül-Kasım'da fonlardan yaklaşık 81 milyon dolar çıkmıştı; aralıkta şimdiye kadar dönen 18,6 milyon dolar bunun dörtte birinden az. Seri bozulursa yükü, gelirinin neredeyse tamamını HYPE geri alımına harcayan protokol taşır.",
-   "tarih": "2026-12-23T10:02:54.132Z"
-  },
-  {
-   "id": 2751,
-   "metin": "Çin, Bitcoin (BTC) madenciliği yasağını madencilik cihazlarının üretimini de kapsayacak şekilde genişletmeyi önerdi. Ulusal Kalkınma ve Reform Komisyonu (NDRC) taslak bildirimi salı günü yayımladı.\n\nTaslak ithalat, satış, depolama ve onarımı da kapsıyor; madencilik havuzu işletmeyi de madencilik sayıyor. Görüşler 21 Ocak 2027'ye kadar toplanıyor.\n\nÇin, 2021'deki yasağa rağmen Hashrate Index'in dördüncü çeyrek tahminine göre ağın işlem gücünün yüzde 11,7'sini taşıyor ve ABD ile Rusya'nın ardından üçüncü sırada.",
-   "tarih": "2026-12-23T09:28:47.731Z"
-  },
-  {
-   "id": 2750,
-   "metin": "Zcash (ZEC) son 24 saatte yaklaşık yüzde 18 yükseldi. Anthropic'in araştırması, Zcash mimarisinin kuantum sonrası güvenliğe daha hazır olduğuna işaret etti.\n\nAnthropic, Claude'u kullanarak Bitcoin'in güvenliğini inceledi ve zorluklara rağmen iyimser bir sonuca vardı. ZEC 600 dolardan 840 dolara fırlayıp 710 dolara indi. Bitcoin (BTC) 49.500 dolara çıkıp 47.000 doların biraz üzerine geriledi.\n\nZcash'in tam gizlilik kanıtları henüz tamamlanmadı; ilgi, mimarinin kuantum sonrasına daha hazır görünmesinden geliyor.",
-   "tarih": "2026-12-23T09:04:40.830Z"
-  },
-  {
-   "id": 2749,
-   "metin": "DIA, Upbit'in Kore wonu listelemesinden önce yüzde 175 yükseldi. Upbit, won, Bitcoin (BTC) ve USDT işlemlerini ET saatiyle 03.30 için planladı.\n\nAynı 77 dakikada Bitcoin, Binance'te yüzde 0,43 yükseldi.",
-   "tarih": "2026-12-23T08:23:11.132Z"
-  },
-  {
-   "id": 2748,
-   "metin": "⚠️ Paribu'nun sıcak cüzdan operasyonlarını etkileyen bir güvenlik hadisesi 22 Aralık 2026 akşamı tespit edildi. Paribu, hadisenin kontrol altına alındığını ve müşteri varlıklarının güvende olduğunu duyurdu.\n\nParibu'ya göre etkilenen tutar, şirketin öz varlıklarının sınırlı bir bölümüne denk geliyor. Finansal etki kullanıcılara yansıtılmayacak.\n\nBu borsada varlığı olanlar için hizmetlerde geçici kısıtlama var. Teknik inceleme sonuçları resmî iletişim kanallarından paylaşılacak. Kayıp tutarı ve etkilenen varlıklar açıklanmadı.",
-   "tarih": "2026-12-23T07:47:20.329Z"
-  },
-  {
-   "id": 2747,
-   "metin": "Bitcoin (BTC) salı günü yüzde 10'a kadar yükselip 50.000 dolara yaklaştı, 48.250 dolar civarında işlem görüyor. CoinGlass'a göre 24 saatte 612 milyon doları aşan likidasyonun yaklaşık yüzde 69'u düşüşe oynayan pozisyonlardandı.\n\nAnthropic'in Claude modeline atfedilen teknik notları Bitcoin için kuantuma dayanıklı güncellemeleri inceleyip Zcash'in (ZEC) şifreleme tasarımını övdü. Zcash yüzde 20'den fazla yükseldi.\n\nBitcoin 2025 rekorunun hâlâ yüzde 61 altında; ABD spot ETF'lerinden son haftalarda belirgin çıkış var.",
-   "tarih": "2026-12-23T05:25:41.531Z"
   }
  ]
 }
