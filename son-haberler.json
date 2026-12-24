@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-24T16:19:46.303Z",
+ "guncelleme": "2026-12-24T21:25:48.396Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2775,
+   "metin": "⚠️ Paribu, 22 Aralık 2026'da platformundan yetkisiz çekilen varlıklar için ilgili cüzdanlara zincir üstü mesaj gönderdi. Cüzdanlarda kalan varlıkların yüzde 80'inin 48 saat içinde iadesini istiyor.\n\nİade olursa kalan yüzde 20'lik talebinden vazgeçecek ve kaybın geri alındığını yetkililere bildirecek. Zincir üstü takip ve hukuki süreç sürüyor.\n\nParibu adına gönderilen tek mesaj, paylaşılan kayıtlardaki mesajdır.",
+   "tarih": "2026-12-24T16:23:11.474Z"
+  },
   {
    "id": 2774,
    "metin": "Dolar 2022'den bu yana en iyi yıllık performansına doğru ilerliyor. Çin yuanı ise ticaret ateşkesiyle yükseldi.\n\nABD kontrollü bir dolar istiyor: borçlanmayı sürdürüp borcu zamanla doları eriterek ödemek, güçlü doları kalıcı kılmaya ters düşüyor.",
@@ -96,11 +101,6 @@
    "id": 2756,
    "metin": "ABD'de dayanıklı mal siparişleri kasımda yüzde 1,6 düştü. Ekonomistler yüzde 0,5'lik düşüş bekliyordu. Ticaret Bakanlığı'nın çarşamba günü açıkladığı verideki gerilemenin büyük bölümü ulaşım ekipmanı siparişlerinden geldi.\n\nEkimdeki artış ilk açıklanan yüzde 0,2'den yüzde 0,1'e çekildi.\n\nGerçekleşen düşüş beklentinin üç katından fazla oldu.",
    "tarih": "2026-12-23T14:28:00.373Z"
-  },
-  {
-   "id": 2755,
-   "metin": "Ethereum (ETH) geliştiricileri, Izar güncellemesinin ana konsensüs özelliği olarak PQ Orbit'i seçti. ETHLabs'in önerisi, doğrulayıcı imzalarını kuantum bilgisayarlara dayanıklı bir sistemle değiştirmeyi hedefliyor.\n\nYeni imzalar bugünküden yaklaşık 23 kat büyük; bu yüzden en büyük doğrulayıcılar her turda, küçükler sırayla oy verecek.\n\nKüçük doğrulayıcıların ödülü daha çok dalgalanabilir; ETHLabs ortalama ödülün aynı kalacağını söylüyor. Öneri 2027'nin ilk çeyreğini hedefliyor, bir geliştirici ise nisan sonu ya da mayıs başını önerdi.",
-   "tarih": "2026-12-23T13:07:38.831Z"
   }
  ]
 }
