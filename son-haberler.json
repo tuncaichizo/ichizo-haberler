@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-25T08:52:07.652Z",
+ "guncelleme": "2026-12-25T16:26:32.016Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2780,
+   "metin": "Coinbase, platformundaki bir hatadan yararlanılarak kurumsal nakdinin \"küçük bir bölümünün\" çalındığını açıkladı. Lookonchain'in zincir üstü verileri ise tutarın 85 milyon doları aşabileceğine işaret ediyor.\n\nCoinbase Destek hesabı Noel günü hatanın yamalandığını duyurdu. CSO Jeff Lunglhofer sorunu para yatırma işlemindeki hata olarak tanımladı.\n\nCoinbase müşteri fonlarının etkilenmediğini söylüyor. Lookonchain'e göre 40 cüzdan yaklaşık 86 milyon dolar çekip büyük kısmını ETH ve DAI'ye çevirdi.",
+   "tarih": "2026-12-25T14:24:56.203Z"
+  },
+  {
+   "id": 2779,
+   "metin": "⚠️ Coinbase, para yatırma işlemindeki bir hatadan yararlanan saldırganların şirketin kurumsal nakdinden \"küçük bir miktar\" çaldığını doğruladı. Müşteri varlıkları etkilenmedi, hata giderildi.\n\nAnalist MLM, borsadan saatler içinde yaklaşık 80 milyon dolarlık çekim işaretledi; çoğu USDC, kalanı Coinbase Wrapped BTC (cbBTC). Coinbase kaybın tutarını açıklamadı, çekimlerle bağlantıyı doğrulamadı.\n\nCoinbase, sistemlere ve hesaplara erişim olmadığını söylüyor; sorumluları takip ediyor, fonları geri almaya çalışıyor.",
+   "tarih": "2026-12-25T13:46:08.575Z"
+  },
+  {
+   "id": 2778,
+   "metin": "ABD bankacılık düzenleyicisi Office of the Comptroller of the Currency (OCC), başka şirketler adına stablecoin ihraç etmeyi belirgin biçimde pahalılaştırabilecek bir kuralı yeniden gözden geçiriyor.\n\nOcak'ta yürürlüğe girmesi planlanan düzenlemeye göre OCC'nin denetlediği ihraççılar, bir yıllık giderlerini karşılayacak parayı ayrı tutmak zorunda. Kural bazı iş modellerini mali açıdan sürdürülemez hale getirebilir.",
+   "tarih": "2026-12-25T12:43:54.315Z"
+  },
+  {
+   "id": 2777,
+   "metin": "Aave (AAVE) aralıkta şimdiden 20 milyon doları aşan gelir elde etti. DefiLlama'ya göre önceki rekorlar 2024'te 16,5 milyon, 2025'te 15,5 milyon dolardı.\n\nAave V4'teki tokenize hisse mevduatı Token Terminal'e göre üç ayda 1,8 milyon dolardan 27,1 milyon dolara çıktı. Son hafta eklenen 5,9 milyon dolar, platformlar arasında en yüksek tutar oldu.\n\nAave V4'teki bütün tokenize hisseleri Base üzerinde Coinbase çıkarıyor. Aave'nin hisse işi şimdilik tek bir ihraççıya bağlı.",
+   "tarih": "2026-12-25T09:24:00.774Z"
+  },
   {
    "id": 2776,
    "metin": "Çin, ekonomiyi desteklemek için gelecek yıl harcamalarını artırmayı planlıyor.",
@@ -81,26 +101,6 @@
    "id": 2761,
    "metin": "Aave (AAVE) uygulaması ABD'de sanal hesaplar üzerinden doğrudan para yatırma özelliği ekledi. Gelen ödemeler için hesap ve yönlendirme numaralarını Stripe'ın Bridge'i sağlıyor.\n\nKullanıcılar getiri sağlayan aynı bakiyeden fatura da ödeyebiliyor.",
    "tarih": "2026-12-23T17:43:14.876Z"
-  },
-  {
-   "id": 2760,
-   "metin": "Dolar, enflasyon ve büyüme verilerinin Fed'in faiz artırımı beklentilerini desteklemesiyle değer kazandı.",
-   "tarih": "2026-12-23T17:27:28.874Z"
-  },
-  {
-   "id": 2759,
-   "metin": "ABD'de kasım ayı kişisel tüketim harcamaları (PCE) enflasyonu yıllık yüzde 3,8 ile beklenen yüzde 3,7'nin üzerinde geldi. Gıda ve enerji hariç çekirdek PCE yıllık yüzde 3,4 oldu.\n\nPiyasa veriden önce ocakta bir faiz artırımına yaklaşık yüzde 84 ihtimal veriyordu; veriden sonra bu beklenti biraz yükseldi. Ekonomi üçüncü çeyrekte yıllık yüzde 4,3 büyüdü.\n\nEkonominin güçlü büyümesi Fed'e faizi yükseltmek için alan tanıyor. Faiz beklentisi arttıkça kripto da ABD borsalarıyla birlikte zorlanıyor.",
-   "tarih": "2026-12-23T17:06:58.276Z"
-  },
-  {
-   "id": 2758,
-   "metin": "OKX'in X Layer'ında akıllı sözleşmeler artık standartlaşmış iki kuantum sonrası imza türünü (kuantum bilgisayarlara dayanıklı imza) doğrulayabiliyor. Sıradan işlemler ise hâlâ geleneksel imzalarla yapılıyor.",
-   "tarih": "2026-12-23T15:02:36.075Z"
-  },
-  {
-   "id": 2757,
-   "metin": "ABD'de çekirdek enflasyon yüzde 3,4'e yükseldi, aylık artış hızı ise yavaşladı. Genel enflasyon, Ekim'de revize edilen yüzde 3,9'dan yüzde 3,8'e geriledi.\n\nKalshi'de işlem yapanlar Ocak'ta çeyrek puanlık Fed faiz artışını daha olası görüyor.",
-   "tarih": "2026-12-23T14:43:06.475Z"
   }
  ]
 }
