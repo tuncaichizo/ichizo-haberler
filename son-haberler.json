@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-24T21:25:48.396Z",
+ "guncelleme": "2026-12-25T08:52:07.652Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2776,
+   "metin": "Çin, ekonomiyi desteklemek için gelecek yıl harcamalarını artırmayı planlıyor.",
+   "tarih": "2026-12-25T05:05:27.742Z"
+  },
   {
    "id": 2775,
    "metin": "⚠️ Paribu, 22 Aralık 2026'da platformundan yetkisiz çekilen varlıklar için ilgili cüzdanlara zincir üstü mesaj gönderdi. Cüzdanlarda kalan varlıkların yüzde 80'inin 48 saat içinde iadesini istiyor.\n\nİade olursa kalan yüzde 20'lik talebinden vazgeçecek ve kaybın geri alındığını yetkililere bildirecek. Zincir üstü takip ve hukuki süreç sürüyor.\n\nParibu adına gönderilen tek mesaj, paylaşılan kayıtlardaki mesajdır.",
@@ -96,11 +101,6 @@
    "id": 2757,
    "metin": "ABD'de çekirdek enflasyon yüzde 3,4'e yükseldi, aylık artış hızı ise yavaşladı. Genel enflasyon, Ekim'de revize edilen yüzde 3,9'dan yüzde 3,8'e geriledi.\n\nKalshi'de işlem yapanlar Ocak'ta çeyrek puanlık Fed faiz artışını daha olası görüyor.",
    "tarih": "2026-12-23T14:43:06.475Z"
-  },
-  {
-   "id": 2756,
-   "metin": "ABD'de dayanıklı mal siparişleri kasımda yüzde 1,6 düştü. Ekonomistler yüzde 0,5'lik düşüş bekliyordu. Ticaret Bakanlığı'nın çarşamba günü açıkladığı verideki gerilemenin büyük bölümü ulaşım ekipmanı siparişlerinden geldi.\n\nEkimdeki artış ilk açıklanan yüzde 0,2'den yüzde 0,1'e çekildi.\n\nGerçekleşen düşüş beklentinin üç katından fazla oldu.",
-   "tarih": "2026-12-23T14:28:00.373Z"
   }
  ]
 }
