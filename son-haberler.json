@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-25T16:26:32.016Z",
+ "guncelleme": "2026-12-26T07:46:17.713Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2781,
+   "metin": "Strategy (MSTR) son bildiriminde elindeki Bitcoin'in (BTC) 855.000'e çıktığını gösterdi; bu yıl yaklaşık 14,7 milyar dolarlık alım yapıldı. Hisse başına düşen Bitcoin ise yıl başına göre yüzde 8,7 azaldı.\n\nŞirket yılın en büyük alımını, 34.164 Bitcoin'i, Nisan'da ağırlıkla imtiyazlı hisse Stretch (STRC) satışıyla finanse etti. Sonra bu hisseleri geri almaya milyarlarca dolar harcadı.\n\nŞirketin hisse başına Bitcoin ölçüsü 20 Nisan'da yıl için yüzde 9,5 artıştaydı. Ölçü çıkarılabilecek hisseleri de saydığı için Bitcoin bakiyesi artarken düşebiliyor.",
+   "tarih": "2026-12-26T07:23:40.674Z"
+  },
   {
    "id": 2780,
    "metin": "Coinbase, platformundaki bir hatadan yararlanılarak kurumsal nakdinin \"küçük bir bölümünün\" çalındığını açıkladı. Lookonchain'in zincir üstü verileri ise tutarın 85 milyon doları aşabileceğine işaret ediyor.\n\nCoinbase Destek hesabı Noel günü hatanın yamalandığını duyurdu. CSO Jeff Lunglhofer sorunu para yatırma işlemindeki hata olarak tanımladı.\n\nCoinbase müşteri fonlarının etkilenmediğini söylüyor. Lookonchain'e göre 40 cüzdan yaklaşık 86 milyon dolar çekip büyük kısmını ETH ve DAI'ye çevirdi.",
@@ -96,11 +101,6 @@
    "id": 2762,
    "metin": "Coinbase, BLUR, DOLO ve öteki üç tokenda 22 Ocak'ta işlemleri durduracak. Beş dolar piyasası şimdiden yalnız limit emirlere açık.\n\nCoinbase, işlemler durduktan sonra da müşterilerin bu tokenları çekebileceğini söyledi.",
    "tarih": "2026-12-23T19:46:19.175Z"
-  },
-  {
-   "id": 2761,
-   "metin": "Aave (AAVE) uygulaması ABD'de sanal hesaplar üzerinden doğrudan para yatırma özelliği ekledi. Gelen ödemeler için hesap ve yönlendirme numaralarını Stripe'ın Bridge'i sağlıyor.\n\nKullanıcılar getiri sağlayan aynı bakiyeden fatura da ödeyebiliyor.",
-   "tarih": "2026-12-23T17:43:14.876Z"
   }
  ]
 }
