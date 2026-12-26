@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-26T14:49:51.346Z",
+ "guncelleme": "2026-12-26T22:58:28.265Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2784,
+   "metin": "Wall Street Journal'a göre Kuzey Koreli hackerlar, ayrı bir grubun Binance'ten 6,3 milyar dolar çalmasından önce ikisi yönetici en az beş çalışanın bilgisayarına sızdı.\n\nBilgisayarlardan birinde kurumsal müşteri varlıklarını yöneten platformun anahtarları vardı. Binance, bu varlıkların risk altına girdiğine dair kanıt bulmadığını söyledi.\n\nHırsızlığı 29 Ekim'de TraderTraitor yaptı. Journal, önceki sızmaların hırsızlığı kolaylaştırdığına dair kanıt bulmadı; FBI yetkilisi grupların bilgi paylaşmış olabileceğini söyledi.",
+   "tarih": "2026-12-26T19:24:10.075Z"
+  },
   {
    "id": 2783,
    "metin": "Bitcoin (BTC) ETF'lerine giriş geri döndü. Perşembe günkü girişlerin neredeyse tamamını BlackRock ve Fidelity topladı, diğer dokuz fon net sıfır akış bildirdi. BlackRock'ın IBIT fonunun üzerinde rekor seviyede açığa satış pozisyonu duruyor.",
@@ -96,11 +101,6 @@
    "id": 2765,
    "metin": "Japonya Merkez Bankası Başkanı, yapay zekâyı faiz artırımının hızını ve zamanlamasını etkileyen önemli bir etken olarak öne çıkardı.",
    "tarih": "2026-12-24T05:01:09.475Z"
-  },
-  {
-   "id": 2764,
-   "metin": "⚠️ Türk kripto borsası Paribu, 13,6 milyon dolarlık hack sonrası çekimleri yeniden açtı. Borsa, 39 yetkisiz transferle oluşan kaybın tamamını kendisinin karşılayacağını söyledi.\n\nYatırma ve çekim işlemleri geçici olarak durdurulmuştu. Alım satım bu sürede devam etti.",
-   "tarih": "2026-12-24T04:02:58.774Z"
   }
  ]
 }
