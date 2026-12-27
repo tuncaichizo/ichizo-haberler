@@ -1,7 +1,42 @@
 {
- "guncelleme": "2026-12-26T22:58:28.265Z",
+ "guncelleme": "2026-12-27T09:19:38.329Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2791,
+   "metin": "Starknet (STRK), önerilen bir Layer 1 güvenlik tasarımı için oylama başlattı. Bağlayıcı olmayan oylama, Bitcoin (BTC) ile birleşik madencilik (merge mining) ve blok kesinliği konularını kapsıyor.\n\nStarknet'in çalışan Layer 2 ağı işlemlerini hâlâ Ethereum (ETH) üzerinde takas ediyor.",
+   "tarih": "2026-12-27T08:21:47.341Z"
+  },
+  {
+   "id": 2790,
+   "metin": "Ripple CEO'su Brad Garlinghouse'un yalan makinesinde yüzde 98 aldığı iddiası X'te yayılıyor, ancak ortada resmî bir test yok. Klibi çeken hesap bunun yapay zekâyla yapılan biyometrik analiz olduğunu söyledi.\n\nVideodaki röportaj gerçek: Garlinghouse yaklaşık iki ay önce Swell konferansında Bloomberg Crypto'ya XRP'nin Ripple'ın her işinin merkezinde olduğunu söyledi.\n\nGarlinghouse'a göre RLUSD'nin yaklaşık yarısı XRP Ledger'da. XRP sahipleri ise stablecoin'in büyümesiyle XRP'nin gerilemesini karşılaştırıp Ripple'ı eleştiriyor.",
+   "tarih": "2026-12-27T07:02:30.374Z"
+  },
+  {
+   "id": 2789,
+   "metin": "⚠️ Paribu, 13,6 milyon dolarlık hırsızlığı bir güvenlik aracındaki açığa bağladı. Borsa, saklama sisteminin 214 çekim talebini daha engellediğini söyledi.\n\nParibu CEO'su Yasin Oral, bulguların yapay zekâ kullanımına işaret ettiğini belirtti. Rapor ise belirli bir aracı göstermedi.",
+   "tarih": "2026-12-27T06:42:56.175Z"
+  },
+  {
+   "id": 2788,
+   "metin": "Çin'deki bir taslak, madencilik cihazı üretmeyi de kripto madenciliği olarak sayıyor. Öneri, cihazların depolanmasını ve onarımını da madencilik kapsamına alıyor.\n\nÇin, cihaz üreticilerinin makineleri yurt içinde satmasını zaten yasaklıyor.",
+   "tarih": "2026-12-27T06:22:52.474Z"
+  },
+  {
+   "id": 2787,
+   "metin": "ProPublica, Trump bağlantılı kripto cüzdanlarına giden 366 milyon dolarlık tutarın izini sürdü. Cüzdan bağlantılarını ödeme örüntülerinden ve kamuya açık beyanlardan çıkarım yoluyla belirledi.\n\nBir ether (ETH) transferi, Eric Trump'ın varlığı tanıtmasından iki saatten kısa süre önce yapıldı.",
+   "tarih": "2026-12-27T05:45:38.274Z"
+  },
+  {
+   "id": 2786,
+   "metin": "Teku, Ethereum'un (ETH) 7 Ocak'taki ağ güncellemesi (fork) için zorunlu güncellemeyi yayımladı. Ethereum, Glamsterdam öncesinde doğrulayıcıların çelişkili oylarına verilen cezaları durdurmaya hazırlanıyor.\n\nÇelişkili blok önerilerine verilen cezalar yürürlükte kalacak.",
+   "tarih": "2026-12-27T05:24:33.773Z"
+  },
+  {
+   "id": 2785,
+   "metin": "Binance'in kurucu ortağı Changpeng Zhao'ya göre kuantum ve yapay zekâ Bitcoin'i (BTC) ancak ağ güncelleme yapmayı bırakırsa bitirebilir. Topluluk güncellemeleri oylamayı sürdürürse ağ giderek daha güvenli olur.\n\nRöportaj Kasım sonunda yapıldı, podcast 22 Aralık'ta yayımlandı. BNB Chain'in kuantum sonrası imza doğrulaması getiren Hooke güncellemesi 21 Aralık'ta test ağında açıldı; ana ağ hedefi Ocak 2027.\n\nBitcoin geliştiricileri de geçen hafta Waystone güncellemesini revize edip tartışmalı bir mekanizmayı çıkardı.",
+   "tarih": "2026-12-27T05:03:45.174Z"
+  },
   {
    "id": 2784,
    "metin": "Wall Street Journal'a göre Kuzey Koreli hackerlar, ayrı bir grubun Binance'ten 6,3 milyar dolar çalmasından önce ikisi yönetici en az beş çalışanın bilgisayarına sızdı.\n\nBilgisayarlardan birinde kurumsal müşteri varlıklarını yöneten platformun anahtarları vardı. Binance, bu varlıkların risk altına girdiğine dair kanıt bulmadığını söyledi.\n\nHırsızlığı 29 Ekim'de TraderTraitor yaptı. Journal, önceki sızmaların hırsızlığı kolaylaştırdığına dair kanıt bulmadı; FBI yetkilisi grupların bilgi paylaşmış olabileceğini söyledi.",
@@ -66,41 +101,6 @@
    "id": 2772,
    "metin": "21Shares ve ProShares, ABD'de işlem gören sekiz kripto ETF'sini kapatıyor. Fonlarda işlemlerin, ihraççıya bağlı olarak 4 Ocak ya da 5 Ocak'ta sona ermesi bekleniyor.\n\nTasfiyeye kadar fonları elinde tutan yatırımcılar nakit alacak.",
    "tarih": "2026-12-24T12:24:42.973Z"
-  },
-  {
-   "id": 2771,
-   "metin": "Santiment verilerine göre 10 ile 10.000 BTC arasında Bitcoin tutan cüzdanlar 17 Aralık'tan bu yana 80.000'den fazla BTC ekledi. Toplam bakiyeleri 13,53 milyon BTC'ye, yani toplam arzın yüzde 67,22'sine çıktı.\n\nSantiment bunu \"memnuniyet verici gelişme\" diye niteledi. Bu cüzdanların hareketi geçmişte BTC'nin yönünü yakından izledi.\n\nBüyük cüzdanlar alırken spot Bitcoin ETF'lerinden Aralık'ta şimdiye kadar 1,98 milyar dolar çıktı. Giriş yalnız altı günde oldu.",
-   "tarih": "2026-12-24T11:44:27.274Z"
-  },
-  {
-   "id": 2770,
-   "metin": "ABD ile Çin ticaret ateşkesini altı ay uzattı. ABD Hazine Bakanı Scott Bessent çarşamba günü duyurdu; ateşkes 10 Temmuz 2027'ye kadar sürecek.\n\nAteşkes 10 Ocak'ta bitecekti, yeni gümrük vergisi artışı korkusu hafifledi. Tayvan'da TAIEX yüzde 2, Japonya'da Nikkei 225 yüzde 0,7 yükseldi.\n\nGümrük vergileri dondurulurken çip cephesi sertleşiyor: ABD Temsilciler Meclisi pazartesi, Çin'in gelişmiş yapay zekâ çiplerine erişimini sıkılaştıran yasa tasarısını kabul etti.",
-   "tarih": "2026-12-24T10:07:23.573Z"
-  },
-  {
-   "id": 2769,
-   "metin": "Bithumb ve Coinone, Initia (INIT) tokenını listeden çıkarmayı planlıyor; INIT çekimleri şu an dondurulmuş durumda.\n\nİki borsa da Initia ağının toparlanmasına bağlı olarak 30 günlük çekim pencereleri uygulamayı planlıyor. Coinone, INIT işlemleri sona ermeden önce müşterilerin bir INIT yatırma adresine sahip olmasını şart koşuyor.",
-   "tarih": "2026-12-24T09:42:40.573Z"
-  },
-  {
-   "id": 2768,
-   "metin": "Ripple'ın (XRP) RLUSD ihraççısı, GENIUS Act kapsamında bir yıllık stablecoin muafiyetinden yararlanabilir. Muafiyet 18 Ocak 2027'de başlıyor.\n\nUygunluk için bir son başvuru tarihi var, muafiyetin üst sınırı da önceki ihraç miktarına bağlı.",
-   "tarih": "2026-12-24T09:24:43.974Z"
-  },
-  {
-   "id": 2767,
-   "metin": "Coinbase, 2028 sonu stablecoin piyasası tahminini 720 milyar dolar düşürdü. Önceki öngörü yaklaşık 1,2 trilyon dolardı, yeni tahmin 480 milyar dolar.\n\nModel son verilere dayandığından kesintiyi çoğunlukla bu yılki arz duraklaması açıklıyor. 2027 sonu hedefi 370 milyar dolar; bugün arz yaklaşık 277 milyar dolar.\n\nBeInCrypto'nun temmuz analizinde arz büyürken Bitcoin (BTC) sonraki 30 günde ortalama yüzde 5, küçülürken yüzde 1 kazandı. Kesintinin boyutundan çok arzın yeniden büyümesi belirleyici olabilir.",
-   "tarih": "2026-12-24T08:46:32.575Z"
-  },
-  {
-   "id": 2766,
-   "metin": "Singapur polisi, Tether (USDT) desteğiyle yaklaşık 4 milyon dolarlık kripto hırsızlığında çalınan fonların neredeyse tamamını bildirimden sonra altı saat içinde geri aldı. Kurtarılan tutar 3.837.149 USDT.\n\nFonlar birkaç cüzdan ve ağdan geçip USDT'ye çevrilerek tek cüzdanda toplanmıştı. Polis bildirimi 25 Kasım'da almıştı.\n\nTether 14 Aralık'ta son 12 ayda 3,7 milyar dolardan fazla varlığı dondurduğunu açıkladı. İhraççı, cüzdanı dondurarak çalıntı fonun daha öteye taşınmasını engelleyebiliyor.",
-   "tarih": "2026-12-24T05:07:14.775Z"
-  },
-  {
-   "id": 2765,
-   "metin": "Japonya Merkez Bankası Başkanı, yapay zekâyı faiz artırımının hızını ve zamanlamasını etkileyen önemli bir etken olarak öne çıkardı.",
-   "tarih": "2026-12-24T05:01:09.475Z"
   }
  ]
 }
