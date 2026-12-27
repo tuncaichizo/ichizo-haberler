@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-27T09:19:38.329Z",
+ "guncelleme": "2026-12-27T16:31:20.065Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2796,
+   "metin": "Jupiter DAO, JUP stake etme (coin kilitleyip getiri alma) ödüllerini yarı oranda uzattı. 2027 ödemeleri için hazinede duran 100 milyon JUP kullanılacak.\n\nJupiter, ödül kesintisiyle JUP'u stake edip aynı anda açığa satan yatırımcıları caydırmak istediğini söyledi.",
+   "tarih": "2026-12-27T15:42:29.912Z"
+  },
+  {
+   "id": 2795,
+   "metin": "Lido, bir güvenlik olayının ardından 259.596 Ethereum'u (ETH) taşıyor. Doğrulayıcılar (ağda işlem onaylayan düğümler) çevrimdışı kaldığı için stETH sahipleri şu an zaten daha az getiri alıyor.\n\nLido, kaçırılan ödüllerin karşılanması için Launchnodes'tan stETH sahiplerine geri ödeme yapmasını istemeyi planlıyor.",
+   "tarih": "2026-12-27T12:41:41.974Z"
+  },
+  {
+   "id": 2794,
+   "metin": "İran, savaş nedeniyle mali kaynaklar daralırken askeri harcamaları öncelikli tutuyor.",
+   "tarih": "2026-12-27T12:23:50.057Z"
+  },
+  {
+   "id": 2793,
+   "metin": "Çin, ABD'nin ticaret engellerine yönelik soruşturmalarını tamamladı, ancak bulguları açıklamadı.",
+   "tarih": "2026-12-27T10:44:42.273Z"
+  },
+  {
+   "id": 2792,
+   "metin": "Samani bağlantılı cüzdanlar FalconX'e 180.509 Solana (SOL) gönderdi. İki cüzdan 27 Kasım ile 26 Aralık arasında FalconX ve Wintermute'e toplam yaklaşık 1,91 milyon SOL yolladı.\n\nBu adreslere yapılan yatırmalar tek başına satış olduğunu göstermiyor.",
+   "tarih": "2026-12-27T09:21:40.374Z"
+  },
   {
    "id": 2791,
    "metin": "Starknet (STRK), önerilen bir Layer 1 güvenlik tasarımı için oylama başlattı. Bağlayıcı olmayan oylama, Bitcoin (BTC) ile birleşik madencilik (merge mining) ve blok kesinliği konularını kapsıyor.\n\nStarknet'in çalışan Layer 2 ağı işlemlerini hâlâ Ethereum (ETH) üzerinde takas ediyor.",
@@ -76,31 +101,6 @@
    "id": 2777,
    "metin": "Aave (AAVE) aralıkta şimdiden 20 milyon doları aşan gelir elde etti. DefiLlama'ya göre önceki rekorlar 2024'te 16,5 milyon, 2025'te 15,5 milyon dolardı.\n\nAave V4'teki tokenize hisse mevduatı Token Terminal'e göre üç ayda 1,8 milyon dolardan 27,1 milyon dolara çıktı. Son hafta eklenen 5,9 milyon dolar, platformlar arasında en yüksek tutar oldu.\n\nAave V4'teki bütün tokenize hisseleri Base üzerinde Coinbase çıkarıyor. Aave'nin hisse işi şimdilik tek bir ihraççıya bağlı.",
    "tarih": "2026-12-25T09:24:00.774Z"
-  },
-  {
-   "id": 2776,
-   "metin": "Çin, ekonomiyi desteklemek için gelecek yıl harcamalarını artırmayı planlıyor.",
-   "tarih": "2026-12-25T05:05:27.742Z"
-  },
-  {
-   "id": 2775,
-   "metin": "⚠️ Paribu, 22 Aralık 2026'da platformundan yetkisiz çekilen varlıklar için ilgili cüzdanlara zincir üstü mesaj gönderdi. Cüzdanlarda kalan varlıkların yüzde 80'inin 48 saat içinde iadesini istiyor.\n\nİade olursa kalan yüzde 20'lik talebinden vazgeçecek ve kaybın geri alındığını yetkililere bildirecek. Zincir üstü takip ve hukuki süreç sürüyor.\n\nParibu adına gönderilen tek mesaj, paylaşılan kayıtlardaki mesajdır.",
-   "tarih": "2026-12-24T16:23:11.474Z"
-  },
-  {
-   "id": 2774,
-   "metin": "Dolar 2022'den bu yana en iyi yıllık performansına doğru ilerliyor. Çin yuanı ise ticaret ateşkesiyle yükseldi.\n\nABD kontrollü bir dolar istiyor: borçlanmayı sürdürüp borcu zamanla doları eriterek ödemek, güçlü doları kalıcı kılmaya ters düşüyor.",
-   "tarih": "2026-12-24T15:07:53.621Z"
-  },
-  {
-   "id": 2773,
-   "metin": "Rusya'nın en büyük bankası Sberbank, mobil bankacılık uygulaması Sberbank Online'da Bitcoin (BTC) ve Ether (ETH) alım satımını başlattı. Müşteriler Android ve web sürümünde rubleyle işlem yapabiliyor.\n\nBanka 1 Aralık'tan bu yana 40.000'den fazla cüzdan başvurusu aldı. Alım en az 500 rubleyle yapılabiliyor.\n\nNitelikli olmayan yatırımcının yıllık alım sınırı 300.000 ruble. Banka iOS'ta işlemin uygulama güncellemesinden sonra açılacağını söyledi.",
-   "tarih": "2026-12-24T13:06:32.989Z"
-  },
-  {
-   "id": 2772,
-   "metin": "21Shares ve ProShares, ABD'de işlem gören sekiz kripto ETF'sini kapatıyor. Fonlarda işlemlerin, ihraççıya bağlı olarak 4 Ocak ya da 5 Ocak'ta sona ermesi bekleniyor.\n\nTasfiyeye kadar fonları elinde tutan yatırımcılar nakit alacak.",
-   "tarih": "2026-12-24T12:24:42.973Z"
   }
  ]
 }
