@@ -1,7 +1,17 @@
 {
- "guncelleme": "2026-12-27T16:31:20.065Z",
+ "guncelleme": "2026-12-28T07:56:07.371Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2798,
+   "metin": "ABD Başkanı Donald Trump, ABD ordusunun Küba'nın Havana Limanı'ndaki askeri tesisi ve donanma tersanesini vurduğunu açıkladı. Trump, saldırının tamamen başarılı geçtiğini ve saldırı amaçlı silahların yok edildiğini söyledi.\n\nTrump'a göre Küba yönetimi tesiste insansız araçlar üretip test ediyordu; Küba karşılık verirse \"çok daha güçlü ve ağır\" bir saldırı geleceği uyarısında bulundu. Çin Dışişleri Sözcüsü Guo Jiakun ile aralarında Cumhuriyetçilerin de olduğu ABD'li milletvekilleri saldırıdan önce uyarmıştı.",
+   "tarih": "2026-12-28T07:45:09.978Z"
+  },
+  {
+   "id": 2797,
+   "metin": "Mt. Gox bağlantılı cüzdanlar 34.358 Bitcoin (BTC) taşıdı. Her iki alıcı adres de Bitcoin'i başka adreslere aktardı; The Defiant'a göre bu transferler borsaya yatırıldığını ya da yeni bir alacaklı ödemesi turu başladığını göstermiyor.",
+   "tarih": "2026-12-28T05:42:17.299Z"
+  },
   {
    "id": 2796,
    "metin": "Jupiter DAO, JUP stake etme (coin kilitleyip getiri alma) ödüllerini yarı oranda uzattı. 2027 ödemeleri için hazinede duran 100 milyon JUP kullanılacak.\n\nJupiter, ödül kesintisiyle JUP'u stake edip aynı anda açığa satan yatırımcıları caydırmak istediğini söyledi.",
@@ -91,16 +101,6 @@
    "id": 2779,
    "metin": "⚠️ Coinbase, para yatırma işlemindeki bir hatadan yararlanan saldırganların şirketin kurumsal nakdinden \"küçük bir miktar\" çaldığını doğruladı. Müşteri varlıkları etkilenmedi, hata giderildi.\n\nAnalist MLM, borsadan saatler içinde yaklaşık 80 milyon dolarlık çekim işaretledi; çoğu USDC, kalanı Coinbase Wrapped BTC (cbBTC). Coinbase kaybın tutarını açıklamadı, çekimlerle bağlantıyı doğrulamadı.\n\nCoinbase, sistemlere ve hesaplara erişim olmadığını söylüyor; sorumluları takip ediyor, fonları geri almaya çalışıyor.",
    "tarih": "2026-12-25T13:46:08.575Z"
-  },
-  {
-   "id": 2778,
-   "metin": "ABD bankacılık düzenleyicisi Office of the Comptroller of the Currency (OCC), başka şirketler adına stablecoin ihraç etmeyi belirgin biçimde pahalılaştırabilecek bir kuralı yeniden gözden geçiriyor.\n\nOcak'ta yürürlüğe girmesi planlanan düzenlemeye göre OCC'nin denetlediği ihraççılar, bir yıllık giderlerini karşılayacak parayı ayrı tutmak zorunda. Kural bazı iş modellerini mali açıdan sürdürülemez hale getirebilir.",
-   "tarih": "2026-12-25T12:43:54.315Z"
-  },
-  {
-   "id": 2777,
-   "metin": "Aave (AAVE) aralıkta şimdiden 20 milyon doları aşan gelir elde etti. DefiLlama'ya göre önceki rekorlar 2024'te 16,5 milyon, 2025'te 15,5 milyon dolardı.\n\nAave V4'teki tokenize hisse mevduatı Token Terminal'e göre üç ayda 1,8 milyon dolardan 27,1 milyon dolara çıktı. Son hafta eklenen 5,9 milyon dolar, platformlar arasında en yüksek tutar oldu.\n\nAave V4'teki bütün tokenize hisseleri Base üzerinde Coinbase çıkarıyor. Aave'nin hisse işi şimdilik tek bir ihraççıya bağlı.",
-   "tarih": "2026-12-25T09:24:00.774Z"
   }
  ]
 }
