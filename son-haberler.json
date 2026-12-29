@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-28T18:52:20.102Z",
+ "guncelleme": "2026-12-29T09:55:52.537Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2811,
+   "metin": "Hyperliquid (HYPE) ETF'lerine üst üste dördüncü haftada giriş oldu. Son hafta 8,4 milyon dolar girdi, dört haftalık toplam 19,3 milyon dolara çıktı. Seri Eylül'den beri en uzunu.\n\nPlatform, USDC rezervlerinden elde ettiği getiriyi HYPE alımına yönlendiriyor. Dört ayda alıma 59,16 milyon dolar gitti, son 30 günlük dönem 13,75 milyon dolar.\n\nPlatformun dört aylık alımı, ETF'lere dört haftada giren tutarın üç katını aşıyor.",
+   "tarih": "2026-12-29T09:23:39.947Z"
+  },
+  {
+   "id": 2810,
+   "metin": "MAGMA, Upbit'in listeleme duyurusundan önce yüzde 73 yükseldi. Güney Kore borsası Upbit, işlemlerin başlangıcını üç saat erteledi.\n\nMAGMA, Upbit'te Bitcoin (BTC) ve USDT çiftleriyle işlem görecek. Won çifti olmayacak.",
+   "tarih": "2026-12-29T08:02:30.546Z"
+  },
+  {
+   "id": 2809,
+   "metin": "Vietnam, kripto yatırımcılarına lisanssız işlem için altı ay süre tanıdı. 24 Aralık'taki lisansla birlikte, lisanslı sağlayıcılar dışında yapılan işlemlere olası cezaların başlangıcı Haziran 2027'ye denk geliyor.",
+   "tarih": "2026-12-29T07:46:29.546Z"
+  },
+  {
+   "id": 2808,
+   "metin": "Hedera (HBAR), ağ için bakım planladı. Başlık bunun blok akışı geçişi olmadığını söylüyor. Ana ağ şu an v0.79.4 sürümünde çalışıyor.\n\nOperatör kılavuzu, tek imzalı veri akışına geçişi 27 Ocak'a ve v0.80 sürümüne bağlıyor.",
+   "tarih": "2026-12-29T05:23:49.145Z"
+  },
+  {
+   "id": 2807,
+   "metin": "Putin, yasa dışı kripto madenciliği ve kayıtsız madencilik altyapısı için cezai sorumluluk getiren yasayı imzaladı. Örgütlü gruplarda ve çok büyük tutarlarda hapis cezası beş yıla kadar çıkıyor.\n\nYasa Pazartesi günü resmî portalda yayımlandı, 10 gün sonra yürürlüğe girecek. 3,5 milyon rubleyi aşan zarar ya da gelirde 1,5 milyon rubleye kadar para cezası ya da iki yıla kadar zorunlu çalışma var.\n\nMadencilik, resmî kayıt yaptıran girişimci ve tüzel kişilere açık kalıyor.",
+   "tarih": "2026-12-29T05:04:24.150Z"
+  },
   {
    "id": 2806,
    "metin": "Lido katkıcıları, doğrulayıcı anahtarlarının kuantum sonrası (kuantum bilgisayarlara dayanıklı) anahtarlara geçirilmesini önerdi. Plan, iki topluluk stake modülünde operatör kaydını ve anahtar yüklemelerini dondurmayı içeriyor.\n\nKatkıcılara göre stETH sahiplerinin herhangi bir işlem yapması gerekmeyecek.",
@@ -76,31 +101,6 @@
    "id": 2792,
    "metin": "Samani bağlantılı cüzdanlar FalconX'e 180.509 Solana (SOL) gönderdi. İki cüzdan 27 Kasım ile 26 Aralık arasında FalconX ve Wintermute'e toplam yaklaşık 1,91 milyon SOL yolladı.\n\nBu adreslere yapılan yatırmalar tek başına satış olduğunu göstermiyor.",
    "tarih": "2026-12-27T09:21:40.374Z"
-  },
-  {
-   "id": 2791,
-   "metin": "Starknet (STRK), önerilen bir Layer 1 güvenlik tasarımı için oylama başlattı. Bağlayıcı olmayan oylama, Bitcoin (BTC) ile birleşik madencilik (merge mining) ve blok kesinliği konularını kapsıyor.\n\nStarknet'in çalışan Layer 2 ağı işlemlerini hâlâ Ethereum (ETH) üzerinde takas ediyor.",
-   "tarih": "2026-12-27T08:21:47.341Z"
-  },
-  {
-   "id": 2790,
-   "metin": "Ripple CEO'su Brad Garlinghouse'un yalan makinesinde yüzde 98 aldığı iddiası X'te yayılıyor, ancak ortada resmî bir test yok. Klibi çeken hesap bunun yapay zekâyla yapılan biyometrik analiz olduğunu söyledi.\n\nVideodaki röportaj gerçek: Garlinghouse yaklaşık iki ay önce Swell konferansında Bloomberg Crypto'ya XRP'nin Ripple'ın her işinin merkezinde olduğunu söyledi.\n\nGarlinghouse'a göre RLUSD'nin yaklaşık yarısı XRP Ledger'da. XRP sahipleri ise stablecoin'in büyümesiyle XRP'nin gerilemesini karşılaştırıp Ripple'ı eleştiriyor.",
-   "tarih": "2026-12-27T07:02:30.374Z"
-  },
-  {
-   "id": 2789,
-   "metin": "⚠️ Paribu, 13,6 milyon dolarlık hırsızlığı bir güvenlik aracındaki açığa bağladı. Borsa, saklama sisteminin 214 çekim talebini daha engellediğini söyledi.\n\nParibu CEO'su Yasin Oral, bulguların yapay zekâ kullanımına işaret ettiğini belirtti. Rapor ise belirli bir aracı göstermedi.",
-   "tarih": "2026-12-27T06:42:56.175Z"
-  },
-  {
-   "id": 2788,
-   "metin": "Çin'deki bir taslak, madencilik cihazı üretmeyi de kripto madenciliği olarak sayıyor. Öneri, cihazların depolanmasını ve onarımını da madencilik kapsamına alıyor.\n\nÇin, cihaz üreticilerinin makineleri yurt içinde satmasını zaten yasaklıyor.",
-   "tarih": "2026-12-27T06:22:52.474Z"
-  },
-  {
-   "id": 2787,
-   "metin": "ProPublica, Trump bağlantılı kripto cüzdanlarına giden 366 milyon dolarlık tutarın izini sürdü. Cüzdan bağlantılarını ödeme örüntülerinden ve kamuya açık beyanlardan çıkarım yoluyla belirledi.\n\nBir ether (ETH) transferi, Eric Trump'ın varlığı tanıtmasından iki saatten kısa süre önce yapıldı.",
-   "tarih": "2026-12-27T05:45:38.274Z"
   }
  ]
 }
