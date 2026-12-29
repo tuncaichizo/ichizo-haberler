@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-29T17:51:30.683Z",
+ "guncelleme": "2026-12-29T23:24:45.295Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2822,
+   "metin": "Ethereum (ETH) geliştiricileri, çelişkili oy veren doğrulayıcılara kesilen otomatik cezayı 7 Ocak'taki güncellemeyle geçici olarak kapatmayı planladı. Ethereum Vakfı, yapay zekâdaki olası ilerlemelerin imza taklidine yol açabileceğini söyledi.\n\nÖnlem önce 26 Ocak'taki Glamsterdam güncellemesiyle gelecekti, 19 gün öne çekildi.\n\nAskıya alma, tek anahtarın ele geçirilmesiyle 131.072'ye kadar dürüst doğrulayıcının cezalandırılması riskini kapatıyor, ama çelişkili oya karşı caydırıcı cezayı da kaldırıyor. Sıradan kullanıcıların işlem yapması gerekmiyor.",
+   "tarih": "2026-12-29T21:05:51.444Z"
+  },
+  {
+   "id": 2821,
+   "metin": "Ethereum (ETH), doğrulayıcı anahtarlarının değişimini hızlandırmak için Hegotá güncellemesini ikiye bölüyor. Izar'ın henüz bir etkinleşme tarihi yok.\n\nLido'nun topluluk stake etme teknik lideri, protokoldeki bazı node işletmecilerinin yeni anahtarları göndermek için yaklaşık bir haftası olabileceğini tahmin etti.",
+   "tarih": "2026-12-29T20:21:46.045Z"
+  },
+  {
+   "id": 2820,
+   "metin": "Kanada'nın 10 yıllık tahvil getirisi, küresel borç senetlerindeki satış dalgasıyla birlikte yükseldi.",
+   "tarih": "2026-12-29T20:09:11.145Z"
+  },
+  {
+   "id": 2818,
+   "metin": "Aave (AAVE) V4'ün Avalanche (AVAX) üzerindeki mevduatı 675 milyon dolara çıktı. Son 30 gündeki artışın yaklaşık yüzde 93'ü USDe ile Tether'in USDt'sinden geldi.\n\nBir risk incelemesi, USDe piyasasına yatırılan tutarın neredeyse tamamını tek bir pozisyonun sağladığını tespit etti.",
+   "tarih": "2026-12-29T18:24:48.448Z"
+  },
+  {
+   "id": 2817,
+   "metin": "The Defiant'a göre SoFi ve Paxos, ABD'nin stablecoin yasası GENIUS Act kapsamında onay için başvurdu.\n\nYasa 18 Ocak'ta yürürlüğe girecek. Bekleyen bir başvuru tek başına şirketlerin ABD'de ödeme amaçlı stablecoin ihracına devam etmesine izin vermiyor.",
+   "tarih": "2026-12-29T18:09:19.346Z"
+  },
   {
    "id": 2816,
    "metin": "EigenLayer, kendi ETH'ini yeniden kilitleyip ek getiri kazanan (restake eden) kullanıcılar için kalıcı çıkış yolu açtı. Yükseltme Ethereum üzerinde yayında.\n\nEmekli edilmiş EigenPod'ların sahipleri, ETH sözleşmeye ulaştıkça son bakiye kontrolü yapılmadan çekim yapabiliyor.",
@@ -76,31 +101,6 @@
    "id": 2802,
    "metin": "Vietnam Maliye Bakanlığı, Perşembe günü ilk kripto borsası lisansını Sacom Crypto Asset Exchange'e (SCEX) verdi. Yerli yatırımcılara lisanssız platformlarda işlem yapmak için altı aylık süre tanındı.\n\nLisans pilot program kapsamında verildi; SCEX'in sermayesi 10 trilyon dong (385 milyon dolar). Borsa Eylül 2025'te Loc Phat Vietnam Crypto Asset Exchange (LPEX) adıyla kuruldu, adını Nisan 2026'da değiştirdi.\n\nSüre dolunca lisanssız platformda işlem yapanlara ihlalin ağırlığına göre idari ceza ya da cezai kovuşturma uygulanabilir.",
    "tarih": "2026-12-28T14:07:52.839Z"
-  },
-  {
-   "id": 2801,
-   "metin": "ABD Başkanı Donald Trump, Truth Social'da Federal Reserve'i (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" ilan edip faiz indirimi istedi. Borç faizinin savunma bütçesini bile aştığını söyledi.\n\nFed faizi yüzde 4,25'te. Aralık'ta artırım yapan Fed, 2027 için en az iki artırım daha öngörüyor.\n\nFaiz gideri savunma harcamasını geçtiği için yüksek faizin yükünü ilk hazine hissediyor. Fed'in tahminleri ise şimdilik indirimi değil, artırımı gösteriyor.",
-   "tarih": "2026-12-28T13:26:23.827Z"
-  },
-  {
-   "id": 2800,
-   "metin": "21shares, kaldıraçlı Dogecoin (DOGE), Sui (SUI) ve Hyperliquid (HYPE) ETF'lerini kapatıyor. Üç fon 23 Aralık'ta tasfiye sürecine girdi.\n\nNasdaq'ta işlemlerin 4 Ocak'a kadar sürmesi bekleniyor.",
-   "tarih": "2026-12-28T11:03:56.168Z"
-  },
-  {
-   "id": 2799,
-   "metin": "Nomura Holdings, İsviçre merkezli kripto iştiraki Laser Digital'i İngiliz emtia vadeli işlem şirketi Marex'e satıyor. Marex, Nomura'nın Laser Digital'deki payının tamamını alacak.\n\nAnlaşmanın 2027'nin ilk yarısında, düzenleyici onayla kapanması bekleniyor. Nikkei'ye göre Nomura, kripto tutmanın mali düzenlemelerde ağır sermaye şartı getirmesi yüzünden birimi kârsız buldu.\n\nLaser Digital, Ağustos'ta Japonya iştiraki için kripto varlık borsası hizmet kaydını tamamlamıştı; Nomura yine de satışa gitti.",
-   "tarih": "2026-12-28T10:04:05.375Z"
-  },
-  {
-   "id": 2798,
-   "metin": "ABD Başkanı Donald Trump, ABD ordusunun Küba'nın Havana Limanı'ndaki askeri tesisi ve donanma tersanesini vurduğunu açıkladı. Trump, saldırının tamamen başarılı geçtiğini ve saldırı amaçlı silahların yok edildiğini söyledi.\n\nTrump'a göre Küba yönetimi tesiste insansız araçlar üretip test ediyordu; Küba karşılık verirse \"çok daha güçlü ve ağır\" bir saldırı geleceği uyarısında bulundu. Çin Dışişleri Sözcüsü Guo Jiakun ile aralarında Cumhuriyetçilerin de olduğu ABD'li milletvekilleri saldırıdan önce uyarmıştı.",
-   "tarih": "2026-12-28T07:45:09.978Z"
-  },
-  {
-   "id": 2797,
-   "metin": "Mt. Gox bağlantılı cüzdanlar 34.358 Bitcoin (BTC) taşıdı. Her iki alıcı adres de Bitcoin'i başka adreslere aktardı; The Defiant'a göre bu transferler borsaya yatırıldığını ya da yeni bir alacaklı ödemesi turu başladığını göstermiyor.",
-   "tarih": "2026-12-28T05:42:17.299Z"
   }
  ]
 }
