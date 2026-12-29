@@ -1,7 +1,32 @@
 {
- "guncelleme": "2026-12-29T09:55:52.537Z",
+ "guncelleme": "2026-12-29T17:51:30.683Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2816,
+   "metin": "EigenLayer, kendi ETH'ini yeniden kilitleyip ek getiri kazanan (restake eden) kullanıcılar için kalıcı çıkış yolu açtı. Yükseltme Ethereum üzerinde yayında.\n\nEmekli edilmiş EigenPod'ların sahipleri, ETH sözleşmeye ulaştıkça son bakiye kontrolü yapılmadan çekim yapabiliyor.",
+   "tarih": "2026-12-29T17:23:35.065Z"
+  },
+  {
+   "id": 2815,
+   "metin": "Unlost, Kaspa (KAS) ödemelerine başladı. İlk üç ödeme, Unlost'un başlangıçta saklama altına aldığı KAS'ın yalnızca yaklaşık yüzde 0,08'ini geri verdi.\n\n1,586 milyar KAS'lık bir talep ise hâlâ incelemeyi bekliyor.",
+   "tarih": "2026-12-29T13:43:26.246Z"
+  },
+  {
+   "id": 2814,
+   "metin": "Kasplex, Layer 2 hizmetlerini Mart 2027'de sonlandıracağını duyurdu ve kullanıcıları KAS çekimi yapmaya çağırdı.\n\nKAS köprüsü, Kasplex'in genel hizmetleri bitirdiği Mart 2027'de çalışmayı durduracak. Ekip kesin bir kapanış tarihi vermedi.",
+   "tarih": "2026-12-29T12:27:47.245Z"
+  },
+  {
+   "id": 2813,
+   "metin": "Kazakistan ilk stratejik Bitcoin (BTC) madenciliği projesini başlattı, üretimin bir bölümü devletin kripto rezervine gidiyor. Başbakan Yardımcısı Zhaslan Madiyev 29 Aralık'ta hükümet toplantısında doğruladı.\n\nOnaylı madenciler elektrik kotası alıyor, karşılığında üretimin bir payını rezerve veriyor. Madiyev miktarı, işletmeciyi ve rezervin büyüklüğünü açıklamadı.\n\nMadenciler üretimin bir kısmını maliyet için satar. Rezerve giden pay devlette durdukça bu satıştan çıkar, pay küçükse ya da rezerv satarsa etkisi kalmaz.",
+   "tarih": "2026-12-29T10:46:13.752Z"
+  },
+  {
+   "id": 2812,
+   "metin": "SoSoValue verilerine göre Bitcoin (BTC) hazinelerinin elindeki Bitcoin, ABD spot ETF'lerinin tuttuğunu geçti. Eylül sonundan bu yana aradaki farkın değişiminin yaklaşık yüzde 85'i, fonların tahmini varlıklarındaki düşüşten kaynaklandı.",
+   "tarih": "2026-12-29T10:06:51.876Z"
+  },
   {
    "id": 2811,
    "metin": "Hyperliquid (HYPE) ETF'lerine üst üste dördüncü haftada giriş oldu. Son hafta 8,4 milyon dolar girdi, dört haftalık toplam 19,3 milyon dolara çıktı. Seri Eylül'den beri en uzunu.\n\nPlatform, USDC rezervlerinden elde ettiği getiriyi HYPE alımına yönlendiriyor. Dört ayda alıma 59,16 milyon dolar gitti, son 30 günlük dönem 13,75 milyon dolar.\n\nPlatformun dört aylık alımı, ETF'lere dört haftada giren tutarın üç katını aşıyor.",
@@ -76,31 +101,6 @@
    "id": 2797,
    "metin": "Mt. Gox bağlantılı cüzdanlar 34.358 Bitcoin (BTC) taşıdı. Her iki alıcı adres de Bitcoin'i başka adreslere aktardı; The Defiant'a göre bu transferler borsaya yatırıldığını ya da yeni bir alacaklı ödemesi turu başladığını göstermiyor.",
    "tarih": "2026-12-28T05:42:17.299Z"
-  },
-  {
-   "id": 2796,
-   "metin": "Jupiter DAO, JUP stake etme (coin kilitleyip getiri alma) ödüllerini yarı oranda uzattı. 2027 ödemeleri için hazinede duran 100 milyon JUP kullanılacak.\n\nJupiter, ödül kesintisiyle JUP'u stake edip aynı anda açığa satan yatırımcıları caydırmak istediğini söyledi.",
-   "tarih": "2026-12-27T15:42:29.912Z"
-  },
-  {
-   "id": 2795,
-   "metin": "Lido, bir güvenlik olayının ardından 259.596 Ethereum'u (ETH) taşıyor. Doğrulayıcılar (ağda işlem onaylayan düğümler) çevrimdışı kaldığı için stETH sahipleri şu an zaten daha az getiri alıyor.\n\nLido, kaçırılan ödüllerin karşılanması için Launchnodes'tan stETH sahiplerine geri ödeme yapmasını istemeyi planlıyor.",
-   "tarih": "2026-12-27T12:41:41.974Z"
-  },
-  {
-   "id": 2794,
-   "metin": "İran, savaş nedeniyle mali kaynaklar daralırken askeri harcamaları öncelikli tutuyor.",
-   "tarih": "2026-12-27T12:23:50.057Z"
-  },
-  {
-   "id": 2793,
-   "metin": "Çin, ABD'nin ticaret engellerine yönelik soruşturmalarını tamamladı, ancak bulguları açıklamadı.",
-   "tarih": "2026-12-27T10:44:42.273Z"
-  },
-  {
-   "id": 2792,
-   "metin": "Samani bağlantılı cüzdanlar FalconX'e 180.509 Solana (SOL) gönderdi. İki cüzdan 27 Kasım ile 26 Aralık arasında FalconX ve Wintermute'e toplam yaklaşık 1,91 milyon SOL yolladı.\n\nBu adreslere yapılan yatırmalar tek başına satış olduğunu göstermiyor.",
-   "tarih": "2026-12-27T09:21:40.374Z"
   }
  ]
 }
