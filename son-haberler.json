@@ -1,7 +1,22 @@
 {
- "guncelleme": "2026-12-30T11:44:27.254Z",
+ "guncelleme": "2026-12-30T19:22:28.546Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2829,
+   "metin": "MNI Indicators'ın Chicago bölgesi iş dünyası endeksi Aralık'ta 57,4'ten 53,9'a geriledi. Ekonomistler 56,0'a daha sınırlı bir düşüş bekliyordu.\n\nÜretim alt endeksi 13,1 puan düşerek Ağustos'tan beri ilk kez daralma bölgesine döndü. 50'nin üzerindeki okuma büyümeye işaret ediyor, genel endeks hâlâ bu eşiğin üstünde.",
+   "tarih": "2026-12-30T15:45:09.054Z"
+  },
+  {
+   "id": 2828,
+   "metin": "New York, stablecoin kurallarını GENIUS Act ile uyumlu olacak şekilde kabul etti. Mevcut ihraççıların şartların çoğunu karşılaması için bir yıl süresi var.\n\nKara para aklamayı önleme ve yaptırım programlarını ise 180 gün içinde onaylamaları gerekiyor.",
+   "tarih": "2026-12-30T15:11:43.155Z"
+  },
+  {
+   "id": 2827,
+   "metin": "Aave (AAVE), Kelp istismarından kalan kötü borcu Ethereum (ETH) ağında kapattı. Kapatılan kısım yaklaşık 84 milyon dolarlık sarmalanmış ether (WETH) tuttu. Arbitrum (ARB) ağında ise yaklaşık 29.835 WETH'lik ayrı bir açık duruyor.",
+   "tarih": "2026-12-30T13:26:28.417Z"
+  },
   {
    "id": 2826,
    "metin": "Fed'in toplantı tutanakları, enflasyon ve uzun vadeli ekonomik değişimler üzerine yürütülen tartışmanın ayrıntılarını aktaracak.",
@@ -86,21 +101,6 @@
    "id": 2809,
    "metin": "Vietnam, kripto yatırımcılarına lisanssız işlem için altı ay süre tanıdı. 24 Aralık'taki lisansla birlikte, lisanslı sağlayıcılar dışında yapılan işlemlere olası cezaların başlangıcı Haziran 2027'ye denk geliyor.",
    "tarih": "2026-12-29T07:46:29.546Z"
-  },
-  {
-   "id": 2808,
-   "metin": "Hedera (HBAR), ağ için bakım planladı. Başlık bunun blok akışı geçişi olmadığını söylüyor. Ana ağ şu an v0.79.4 sürümünde çalışıyor.\n\nOperatör kılavuzu, tek imzalı veri akışına geçişi 27 Ocak'a ve v0.80 sürümüne bağlıyor.",
-   "tarih": "2026-12-29T05:23:49.145Z"
-  },
-  {
-   "id": 2807,
-   "metin": "Putin, yasa dışı kripto madenciliği ve kayıtsız madencilik altyapısı için cezai sorumluluk getiren yasayı imzaladı. Örgütlü gruplarda ve çok büyük tutarlarda hapis cezası beş yıla kadar çıkıyor.\n\nYasa Pazartesi günü resmî portalda yayımlandı, 10 gün sonra yürürlüğe girecek. 3,5 milyon rubleyi aşan zarar ya da gelirde 1,5 milyon rubleye kadar para cezası ya da iki yıla kadar zorunlu çalışma var.\n\nMadencilik, resmî kayıt yaptıran girişimci ve tüzel kişilere açık kalıyor.",
-   "tarih": "2026-12-29T05:04:24.150Z"
-  },
-  {
-   "id": 2806,
-   "metin": "Lido katkıcıları, doğrulayıcı anahtarlarının kuantum sonrası (kuantum bilgisayarlara dayanıklı) anahtarlara geçirilmesini önerdi. Plan, iki topluluk stake modülünde operatör kaydını ve anahtar yüklemelerini dondurmayı içeriyor.\n\nKatkıcılara göre stETH sahiplerinin herhangi bir işlem yapması gerekmeyecek.",
-   "tarih": "2026-12-28T16:42:10.375Z"
   }
  ]
 }
