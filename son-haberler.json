@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-29T23:24:45.295Z",
+ "guncelleme": "2026-12-30T11:44:27.254Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2826,
+   "metin": "Fed'in toplantı tutanakları, enflasyon ve uzun vadeli ekonomik değişimler üzerine yürütülen tartışmanın ayrıntılarını aktaracak.",
+   "tarih": "2026-12-30T11:25:07.046Z"
+  },
+  {
+   "id": 2825,
+   "metin": "Bramble, Starknet (STRK) hesaplarına kuantum sonrası imza desteği ekledi. Uygun kullanıcılar bu deneysel özelliği adreslerini değiştirmeden açabiliyor.\n\n30 Aralık'ta yayımlanan bir forum gönderisi, Starknet topluluğuna Falcon-512 anahtarlarının türetilmesinde hangi yöntemin standart yapılacağını soruyor.",
+   "tarih": "2026-12-30T10:02:39.546Z"
+  },
+  {
+   "id": 2824,
+   "metin": "The Defiant'a göre Solana (SOL) ağındaki merkeziyetsiz borsa (DEX) hacmi Ocak ayındaki hıza kıyasla yüzde 76 geriledi. DefiLlama'nın izlediği spot DEX hacminde Solana'nın payı yüzde 41'den yüzde 17'ye indi.\n\nSolana'daki işlem hacmi, öteki zincirlerin toplamına göre çok daha hızlı düştü.",
+   "tarih": "2026-12-30T09:01:59.047Z"
+  },
+  {
+   "id": 2823,
+   "metin": "Bittensor (TAO) ana ağı 45 dakikadan uzun süre takıldı. Bittensor-ai gezgininde görünen son blok nihai onay bekliyordu, bu yüzden yerel TAO transferleri ve stake işlemleri tamamlanamadı.",
+   "tarih": "2026-12-30T07:22:43.546Z"
+  },
   {
    "id": 2822,
    "metin": "Ethereum (ETH) geliştiricileri, çelişkili oy veren doğrulayıcılara kesilen otomatik cezayı 7 Ocak'taki güncellemeyle geçici olarak kapatmayı planladı. Ethereum Vakfı, yapay zekâdaki olası ilerlemelerin imza taklidine yol açabileceğini söyledi.\n\nÖnlem önce 26 Ocak'taki Glamsterdam güncellemesiyle gelecekti, 19 gün öne çekildi.\n\nAskıya alma, tek anahtarın ele geçirilmesiyle 131.072'ye kadar dürüst doğrulayıcının cezalandırılması riskini kapatıyor, ama çelişkili oya karşı caydırıcı cezayı da kaldırıyor. Sıradan kullanıcıların işlem yapması gerekmiyor.",
@@ -81,26 +101,6 @@
    "id": 2806,
    "metin": "Lido katkıcıları, doğrulayıcı anahtarlarının kuantum sonrası (kuantum bilgisayarlara dayanıklı) anahtarlara geçirilmesini önerdi. Plan, iki topluluk stake modülünde operatör kaydını ve anahtar yüklemelerini dondurmayı içeriyor.\n\nKatkıcılara göre stETH sahiplerinin herhangi bir işlem yapması gerekmeyecek.",
    "tarih": "2026-12-28T16:42:10.375Z"
-  },
-  {
-   "id": 2805,
-   "metin": "⚠️ Coinbase (COIN), 25 Aralık'ta bir para yatırma hatası üzerinden şirketin kurumsal nakdinden \"küçük bir miktar\" çalındığını doğruladı. Zincir üstü takipçiler çekimleri yaklaşık 80-86 milyon dolar olarak sayıyor; Coinbase tutar vermedi.\n\nCoinbase, sistemlere ya da hesaplara erişim olmadığını, hatanın yamalandığını ve müşteri fonlarının etkilenmediğini söyledi.\n\nLookonchain'e göre çekilen fon ETH ve DAI'ye çevrildi. USDC'yi ihraç eden Circle dondurabilir, ama kendi cüzdanındaki ETH'yi dondurabilecek bir ihraççı yok.",
-   "tarih": "2026-12-28T16:26:23.174Z"
-  },
-  {
-   "id": 2804,
-   "metin": "Bitmine Immersion Technologies (BMNR) bir haftada Ethereum (ETH) varlığını yalnızca 1.106 ETH artırdı. Aynı sürede 27 milyon dolarlık kendi hissesini geri aldı.\n\nŞirketin kasasında 6.117.059 ETH var, bu da toplam arzın yüzde 5'i. Haftalık artış rakamını şirket açıklamadı; iki haftalık bülteni karşılaştırınca çıkıyor.\n\nBitmine bu yıl 547,3 milyon dolara 35,1 milyon hisse geri aldı. Yeni ETH alımı bültende ihtimal olarak geçiyor, tarih verilmedi.",
-   "tarih": "2026-12-28T15:42:09.074Z"
-  },
-  {
-   "id": 2803,
-   "metin": "Justin Sun'ın babası, Tron Inc. hissesindeki payını 223 milyon dolar azalttı. Tron Inc., iki özel satış turunun ardından Bravemorning'in oy gücünü yüzde 59,6 olarak açıkladı.\n\nBu satışlar şirketin TRX hazinesine nakit getirmeyecek.",
-   "tarih": "2026-12-28T14:42:32.675Z"
-  },
-  {
-   "id": 2802,
-   "metin": "Vietnam Maliye Bakanlığı, Perşembe günü ilk kripto borsası lisansını Sacom Crypto Asset Exchange'e (SCEX) verdi. Yerli yatırımcılara lisanssız platformlarda işlem yapmak için altı aylık süre tanındı.\n\nLisans pilot program kapsamında verildi; SCEX'in sermayesi 10 trilyon dong (385 milyon dolar). Borsa Eylül 2025'te Loc Phat Vietnam Crypto Asset Exchange (LPEX) adıyla kuruldu, adını Nisan 2026'da değiştirdi.\n\nSüre dolunca lisanssız platformda işlem yapanlara ihlalin ağırlığına göre idari ceza ya da cezai kovuşturma uygulanabilir.",
-   "tarih": "2026-12-28T14:07:52.839Z"
   }
  ]
 }
