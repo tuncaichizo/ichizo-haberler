@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-31T00:36:52.759Z",
+ "guncelleme": "2026-12-31T07:14:55.842Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2836,
+   "metin": "Çin'de imalat faaliyeti Aralık'ta üst üste üçüncü ay daraldı. Ulusal İstatistik Bürosu'nun resmî imalat PMI'ı (satın alma yöneticileri endeksi) 49,5 çıktı, 50'nin altındaki değerler daralmaya işaret ediyor.\n\nEndeks Kasım'daki 49,4'ten az da olsa yükseldi, beklenti 49,4'te yatay kalmasıydı. İmalat dışı faaliyet ise yeniden büyümeye döndü.",
+   "tarih": "2026-12-31T07:08:04.855Z"
+  },
+  {
+   "id": 2835,
+   "metin": "BlackRock'ın Ethereum (ETH) üzerindeki kurumsal pay sınıfı BUIDL-I, 30 günde 1,53 milyar dolara yükseldi. Fonun Solana (SOL) havuzu ise üçte bir küçüldü. Rakamlar zincirler arasında para geçişi olduğunu göstermiyor.",
+   "tarih": "2026-12-31T06:30:36.755Z"
+  },
+  {
+   "id": 2834,
+   "metin": "ABD, rafine bakır ithalatına yüzde 15 gümrük vergisi uygulayacak. Bakır fiyatları sert yükseldi.",
+   "tarih": "2026-12-31T05:45:33.353Z"
+  },
+  {
+   "id": 2833,
+   "metin": "Bitcoin (BTC) perşembe günü yüzde 7'den fazla yükselip kısa süre 51.500 doları aştı, sonra kazancının bir bölümünü verdi. Yaklaşık 350 milyon dolarlık short (düşüşe oynayan) pozisyon tasfiye oldu.\n\nYükseliş, neredeyse tüm Fed yetkililerinin yeni faiz artışı beklediğini gösteren tutanakların birkaç saat sonrasına denk geldi. Ocak artırımı piyasada zaten fiyatlanmıştı.\n\nCoinGlass'a göre 24 saatteki 424,8 milyon dolarlık Bitcoin tasfiyesinin yüzde 82,4'ü short pozisyonlardı.",
+   "tarih": "2026-12-31T05:08:30.251Z"
+  },
   {
    "id": 2832,
    "metin": "Fed'in toplantı tutanakları, para piyasasındaki baskıyı yönetmek için repo işlemlerine daha fazla başvurulacağına işaret ediyor.",
@@ -81,26 +101,6 @@
    "id": 2816,
    "metin": "EigenLayer, kendi ETH'ini yeniden kilitleyip ek getiri kazanan (restake eden) kullanıcılar için kalıcı çıkış yolu açtı. Yükseltme Ethereum üzerinde yayında.\n\nEmekli edilmiş EigenPod'ların sahipleri, ETH sözleşmeye ulaştıkça son bakiye kontrolü yapılmadan çekim yapabiliyor.",
    "tarih": "2026-12-29T17:23:35.065Z"
-  },
-  {
-   "id": 2815,
-   "metin": "Unlost, Kaspa (KAS) ödemelerine başladı. İlk üç ödeme, Unlost'un başlangıçta saklama altına aldığı KAS'ın yalnızca yaklaşık yüzde 0,08'ini geri verdi.\n\n1,586 milyar KAS'lık bir talep ise hâlâ incelemeyi bekliyor.",
-   "tarih": "2026-12-29T13:43:26.246Z"
-  },
-  {
-   "id": 2814,
-   "metin": "Kasplex, Layer 2 hizmetlerini Mart 2027'de sonlandıracağını duyurdu ve kullanıcıları KAS çekimi yapmaya çağırdı.\n\nKAS köprüsü, Kasplex'in genel hizmetleri bitirdiği Mart 2027'de çalışmayı durduracak. Ekip kesin bir kapanış tarihi vermedi.",
-   "tarih": "2026-12-29T12:27:47.245Z"
-  },
-  {
-   "id": 2813,
-   "metin": "Kazakistan ilk stratejik Bitcoin (BTC) madenciliği projesini başlattı, üretimin bir bölümü devletin kripto rezervine gidiyor. Başbakan Yardımcısı Zhaslan Madiyev 29 Aralık'ta hükümet toplantısında doğruladı.\n\nOnaylı madenciler elektrik kotası alıyor, karşılığında üretimin bir payını rezerve veriyor. Madiyev miktarı, işletmeciyi ve rezervin büyüklüğünü açıklamadı.\n\nMadenciler üretimin bir kısmını maliyet için satar. Rezerve giden pay devlette durdukça bu satıştan çıkar, pay küçükse ya da rezerv satarsa etkisi kalmaz.",
-   "tarih": "2026-12-29T10:46:13.752Z"
-  },
-  {
-   "id": 2812,
-   "metin": "SoSoValue verilerine göre Bitcoin (BTC) hazinelerinin elindeki Bitcoin, ABD spot ETF'lerinin tuttuğunu geçti. Eylül sonundan bu yana aradaki farkın değişiminin yaklaşık yüzde 85'i, fonların tahmini varlıklarındaki düşüşten kaynaklandı.",
-   "tarih": "2026-12-29T10:06:51.876Z"
   }
  ]
 }
