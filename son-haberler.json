@@ -1,7 +1,27 @@
 {
- "guncelleme": "2026-12-31T15:39:18.433Z",
+ "guncelleme": "2026-12-31T21:48:16.557Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2845,
+   "metin": "Bitcoin'in (BTC) 30 günlük gerçekleşen oynaklığı dört yılın en yüksek seviyesine çıktı. Black Almanak'a göre ölçüm kasım sonundan bu yana iki kattan fazla arttı.\n\nBitcoin aralık başında üç günde yaklaşık yüzde 27 düştü, ertesi gün yüzde 8 toparlandı.",
+   "tarih": "2026-12-31T19:49:18.355Z"
+  },
+  {
+   "id": 2844,
+   "metin": "Bitmine, 21 Aralık'ta 6.458 ETH daha alarak toplam 6.115.953 Ethereum (ETH) birikimine ulaştı ve yüzde 5 hedefini tamamladı. Şirket, 31 Ağustos'ta biten mali yılda 6,31 milyar dolar net zarar yazdı.\n\nBitmine Başkanı Tom Lee, Ekim'de payları yüzde 5'e ulaşınca ETH alımını durduracaklarını söylemişti.\n\nZararın 6,23 milyar doları gerçekleşmemiş kayıp: 5,9 milyon ETH'in maliyeti 19,95 milyar dolar, piyasa değeri 14,56 milyar dolardı. Stake etme (coin kilitleyip getiri alma) geliri 121,4 milyon dolar oldu.",
+   "tarih": "2026-12-31T19:25:12.956Z"
+  },
+  {
+   "id": 2843,
+   "metin": "Fed, yıl sonuna girmeden önce repo imkânı üzerinden piyasaya 20,5 milyar dolar nakit verdi.\n\nFed para basmadığını söylese de bankalara bu tür borçlanmalarla destek vermeyi sürdürüyor.",
+   "tarih": "2026-12-31T16:47:11.855Z"
+  },
+  {
+   "id": 2842,
+   "metin": "Ethereum (ETH), stake etme için kullanılan eski 0x00 kimlik bilgisi türünü emekliye ayırmayı planlıyor. İlk güncelleme devreye girince yeni 0x00 doğrulayıcı oluşturacak yatırmalar geri alınamayacak.\n\nMevcut 0x00 doğrulayıcılarının Izar'dan önce bir çekim adresi belirlemesi gerekecek.",
+   "tarih": "2026-12-31T16:06:57.155Z"
+  },
   {
    "id": 2841,
    "metin": "CoinAnk, kripto piyasasında son 24 saatte 643 milyon dolarlık kısa pozisyon likidasyonu kaydetti. Bitcoin (BTC) Çarşamba akşamı yeniden 50.000 doların üzerine çıktı.\n\nBTC, ABD Doğu Saati ile 16.15 ve 20.30 arasında yüzde 6,3 yükseldi.",
@@ -81,26 +101,6 @@
    "id": 2826,
    "metin": "Fed'in toplantı tutanakları, enflasyon ve uzun vadeli ekonomik değişimler üzerine yürütülen tartışmanın ayrıntılarını aktaracak.",
    "tarih": "2026-12-30T11:25:07.046Z"
-  },
-  {
-   "id": 2825,
-   "metin": "Bramble, Starknet (STRK) hesaplarına kuantum sonrası imza desteği ekledi. Uygun kullanıcılar bu deneysel özelliği adreslerini değiştirmeden açabiliyor.\n\n30 Aralık'ta yayımlanan bir forum gönderisi, Starknet topluluğuna Falcon-512 anahtarlarının türetilmesinde hangi yöntemin standart yapılacağını soruyor.",
-   "tarih": "2026-12-30T10:02:39.546Z"
-  },
-  {
-   "id": 2824,
-   "metin": "The Defiant'a göre Solana (SOL) ağındaki merkeziyetsiz borsa (DEX) hacmi Ocak ayındaki hıza kıyasla yüzde 76 geriledi. DefiLlama'nın izlediği spot DEX hacminde Solana'nın payı yüzde 41'den yüzde 17'ye indi.\n\nSolana'daki işlem hacmi, öteki zincirlerin toplamına göre çok daha hızlı düştü.",
-   "tarih": "2026-12-30T09:01:59.047Z"
-  },
-  {
-   "id": 2823,
-   "metin": "Bittensor (TAO) ana ağı 45 dakikadan uzun süre takıldı. Bittensor-ai gezgininde görünen son blok nihai onay bekliyordu, bu yüzden yerel TAO transferleri ve stake işlemleri tamamlanamadı.",
-   "tarih": "2026-12-30T07:22:43.546Z"
-  },
-  {
-   "id": 2822,
-   "metin": "Ethereum (ETH) geliştiricileri, çelişkili oy veren doğrulayıcılara kesilen otomatik cezayı 7 Ocak'taki güncellemeyle geçici olarak kapatmayı planladı. Ethereum Vakfı, yapay zekâdaki olası ilerlemelerin imza taklidine yol açabileceğini söyledi.\n\nÖnlem önce 26 Ocak'taki Glamsterdam güncellemesiyle gelecekti, 19 gün öne çekildi.\n\nAskıya alma, tek anahtarın ele geçirilmesiyle 131.072'ye kadar dürüst doğrulayıcının cezalandırılması riskini kapatıyor, ama çelişkili oya karşı caydırıcı cezayı da kaldırıyor. Sıradan kullanıcıların işlem yapması gerekmiyor.",
-   "tarih": "2026-12-29T21:05:51.444Z"
   }
  ]
 }
