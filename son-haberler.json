@@ -1,7 +1,22 @@
 {
- "guncelleme": "2026-12-30T19:22:28.546Z",
+ "guncelleme": "2026-12-31T00:36:52.759Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2832,
+   "metin": "Fed'in toplantı tutanakları, para piyasasındaki baskıyı yönetmek için repo işlemlerine daha fazla başvurulacağına işaret ediyor.",
+   "tarih": "2026-12-30T20:44:09.556Z"
+  },
+  {
+   "id": 2831,
+   "metin": "Siber saldırılar, Fed yetkililerinin büyüme ve istihdam için sıraladığı aşağı yönlü risklerin başına geçti. Çarşamba günü yayımlanan Aralık tutanaklarında bazı yetkililer, siber olayların öteki riskleri de kötüleştirebileceğini söyledi.\n\nEkim tutanaklarında konu tek satırdı. Aralık'ta hem ekonomik görünümde hem faiz tartışmasında yer aldı.\n\nBankaların birbirine para yolladığı Fedwire ağı, CNBC'ye göre günde yaklaşık 5 trilyon dolar taşıyor. Faiz yolunu ise enflasyon belirliyor, yetkililerin neredeyse tamamı yeni artırım bekliyor.",
+   "tarih": "2026-12-30T19:43:45.054Z"
+  },
+  {
+   "id": 2830,
+   "metin": "Fed toplantısına katılanların \"neredeyse tamamı\", faiz artışlarının sürmesinin büyük olasılıkla uygun olacağını değerlendirdi. Fed bunu çarşamba günü yayımladığı Aralık toplantısı tutanaklarında açıkladı.\n\nBazı katılımcılar uygun gördükleri faiz yolunu Eylül tahminlerine göre yukarı çekti. Gerekçeleri daha güçlü ekonomik faaliyet, daha geniş ve kalıcı enflasyon baskıları ve enflasyonda yukarı yönlü risklerdi.",
+   "tarih": "2026-12-30T19:25:17.856Z"
+  },
   {
    "id": 2829,
    "metin": "MNI Indicators'ın Chicago bölgesi iş dünyası endeksi Aralık'ta 57,4'ten 53,9'a geriledi. Ekonomistler 56,0'a daha sınırlı bir düşüş bekliyordu.\n\nÜretim alt endeksi 13,1 puan düşerek Ağustos'tan beri ilk kez daralma bölgesine döndü. 50'nin üzerindeki okuma büyümeye işaret ediyor, genel endeks hâlâ bu eşiğin üstünde.",
@@ -86,21 +101,6 @@
    "id": 2812,
    "metin": "SoSoValue verilerine göre Bitcoin (BTC) hazinelerinin elindeki Bitcoin, ABD spot ETF'lerinin tuttuğunu geçti. Eylül sonundan bu yana aradaki farkın değişiminin yaklaşık yüzde 85'i, fonların tahmini varlıklarındaki düşüşten kaynaklandı.",
    "tarih": "2026-12-29T10:06:51.876Z"
-  },
-  {
-   "id": 2811,
-   "metin": "Hyperliquid (HYPE) ETF'lerine üst üste dördüncü haftada giriş oldu. Son hafta 8,4 milyon dolar girdi, dört haftalık toplam 19,3 milyon dolara çıktı. Seri Eylül'den beri en uzunu.\n\nPlatform, USDC rezervlerinden elde ettiği getiriyi HYPE alımına yönlendiriyor. Dört ayda alıma 59,16 milyon dolar gitti, son 30 günlük dönem 13,75 milyon dolar.\n\nPlatformun dört aylık alımı, ETF'lere dört haftada giren tutarın üç katını aşıyor.",
-   "tarih": "2026-12-29T09:23:39.947Z"
-  },
-  {
-   "id": 2810,
-   "metin": "MAGMA, Upbit'in listeleme duyurusundan önce yüzde 73 yükseldi. Güney Kore borsası Upbit, işlemlerin başlangıcını üç saat erteledi.\n\nMAGMA, Upbit'te Bitcoin (BTC) ve USDT çiftleriyle işlem görecek. Won çifti olmayacak.",
-   "tarih": "2026-12-29T08:02:30.546Z"
-  },
-  {
-   "id": 2809,
-   "metin": "Vietnam, kripto yatırımcılarına lisanssız işlem için altı ay süre tanıdı. 24 Aralık'taki lisansla birlikte, lisanslı sağlayıcılar dışında yapılan işlemlere olası cezaların başlangıcı Haziran 2027'ye denk geliyor.",
-   "tarih": "2026-12-29T07:46:29.546Z"
   }
  ]
 }
