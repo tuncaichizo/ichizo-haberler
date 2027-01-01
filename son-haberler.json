@@ -1,7 +1,22 @@
 {
- "guncelleme": "2027-01-01T02:36:20.361Z",
+ "guncelleme": "2027-01-01T18:27:03.286Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2849,
+   "metin": "Strategy Noel haftasında hiç Bitcoin almadı, 242,6 milyon doları kendi imtiyazlı hisselerinin bir bölümünü geri almaya harcadı.\n\nGeri alım, mevcut orana göre yıllık temettü giderinden 30 milyon dolara yakın tutarı ortadan kaldırdı. Şirket 27 Aralık haftasını 855.000 BTC ile kapattı.",
+   "tarih": "2027-01-01T16:42:51.156Z"
+  },
+  {
+   "id": 2848,
+   "metin": "ABD'deki spot Bitcoin (BTC) ETF'leri 2026'da 7,29 milyar dolar net çıkış yaşadı. Fonlar Ocak 2024'teki başlangıçlarından beri ilk kez bir takvim yılını net çıkışla kapattı.\n\nİlk on ayda 453,9 milyon dolar net giriş vardı. Kasımdaki rekor 6,2 milyar dolarlık ve Aralık'taki 1,54 milyar dolarlık çıkış bu girişi sildi.\n\nFonlar yılın son haftasında yine de net giriş kaydetti. Üst üste çıkış serisi tek başına düşüş işareti sayılmaz, geçmişte benzer serilerin ardından bir anda sert girişler de görüldü.",
+   "tarih": "2027-01-01T13:46:39.125Z"
+  },
+  {
+   "id": 2847,
+   "metin": "Binance Wallet, bir güvenlik olayının ardından kripto aktarım (relay) hizmetlerini askıya aldı.",
+   "tarih": "2027-01-01T12:27:36.156Z"
+  },
   {
    "id": 2846,
    "metin": "ABD, Kanada'dan ithal edilen binek araçlara uyguladığı gümrük vergisini yüzde 25'ten yüzde 35'e çıkardı.",
@@ -86,21 +101,6 @@
    "id": 2830,
    "metin": "Fed toplantısına katılanların \"neredeyse tamamı\", faiz artışlarının sürmesinin büyük olasılıkla uygun olacağını değerlendirdi. Fed bunu çarşamba günü yayımladığı Aralık toplantısı tutanaklarında açıkladı.\n\nBazı katılımcılar uygun gördükleri faiz yolunu Eylül tahminlerine göre yukarı çekti. Gerekçeleri daha güçlü ekonomik faaliyet, daha geniş ve kalıcı enflasyon baskıları ve enflasyonda yukarı yönlü risklerdi.",
    "tarih": "2026-12-30T19:25:17.856Z"
-  },
-  {
-   "id": 2829,
-   "metin": "MNI Indicators'ın Chicago bölgesi iş dünyası endeksi Aralık'ta 57,4'ten 53,9'a geriledi. Ekonomistler 56,0'a daha sınırlı bir düşüş bekliyordu.\n\nÜretim alt endeksi 13,1 puan düşerek Ağustos'tan beri ilk kez daralma bölgesine döndü. 50'nin üzerindeki okuma büyümeye işaret ediyor, genel endeks hâlâ bu eşiğin üstünde.",
-   "tarih": "2026-12-30T15:45:09.054Z"
-  },
-  {
-   "id": 2828,
-   "metin": "New York, stablecoin kurallarını GENIUS Act ile uyumlu olacak şekilde kabul etti. Mevcut ihraççıların şartların çoğunu karşılaması için bir yıl süresi var.\n\nKara para aklamayı önleme ve yaptırım programlarını ise 180 gün içinde onaylamaları gerekiyor.",
-   "tarih": "2026-12-30T15:11:43.155Z"
-  },
-  {
-   "id": 2827,
-   "metin": "Aave (AAVE), Kelp istismarından kalan kötü borcu Ethereum (ETH) ağında kapattı. Kapatılan kısım yaklaşık 84 milyon dolarlık sarmalanmış ether (WETH) tuttu. Arbitrum (ARB) ağında ise yaklaşık 29.835 WETH'lik ayrı bir açık duruyor.",
-   "tarih": "2026-12-30T13:26:28.417Z"
   }
  ]
 }
