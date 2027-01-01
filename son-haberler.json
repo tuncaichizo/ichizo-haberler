@@ -1,7 +1,12 @@
 {
- "guncelleme": "2026-12-31T21:48:16.557Z",
+ "guncelleme": "2027-01-01T02:36:20.361Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2846,
+   "metin": "ABD, Kanada'dan ithal edilen binek araçlara uyguladığı gümrük vergisini yüzde 25'ten yüzde 35'e çıkardı.",
+   "tarih": "2026-12-31T22:04:11.956Z"
+  },
   {
    "id": 2845,
    "metin": "Bitcoin'in (BTC) 30 günlük gerçekleşen oynaklığı dört yılın en yüksek seviyesine çıktı. Black Almanak'a göre ölçüm kasım sonundan bu yana iki kattan fazla arttı.\n\nBitcoin aralık başında üç günde yaklaşık yüzde 27 düştü, ertesi gün yüzde 8 toparlandı.",
@@ -96,11 +101,6 @@
    "id": 2827,
    "metin": "Aave (AAVE), Kelp istismarından kalan kötü borcu Ethereum (ETH) ağında kapattı. Kapatılan kısım yaklaşık 84 milyon dolarlık sarmalanmış ether (WETH) tuttu. Arbitrum (ARB) ağında ise yaklaşık 29.835 WETH'lik ayrı bir açık duruyor.",
    "tarih": "2026-12-30T13:26:28.417Z"
-  },
-  {
-   "id": 2826,
-   "metin": "Fed'in toplantı tutanakları, enflasyon ve uzun vadeli ekonomik değişimler üzerine yürütülen tartışmanın ayrıntılarını aktaracak.",
-   "tarih": "2026-12-30T11:25:07.046Z"
   }
  ]
 }
