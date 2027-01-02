@@ -1,7 +1,17 @@
 {
- "guncelleme": "2027-01-01T18:27:03.286Z",
+ "guncelleme": "2027-01-02T00:01:16.816Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2851,
+   "metin": "Carney, Beyaz Saray'ın Kanada'dan ithal otomobillerdeki gümrük vergilerini artırma kararına karşılık vermeyi değerlendiriyor. Trump, Kanada'yla ticaret savaşını tırmandırdı.\n\nBirçok Kanadalı, baskıya boyun eğmektense dik durmayı tercih ettiğini söylüyor.",
+   "tarih": "2027-01-01T19:47:29.656Z"
+  },
+  {
+   "id": 2850,
+   "metin": "Ripple'ın 2027'deki ilk aylık XRP kilit açımı yaklaşık 12 saat gecikti. 752 milyon dolarlık XRP'yi Ripple dışındaki iki cüzdan serbest bıraktı.\n\nÖnceki üç ayda açım gece yarısından bir dakika sonra yapılmıştı. Bu kez ilk 500 milyon XRP 11.50 UTC'de, kalanı 13.02 UTC'de açıldı.\n\nRipple geçmişte her açımın yaklaşık yüzde 70'ini yeniden kilitledi. Aynı örüntü sürerse 300 milyon XRP, yaklaşık 226 milyon dolar, kullanıma açık kalır. Ripple bunları satmak zorunda değil.",
+   "tarih": "2027-01-01T19:23:01.757Z"
+  },
   {
    "id": 2849,
    "metin": "Strategy Noel haftasında hiç Bitcoin almadı, 242,6 milyon doları kendi imtiyazlı hisselerinin bir bölümünü geri almaya harcadı.\n\nGeri alım, mevcut orana göre yıllık temettü giderinden 30 milyon dolara yakın tutarı ortadan kaldırdı. Şirket 27 Aralık haftasını 855.000 BTC ile kapattı.",
@@ -91,16 +101,6 @@
    "id": 2832,
    "metin": "Fed'in toplantı tutanakları, para piyasasındaki baskıyı yönetmek için repo işlemlerine daha fazla başvurulacağına işaret ediyor.",
    "tarih": "2026-12-30T20:44:09.556Z"
-  },
-  {
-   "id": 2831,
-   "metin": "Siber saldırılar, Fed yetkililerinin büyüme ve istihdam için sıraladığı aşağı yönlü risklerin başına geçti. Çarşamba günü yayımlanan Aralık tutanaklarında bazı yetkililer, siber olayların öteki riskleri de kötüleştirebileceğini söyledi.\n\nEkim tutanaklarında konu tek satırdı. Aralık'ta hem ekonomik görünümde hem faiz tartışmasında yer aldı.\n\nBankaların birbirine para yolladığı Fedwire ağı, CNBC'ye göre günde yaklaşık 5 trilyon dolar taşıyor. Faiz yolunu ise enflasyon belirliyor, yetkililerin neredeyse tamamı yeni artırım bekliyor.",
-   "tarih": "2026-12-30T19:43:45.054Z"
-  },
-  {
-   "id": 2830,
-   "metin": "Fed toplantısına katılanların \"neredeyse tamamı\", faiz artışlarının sürmesinin büyük olasılıkla uygun olacağını değerlendirdi. Fed bunu çarşamba günü yayımladığı Aralık toplantısı tutanaklarında açıkladı.\n\nBazı katılımcılar uygun gördükleri faiz yolunu Eylül tahminlerine göre yukarı çekti. Gerekçeleri daha güçlü ekonomik faaliyet, daha geniş ve kalıcı enflasyon baskıları ve enflasyonda yukarı yönlü risklerdi.",
-   "tarih": "2026-12-30T19:25:17.856Z"
   }
  ]
 }
