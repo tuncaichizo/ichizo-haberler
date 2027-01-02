@@ -1,7 +1,27 @@
 {
- "guncelleme": "2027-01-02T00:01:16.816Z",
+ "guncelleme": "2027-01-02T05:51:04.106Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2855,
+   "metin": "Axios'a göre ABD ve İsrail cuma günü İran'daki birden fazla hedefe saldırdı. Kripto piyasasında 17 borsada New York saatiyle gece yarısından beri 305 milyon dolarlık pozisyon tasfiye edildi, bunun yaklaşık 265 milyonu long pozisyon.\n\nAxios ayrı bir haberde İsrail'in İran'ın Dini Lideri Mojtaba Khamenei'ye Meşhed'de suikast girişiminde bulunduğunu yazdı, Khamenei'nin durumu bilinmiyor. The Kobeissi Letter'a göre İran İsrail'e balistik füze dalgası fırlattı, İsrail ülke genelinde olağanüstü hal ilan etti.",
+   "tarih": "2027-01-02T02:45:15.055Z"
+  },
+  {
+   "id": 2854,
+   "metin": "İran ordusu \"ezici\" bir karşılık verdiğini açıkladı.",
+   "tarih": "2027-01-02T02:03:30.763Z"
+  },
+  {
+   "id": 2853,
+   "metin": "⚠️ ABD Merkez Komutanlığı, İran İslam Devrim Muhafızları Ordusu'na yönelik saldırıların sürdüğünü açıkladı.",
+   "tarih": "2027-01-02T01:24:55.755Z"
+  },
+  {
+   "id": 2852,
+   "metin": "Jeffries, ABD'nin İran'a yönelik saldırılarını sona erdirecek \"bağlayıcı bir yasa\" çıkarmaya söz verdi.",
+   "tarih": "2027-01-02T00:03:44.513Z"
+  },
   {
    "id": 2851,
    "metin": "Carney, Beyaz Saray'ın Kanada'dan ithal otomobillerdeki gümrük vergilerini artırma kararına karşılık vermeyi değerlendiriyor. Trump, Kanada'yla ticaret savaşını tırmandırdı.\n\nBirçok Kanadalı, baskıya boyun eğmektense dik durmayı tercih ettiğini söylüyor.",
@@ -81,26 +101,6 @@
    "id": 2836,
    "metin": "Çin'de imalat faaliyeti Aralık'ta üst üste üçüncü ay daraldı. Ulusal İstatistik Bürosu'nun resmî imalat PMI'ı (satın alma yöneticileri endeksi) 49,5 çıktı, 50'nin altındaki değerler daralmaya işaret ediyor.\n\nEndeks Kasım'daki 49,4'ten az da olsa yükseldi, beklenti 49,4'te yatay kalmasıydı. İmalat dışı faaliyet ise yeniden büyümeye döndü.",
    "tarih": "2026-12-31T07:08:04.855Z"
-  },
-  {
-   "id": 2835,
-   "metin": "BlackRock'ın Ethereum (ETH) üzerindeki kurumsal pay sınıfı BUIDL-I, 30 günde 1,53 milyar dolara yükseldi. Fonun Solana (SOL) havuzu ise üçte bir küçüldü. Rakamlar zincirler arasında para geçişi olduğunu göstermiyor.",
-   "tarih": "2026-12-31T06:30:36.755Z"
-  },
-  {
-   "id": 2834,
-   "metin": "ABD, rafine bakır ithalatına yüzde 15 gümrük vergisi uygulayacak. Bakır fiyatları sert yükseldi.",
-   "tarih": "2026-12-31T05:45:33.353Z"
-  },
-  {
-   "id": 2833,
-   "metin": "Bitcoin (BTC) perşembe günü yüzde 7'den fazla yükselip kısa süre 51.500 doları aştı, sonra kazancının bir bölümünü verdi. Yaklaşık 350 milyon dolarlık short (düşüşe oynayan) pozisyon tasfiye oldu.\n\nYükseliş, neredeyse tüm Fed yetkililerinin yeni faiz artışı beklediğini gösteren tutanakların birkaç saat sonrasına denk geldi. Ocak artırımı piyasada zaten fiyatlanmıştı.\n\nCoinGlass'a göre 24 saatteki 424,8 milyon dolarlık Bitcoin tasfiyesinin yüzde 82,4'ü short pozisyonlardı.",
-   "tarih": "2026-12-31T05:08:30.251Z"
-  },
-  {
-   "id": 2832,
-   "metin": "Fed'in toplantı tutanakları, para piyasasındaki baskıyı yönetmek için repo işlemlerine daha fazla başvurulacağına işaret ediyor.",
-   "tarih": "2026-12-30T20:44:09.556Z"
   }
  ]
 }
