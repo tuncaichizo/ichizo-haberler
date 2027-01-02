@@ -1,7 +1,32 @@
 {
- "guncelleme": "2027-01-02T05:51:04.106Z",
+ "guncelleme": "2027-01-02T13:27:59.055Z",
  "kaynak": "https://ichizoterminal.com/tweets",
  "haberler": [
+  {
+   "id": 2860,
+   "metin": "Temsilci Robert Garcia, Eric Trump ve Donald Trump Jr.'dan World Liberty Financial'daki görevleri nedeniyle kayıtlarını saklamalarını istedi. 18 Kasım tarihli mektuplar celp değil.\n\nMektuplar, Demokratların Temsilciler Meclisi'ni devralmasından önce Trump ailesinin kripto kayıtlarını gündeme getirdi.",
+   "tarih": "2027-01-02T13:06:31.055Z"
+  },
+  {
+   "id": 2859,
+   "metin": "ABD, Hürmüz Boğazı'ndaki deniz taşımacılığında gemilere sağladığı güvenlik desteğini askıya aldı.",
+   "tarih": "2027-01-02T12:24:47.355Z"
+  },
+  {
+   "id": 2858,
+   "metin": "Bitwise, XRP (XRP) ETP'sinin Borsa Italiana'da bireysel yatırımcıya açılması için 11 Ocak'ı hedefliyor. Borsa Italiana listelemeyi onaylarsa İtalyan yatırımcılar, Xetra'da ve Paris'te zaten işlem gören XRP ürününe yerel bir yoldan ulaşabilecek.",
+   "tarih": "2027-01-02T12:04:08.985Z"
+  },
+  {
+   "id": 2857,
+   "metin": "World Assets, WLD destekli bir kredi ve token satışlarıyla 25,5 milyon dolar topladı. Şirket yaklaşık 116 milyon WLD'yi teminat göstererek 12 milyon dolarlık finansman sağladı.\n\nÜç ayrı anlaşmada satılan tokenlar bir yıl kilitli kalacak.",
+   "tarih": "2027-01-02T11:03:29.655Z"
+  },
+  {
+   "id": 2856,
+   "metin": "Espresso'nun Aralık'ta yaptığı Bitcoin (BTC) kuantum testi, ağda yükseltme yapılmadan çalıştı. İşlem Bitcoin'in herkese açık ağından sıradan bir ödeme gibi geçti.\n\nTasarım yalnızca özel bir kilide taşınan coinleri korumayı hedefliyor.",
+   "tarih": "2027-01-02T08:22:45.155Z"
+  },
   {
    "id": 2855,
    "metin": "Axios'a göre ABD ve İsrail cuma günü İran'daki birden fazla hedefe saldırdı. Kripto piyasasında 17 borsada New York saatiyle gece yarısından beri 305 milyon dolarlık pozisyon tasfiye edildi, bunun yaklaşık 265 milyonu long pozisyon.\n\nAxios ayrı bir haberde İsrail'in İran'ın Dini Lideri Mojtaba Khamenei'ye Meşhed'de suikast girişiminde bulunduğunu yazdı, Khamenei'nin durumu bilinmiyor. The Kobeissi Letter'a göre İran İsrail'e balistik füze dalgası fırlattı, İsrail ülke genelinde olağanüstü hal ilan etti.",
@@ -76,31 +101,6 @@
    "id": 2841,
    "metin": "CoinAnk, kripto piyasasında son 24 saatte 643 milyon dolarlık kısa pozisyon likidasyonu kaydetti. Bitcoin (BTC) Çarşamba akşamı yeniden 50.000 doların üzerine çıktı.\n\nBTC, ABD Doğu Saati ile 16.15 ve 20.30 arasında yüzde 6,3 yükseldi.",
    "tarih": "2026-12-31T11:46:50.156Z"
-  },
-  {
-   "id": 2840,
-   "metin": "İran Dışişleri Bakanı Abbas Araghchi, ülkesinin \"savaşa hazır\" olduğunu söyledi. ABD'nin saldırı seçeneğini değerlendirdiği bildiriliyor.\n\nAçıklama, ABD Başkanı Donald Trump'ın yeni bir askeri adım düşündüğü yönündeki haberlerin ardından geldi.",
-   "tarih": "2026-12-31T11:03:32.755Z"
-  },
-  {
-   "id": 2839,
-   "metin": "TRON (TRX), zorunlu düğüm güncellemesi için son tarihi 25 Ocak olarak belirledi. Antisthenes adlı güncelleme, düğümlerin blokları indirme biçimini değiştiriyor.\n\nBloklardaki imzaların doğrulanmasına daha sıkı kurallar getirilmesi ve kalan Bancor havuzu işlemlerinin kapatılması için zincir üstü oylama gerekiyor.",
-   "tarih": "2026-12-31T10:03:24.254Z"
-  },
-  {
-   "id": 2838,
-   "metin": "Arisk, Bittensor (TAO) saldırısında çalınan fonları en az 12 blokzincire yayılan bir cüzdan ağına bağladı. Arisk bu ağı 19 olayla ilişkilendirdi.\n\nTransferler, cüzdanları kimin kontrol ettiğini göstermiyor.",
-   "tarih": "2026-12-31T09:04:07.855Z"
-  },
-  {
-   "id": 2837,
-   "metin": "Aave (AAVE), Monad ağındaki syrupUSDC rezervinin yatırma sınırını 95 milyona çıkardı. LlamaRisk'e göre rezervdeki en büyük 20 yatırıcının hepsinin borcu var. Ortanca teminat, her 100 birim borca karşılık likidasyon ayarlı 102 birim.",
-   "tarih": "2026-12-31T07:44:40.354Z"
-  },
-  {
-   "id": 2836,
-   "metin": "Çin'de imalat faaliyeti Aralık'ta üst üste üçüncü ay daraldı. Ulusal İstatistik Bürosu'nun resmî imalat PMI'ı (satın alma yöneticileri endeksi) 49,5 çıktı, 50'nin altındaki değerler daralmaya işaret ediyor.\n\nEndeks Kasım'daki 49,4'ten az da olsa yükseldi, beklenti 49,4'te yatay kalmasıydı. İmalat dışı faaliyet ise yeniden büyümeye döndü.",
-   "tarih": "2026-12-31T07:08:04.855Z"
   }
  ]
 }
